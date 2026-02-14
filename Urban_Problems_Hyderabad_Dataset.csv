@@ -1,0 +1,1001 @@
+Complaint_ID,Location,Problem_Type,Priority,Reported_Time,Completion_Time,Completed_Percentage,Is_Completed,Citizen_Rate,Department,Estimated_Cost,Number_of_Reports,Inspector_Assigned,Action_Status,Remarks,Day_of_Week,Hour_of_Day,Problem_Category,Delay_in_Days
+CMP1000,Ameerpet,Road Damage,Medium,2026-01-25 11:53:57,2026-01-28 11:53:57,100,Yes,5.0,Sanitation,29422.24,7,Robert Paul,Completed,Follow-up needed,Sunday,11,Infrastructure,3
+CMP1001,LB Nagar,Traffic Jam,Low,2026-02-03 04:36:58,,40,No,,Electricity,32079.18,10,Victoria Ramirez,In Progress,No additional remarks,Tuesday,4,Traffic,10
+CMP1002,Mehdipatnam,Road Damage,Low,2026-01-27 22:25:14,,21,No,,Sanitation,5873.48,4,Jesus Gomez,In Progress,Requires urgent inspection,Tuesday,22,Infrastructure,16
+CMP1003,Banjara Hills,Sewage,Medium,2026-01-21 23:59:10,,75,No,,Municipal,8926.15,9,Sherry Turner,In Progress,Follow-up needed,Wednesday,23,Sanitation,22
+CMP1004,LB Nagar,Road Damage,Medium,2026-01-08 21:51:22,,72,No,,Traffic,38162.45,9,Jennifer Holloway,In Progress,Needs contractor approval,Thursday,21,Infrastructure,35
+CMP1005,Himayatnagar,Illegal Parking,High,2026-01-17 09:19:09,,66,No,,Municipal,22451.95,2,Helen Miller,In Progress,Follow-up needed,Saturday,9,Traffic,27
+CMP1006,Madhapur,Garbage,Low,2026-01-28 02:48:13,2026-02-06 02:48:13,100,Yes,4.0,Electricity,31017.67,2,Helen Miller,Completed,Requires urgent inspection,Wednesday,2,Sanitation,9
+CMP1007,Charminar,Pollution,Medium,2026-02-05 14:34:11,,68,No,,Roads,31999.83,10,Joseph Yang,In Progress,Needs contractor approval,Thursday,14,Environment,8
+CMP1008,Tolichowki,Traffic Jam,Medium,2026-01-24 05:24:10,2026-02-08 05:24:10,100,Yes,5.0,Water,9221.64,6,Andrew Clark,Completed,Needs contractor approval,Saturday,5,Traffic,15
+CMP1009,LB Nagar,Traffic Jam,Low,2026-01-24 21:19:16,,71,No,,Sanitation,36424.26,4,Melissa Reed,In Progress,Needs contractor approval,Saturday,21,Traffic,19
+CMP1010,Secunderabad,Sewage,Medium,2026-01-05 03:14:21,2026-01-15 03:14:21,100,Yes,4.0,Electricity,29990.37,3,Melissa Reed,Completed,Follow-up needed,Monday,3,Sanitation,10
+CMP1011,Kukatpally,Sewage,High,2026-02-10 22:01:21,,0,No,,Roads,6915.37,3,Tiffany Henson,Pending,Requires urgent inspection,Tuesday,22,Sanitation,2
+CMP1012,Tolichowki,Road Damage,High,2026-01-24 12:32:44,2026-02-01 12:32:44,100,Yes,3.0,Water,39751.12,2,Belinda Green,Completed,Requires urgent inspection,Saturday,12,Infrastructure,8
+CMP1013,Gachibowli,Pollution,Medium,2026-01-04 12:36:24,,0,No,,Municipal,26067.87,2,Juan Garza,Pending,Follow-up needed,Sunday,12,Environment,40
+CMP1014,Kukatpally,Water Leakage,Low,2026-02-04 12:32:56,,0,No,,Roads,46764.93,4,Lisa Rose,Pending,Follow-up needed,Wednesday,12,Infrastructure,9
+CMP1015,Ameerpet,Garbage,Medium,2026-01-12 12:54:20,,78,No,,Water,38098.14,5,Cynthia Williams,In Progress,Follow-up needed,Monday,12,Sanitation,32
+CMP1016,Kukatpally,Street Lights,High,2026-01-04 16:32:07,2026-01-21 16:32:07,100,Yes,4.0,Traffic,15194.2,5,William Matthews,Completed,Follow-up needed,Sunday,16,Infrastructure,17
+CMP1017,Charminar,Noise,Low,2026-01-09 20:10:32,,0,No,,Roads,37720.46,2,Lindsey Crawford,Pending,Needs contractor approval,Friday,20,Environment,34
+CMP1018,Charminar,Garbage,Low,2026-02-09 14:20:57,2026-02-10 14:20:57,100,Yes,5.0,Sanitation,13088.09,10,Grant Olson,Completed,Follow-up needed,Monday,14,Sanitation,1
+CMP1019,Amberpet,Noise,Low,2026-01-21 22:38:31,,0,No,,Roads,19021.33,5,Tiffany Henson,Pending,Follow-up needed,Wednesday,22,Environment,22
+CMP1020,SR Nagar,Water Leakage,Medium,2026-01-20 16:57:42,,49,No,,Sanitation,11398.09,9,Tiffany Henson,In Progress,No additional remarks,Tuesday,16,Infrastructure,24
+CMP1021,Secunderabad,Illegal Parking,High,2026-01-03 09:31:03,,53,No,,Roads,45119.69,4,Melissa Reed,In Progress,Requires urgent inspection,Saturday,9,Traffic,41
+CMP1022,Gachibowli,Water Leakage,Medium,2026-02-07 18:56:41,,66,No,,Environment,41938.24,1,Randall Reed,In Progress,Follow-up needed,Saturday,18,Infrastructure,5
+CMP1023,Begumpet,Pollution,High,2026-01-14 08:09:58,2026-01-21 08:09:58,100,Yes,4.0,Environment,41503.69,4,Elizabeth Lynch,Completed,No additional remarks,Wednesday,8,Environment,7
+CMP1024,Secunderabad,Sewage,Low,2026-01-22 05:00:20,,77,No,,Electricity,9110.95,10,Brandy Short,In Progress,Follow-up needed,Thursday,5,Sanitation,22
+CMP1025,Amberpet,Traffic Jam,Low,2026-02-01 08:04:23,2026-02-16 08:04:23,100,Yes,3.0,Sanitation,20736.19,3,Jesus Gomez,Completed,No additional remarks,Sunday,8,Traffic,15
+CMP1026,SR Nagar,Garbage,Medium,2026-01-03 10:17:34,2026-01-12 10:17:34,100,Yes,4.0,Roads,36015.47,2,Emily Fields DVM,Completed,Needs contractor approval,Saturday,10,Sanitation,9
+CMP1027,Gachibowli,Illegal Parking,Low,2026-02-01 15:10:08,2026-02-09 15:10:08,100,Yes,4.0,Traffic,49796.23,7,Ashley Daniels,Completed,No additional remarks,Sunday,15,Traffic,8
+CMP1028,Jubilee Hills,Pollution,Low,2026-01-23 02:50:31,,0,No,,Water,48041.58,7,Joseph Yang,Pending,Requires urgent inspection,Friday,2,Environment,21
+CMP1029,Charminar,Sewage,High,2026-01-09 00:22:53,2026-01-12 00:22:53,100,Yes,4.0,Roads,43097.64,5,Derrick Carroll,Completed,Follow-up needed,Friday,0,Sanitation,3
+CMP1030,Himayatnagar,Illegal Parking,High,2026-01-03 06:58:50,2026-01-24 06:58:50,100,Yes,3.0,Municipal,48969.82,9,Juan Garza,Completed,Follow-up needed,Saturday,6,Traffic,21
+CMP1031,Madhapur,Illegal Parking,Medium,2026-01-09 16:27:34,,0,No,,Electricity,41040.97,7,Randall Reed,Pending,Needs contractor approval,Friday,16,Traffic,35
+CMP1032,Gachibowli,Road Damage,High,2026-02-10 19:03:49,,0,No,,Water,41772.7,9,Karen Sanchez,Pending,Requires urgent inspection,Tuesday,19,Infrastructure,2
+CMP1033,Jubilee Hills,Noise,High,2026-01-31 09:43:29,2026-02-18 09:43:29,100,Yes,3.0,Water,43285.75,5,Brandy Short,Completed,No additional remarks,Saturday,9,Environment,18
+CMP1034,Gachibowli,Pollution,High,2026-01-25 10:43:09,,68,No,,Water,10224.79,4,Lisa Rose,In Progress,Follow-up needed,Sunday,10,Environment,19
+CMP1035,Madhapur,Illegal Parking,High,2026-01-29 10:29:38,,0,No,,Electricity,45564.44,5,Corey Kelly,Pending,Follow-up needed,Thursday,10,Traffic,15
+CMP1036,Charminar,Illegal Parking,Medium,2026-01-09 13:42:50,,0,No,,Environment,30080.88,9,Juan Garza,Pending,Follow-up needed,Friday,13,Traffic,35
+CMP1037,Gachibowli,Illegal Parking,Medium,2026-01-17 09:55:31,2026-02-11 09:55:31,100,Yes,3.0,Environment,26915.61,9,Helen Miller,Completed,Requires urgent inspection,Saturday,9,Traffic,25
+CMP1038,Gachibowli,Road Damage,Low,2026-01-20 17:47:16,,73,No,,Environment,46270.71,6,William Harris,In Progress,No additional remarks,Tuesday,17,Infrastructure,24
+CMP1039,Jubilee Hills,Road Damage,High,2026-01-12 00:20:02,2026-01-19 00:20:02,100,Yes,3.0,Water,18920.73,4,William Harris,Completed,Requires urgent inspection,Monday,0,Infrastructure,7
+CMP1040,Amberpet,Traffic Jam,Low,2026-02-03 19:42:44,,77,No,,Water,9943.33,1,Corey Kelly,In Progress,Follow-up needed,Tuesday,19,Traffic,9
+CMP1041,Malakpet,Illegal Parking,Low,2026-02-02 06:35:30,,0,No,,Traffic,8717.76,3,Mrs. Dorothy Martin,Pending,Follow-up needed,Monday,6,Traffic,11
+CMP1042,Gachibowli,Pollution,High,2026-01-06 16:57:57,2026-01-08 16:57:57,100,Yes,5.0,Traffic,14847.25,9,Helen Miller,Completed,Requires urgent inspection,Tuesday,16,Environment,2
+CMP1043,Secunderabad,Sewage,Medium,2026-01-25 18:01:24,,69,No,,Traffic,48072.99,6,Jesus Gomez,In Progress,No additional remarks,Sunday,18,Sanitation,18
+CMP1044,Begumpet,Garbage,Medium,2026-01-25 16:43:16,2026-02-20 16:43:16,100,Yes,5.0,Water,6220.39,3,Tiffany Henson,Completed,Follow-up needed,Sunday,16,Sanitation,26
+CMP1045,Ameerpet,Traffic Jam,High,2026-01-16 23:26:58,2026-02-11 23:26:58,100,Yes,5.0,Water,13193.06,1,Lisa Rose,Completed,Needs contractor approval,Friday,23,Traffic,26
+CMP1046,Secunderabad,Pollution,Low,2026-01-11 05:19:13,2026-01-20 05:19:13,100,Yes,4.0,Municipal,44934.29,1,Victoria Morris,Completed,Follow-up needed,Sunday,5,Environment,9
+CMP1047,Secunderabad,Traffic Jam,Medium,2026-01-17 19:04:13,,31,No,,Sanitation,27519.45,3,Lindsey Crawford,In Progress,Needs contractor approval,Saturday,19,Traffic,26
+CMP1048,Amberpet,Road Damage,High,2026-01-23 22:35:03,2026-01-29 22:35:03,100,Yes,3.0,Water,9735.42,2,Andrew Clark,Completed,Requires urgent inspection,Friday,22,Infrastructure,6
+CMP1049,Tolichowki,Noise,Medium,2026-02-09 05:54:37,,0,No,,Environment,48502.16,8,Grant Olson,Pending,Follow-up needed,Monday,5,Environment,4
+CMP1050,Madhapur,Water Leakage,Low,2026-01-14 11:22:49,,27,No,,Water,39061.17,5,Juan Garza,In Progress,No additional remarks,Wednesday,11,Infrastructure,30
+CMP1051,Gachibowli,Road Damage,Low,2026-01-19 15:21:59,2026-02-12 15:21:59,100,Yes,4.0,Roads,24035.58,2,Randall Reed,Completed,Follow-up needed,Monday,15,Infrastructure,24
+CMP1052,SR Nagar,Traffic Jam,Medium,2026-01-26 13:38:41,,0,No,,Sanitation,19978.72,6,Helen Miller,Pending,Requires urgent inspection,Monday,13,Traffic,18
+CMP1053,Amberpet,Garbage,Medium,2026-01-14 03:25:43,2026-01-15 03:25:43,100,Yes,4.0,Sanitation,35565.25,4,Ryan Estrada,Completed,Follow-up needed,Wednesday,3,Sanitation,1
+CMP1054,Begumpet,Road Damage,Low,2026-01-19 12:40:33,,0,No,,Sanitation,35884.35,8,Chad Rodriguez,Pending,Needs contractor approval,Monday,12,Infrastructure,25
+CMP1055,Secunderabad,Street Lights,Medium,2026-01-06 07:28:23,,71,No,,Sanitation,15348.52,10,Mrs. Dorothy Martin,In Progress,Needs contractor approval,Tuesday,7,Infrastructure,38
+CMP1056,Himayatnagar,Garbage,Medium,2026-02-09 06:33:05,2026-02-21 06:33:05,100,Yes,4.0,Traffic,26314.98,10,Victoria Ramirez,Completed,No additional remarks,Monday,6,Sanitation,12
+CMP1057,Amberpet,Noise,High,2026-01-06 22:34:58,,39,No,,Municipal,4231.02,3,Randall Reed,In Progress,Follow-up needed,Tuesday,22,Environment,37
+CMP1058,Begumpet,Traffic Jam,Low,2026-01-29 23:31:54,2026-02-23 23:31:54,100,Yes,3.0,Sanitation,43944.57,4,Elizabeth Lynch,Completed,Needs contractor approval,Thursday,23,Traffic,25
+CMP1059,Malakpet,Pollution,Medium,2026-02-08 12:55:15,2026-02-11 12:55:15,100,Yes,4.0,Sanitation,24217.2,6,Isaac Conner,Completed,No additional remarks,Sunday,12,Environment,3
+CMP1060,Amberpet,Traffic Jam,High,2026-01-28 05:58:56,2026-02-03 05:58:56,100,Yes,4.0,Municipal,26352.82,2,Brandy Short,Completed,No additional remarks,Wednesday,5,Traffic,6
+CMP1061,LB Nagar,Road Damage,Medium,2026-01-03 16:04:19,2026-02-01 16:04:19,100,Yes,5.0,Sanitation,36703.29,5,Juan Garza,Completed,Needs contractor approval,Saturday,16,Infrastructure,29
+CMP1062,Charminar,Illegal Parking,High,2026-01-22 00:34:51,2026-02-06 00:34:51,100,Yes,5.0,Electricity,48007.79,6,Ashley Daniels,Completed,Requires urgent inspection,Thursday,0,Traffic,15
+CMP1063,Ameerpet,Garbage,High,2026-02-04 07:43:28,,0,No,,Electricity,35284.51,4,Mrs. Dorothy Martin,Pending,No additional remarks,Wednesday,7,Sanitation,9
+CMP1064,LB Nagar,Traffic Jam,Medium,2026-02-07 18:09:27,2026-02-15 18:09:27,100,Yes,3.0,Electricity,11044.15,9,Cynthia Williams,Completed,Requires urgent inspection,Saturday,18,Traffic,8
+CMP1065,Banjara Hills,Noise,Low,2026-02-09 15:19:57,,0,No,,Roads,14490.45,5,Eric Smith,Pending,No additional remarks,Monday,15,Environment,4
+CMP1066,Amberpet,Illegal Parking,Low,2026-01-02 03:32:53,,27,No,,Sanitation,1393.95,2,Helen Miller,In Progress,Follow-up needed,Friday,3,Traffic,42
+CMP1067,Charminar,Pollution,High,2026-01-05 15:26:53,,0,No,,Roads,49000.75,7,Alan Casey,Pending,Needs contractor approval,Monday,15,Environment,39
+CMP1068,Ameerpet,Pollution,Medium,2026-01-10 11:13:33,,0,No,,Environment,47320.91,2,Melissa Reed,Pending,Follow-up needed,Saturday,11,Environment,34
+CMP1069,Madhapur,Sewage,Low,2026-02-12 17:56:49,,49,No,,Sanitation,21950.96,5,Miguel Adams,In Progress,Follow-up needed,Thursday,17,Sanitation,0
+CMP1070,Jubilee Hills,Road Damage,High,2026-01-15 15:28:53,,0,No,,Electricity,34966.62,3,Randall Reed,Pending,Requires urgent inspection,Thursday,15,Infrastructure,29
+CMP1071,LB Nagar,Pollution,High,2026-01-25 01:14:19,,0,No,,Traffic,20931.98,4,Derek Underwood,Pending,Follow-up needed,Sunday,1,Environment,19
+CMP1072,Malakpet,Traffic Jam,Medium,2026-01-11 01:40:11,,56,No,,Electricity,3726.53,9,Emily Fields DVM,In Progress,No additional remarks,Sunday,1,Traffic,33
+CMP1073,LB Nagar,Road Damage,Low,2026-02-09 14:15:00,,0,No,,Roads,9436.42,4,Jennifer Holloway,Pending,Needs contractor approval,Monday,14,Infrastructure,4
+CMP1074,Banjara Hills,Illegal Parking,High,2026-01-10 06:17:25,2026-01-15 06:17:25,100,Yes,4.0,Environment,42383.41,3,Olivia Decker,Completed,No additional remarks,Saturday,6,Traffic,5
+CMP1075,Mehdipatnam,Noise,High,2026-02-04 14:26:27,,0,No,,Environment,10078.5,7,Ashley Daniels,Pending,No additional remarks,Wednesday,14,Environment,9
+CMP1076,Tolichowki,Sewage,Low,2026-01-07 06:45:57,,0,No,,Environment,32847.13,8,Mrs. Dorothy Martin,Pending,Needs contractor approval,Wednesday,6,Sanitation,37
+CMP1077,Jubilee Hills,Road Damage,Low,2026-01-25 02:33:32,,0,No,,Electricity,31515.74,5,Juan Garza,Pending,Requires urgent inspection,Sunday,2,Infrastructure,19
+CMP1078,Ameerpet,Road Damage,High,2026-02-06 01:49:02,,70,No,,Environment,22888.9,1,Lisa Rose,In Progress,Needs contractor approval,Friday,1,Infrastructure,7
+CMP1079,Banjara Hills,Water Leakage,High,2026-02-02 03:48:38,,0,No,,Municipal,13584.81,4,Alan Casey,Pending,Needs contractor approval,Monday,3,Infrastructure,11
+CMP1080,Madhapur,Road Damage,Low,2026-01-07 02:30:49,2026-01-09 02:30:49,100,Yes,3.0,Water,5243.67,1,Randall Reed,Completed,Requires urgent inspection,Wednesday,2,Infrastructure,2
+CMP1081,Gachibowli,Noise,Medium,2026-02-04 17:35:32,,24,No,,Environment,23434.59,7,Chad Rodriguez,In Progress,No additional remarks,Wednesday,17,Environment,9
+CMP1082,Tolichowki,Garbage,Low,2026-01-09 11:34:00,,0,No,,Traffic,1887.05,9,Martha Powell,Pending,Follow-up needed,Friday,11,Sanitation,35
+CMP1083,Gachibowli,Illegal Parking,Medium,2026-01-01 14:35:31,,0,No,,Electricity,28170.69,5,Sherry Turner,Pending,Requires urgent inspection,Thursday,14,Traffic,43
+CMP1084,Ameerpet,Pollution,High,2026-01-16 04:43:14,,0,No,,Sanitation,5857.49,3,Elizabeth Lynch,Pending,Needs contractor approval,Friday,4,Environment,28
+CMP1085,SR Nagar,Noise,Medium,2026-01-16 05:03:13,,73,No,,Electricity,14068.08,2,Kenneth Crawford,In Progress,Requires urgent inspection,Friday,5,Environment,28
+CMP1086,Himayatnagar,Traffic Jam,Low,2026-02-11 04:08:58,,62,No,,Roads,17958.35,10,Helen Miller,In Progress,Needs contractor approval,Wednesday,4,Traffic,2
+CMP1087,LB Nagar,Street Lights,High,2026-01-15 01:06:32,,0,No,,Electricity,2119.33,6,Chad Rodriguez,Pending,Needs contractor approval,Thursday,1,Infrastructure,29
+CMP1088,Jubilee Hills,Noise,Low,2026-02-06 15:59:50,,68,No,,Traffic,14290.32,10,Lindsey Crawford,In Progress,Needs contractor approval,Friday,15,Environment,7
+CMP1089,LB Nagar,Water Leakage,Low,2026-02-07 16:53:59,2026-02-10 16:53:59,100,Yes,5.0,Environment,26718.72,8,Lindsey Crawford,Completed,Requires urgent inspection,Saturday,16,Infrastructure,3
+CMP1090,Ameerpet,Noise,High,2026-01-24 05:31:24,,44,No,,Municipal,47061.23,6,Jennifer Holloway,In Progress,Requires urgent inspection,Saturday,5,Environment,20
+CMP1091,Jubilee Hills,Garbage,Medium,2026-01-16 13:59:41,,0,No,,Roads,46231.52,9,Emily Fields DVM,Pending,Needs contractor approval,Friday,13,Sanitation,28
+CMP1092,Tolichowki,Street Lights,Low,2026-01-17 11:47:03,,29,No,,Roads,39049.6,10,Elizabeth Lynch,In Progress,No additional remarks,Saturday,11,Infrastructure,27
+CMP1093,Gachibowli,Pollution,High,2026-01-31 07:28:48,,0,No,,Municipal,46691.15,4,Ryan Estrada,Pending,No additional remarks,Saturday,7,Environment,13
+CMP1094,Madhapur,Garbage,High,2026-02-06 03:53:28,,0,No,,Traffic,46059.22,9,Derek Underwood,Pending,Needs contractor approval,Friday,3,Sanitation,7
+CMP1095,Secunderabad,Water Leakage,Medium,2026-01-05 05:28:05,,0,No,,Traffic,37758.86,10,Kenneth Crawford,Pending,Requires urgent inspection,Monday,5,Infrastructure,39
+CMP1096,Mehdipatnam,Garbage,Low,2026-01-04 01:20:34,2026-01-08 01:20:34,100,Yes,4.0,Sanitation,34698.36,5,Leslie Taylor,Completed,Needs contractor approval,Sunday,1,Sanitation,4
+CMP1097,Malakpet,Street Lights,High,2026-01-22 13:44:02,2026-01-27 13:44:02,100,Yes,5.0,Traffic,48273.42,10,Mrs. Dorothy Martin,Completed,Needs contractor approval,Thursday,13,Infrastructure,5
+CMP1098,Malakpet,Road Damage,High,2026-02-10 01:17:55,,0,No,,Environment,5560.19,2,Jennifer Holloway,Pending,No additional remarks,Tuesday,1,Infrastructure,3
+CMP1099,Madhapur,Illegal Parking,Low,2026-01-10 22:19:33,,40,No,,Water,17061.94,7,Andrew Clark,In Progress,Follow-up needed,Saturday,22,Traffic,33
+CMP1100,Begumpet,Street Lights,Medium,2026-02-03 08:52:39,,0,No,,Environment,17409.32,4,Helen Miller,Pending,No additional remarks,Tuesday,8,Infrastructure,10
+CMP1101,Gachibowli,Sewage,Medium,2026-01-17 14:53:03,,0,No,,Sanitation,32007.53,7,Martha Powell,Pending,No additional remarks,Saturday,14,Sanitation,27
+CMP1102,Secunderabad,Water Leakage,Medium,2026-02-09 01:01:02,,35,No,,Water,17264.72,7,Sherry Turner,In Progress,Follow-up needed,Monday,1,Infrastructure,4
+CMP1103,LB Nagar,Street Lights,High,2026-01-07 09:16:26,2026-01-17 09:16:26,100,Yes,4.0,Traffic,40925.11,2,Michael Brown,Completed,Requires urgent inspection,Wednesday,9,Infrastructure,10
+CMP1104,Jubilee Hills,Traffic Jam,High,2026-02-02 10:59:55,,0,No,,Traffic,47545.65,7,Mr. Lee Torres DDS,Pending,Needs contractor approval,Monday,10,Traffic,11
+CMP1105,Kukatpally,Pollution,Low,2026-01-29 11:57:20,2026-02-27 11:57:20,100,Yes,5.0,Electricity,14583.02,1,Patricia Anderson DDS,Completed,Requires urgent inspection,Thursday,11,Environment,29
+CMP1106,Tolichowki,Noise,High,2026-02-02 03:51:26,2026-02-15 03:51:26,100,Yes,3.0,Environment,28259.71,7,Eric Smith,Completed,Requires urgent inspection,Monday,3,Environment,13
+CMP1107,Himayatnagar,Street Lights,High,2026-02-01 16:17:02,,44,No,,Roads,48864.21,2,Corey Kelly,In Progress,Requires urgent inspection,Sunday,16,Infrastructure,12
+CMP1108,Tolichowki,Street Lights,Low,2026-02-06 18:45:24,,68,No,,Water,21957.54,3,Patricia Anderson DDS,In Progress,Needs contractor approval,Friday,18,Infrastructure,6
+CMP1109,Banjara Hills,Water Leakage,High,2026-02-11 06:00:08,2026-02-24 06:00:08,100,Yes,4.0,Water,1995.46,9,Victoria Ramirez,Completed,Needs contractor approval,Wednesday,6,Infrastructure,13
+CMP1110,Banjara Hills,Illegal Parking,High,2026-02-09 12:52:35,,22,No,,Municipal,10428.36,10,Chad Rodriguez,In Progress,No additional remarks,Monday,12,Traffic,4
+CMP1111,Malakpet,Water Leakage,Medium,2026-01-03 06:53:21,,44,No,,Traffic,40801.53,7,Kenneth Crawford,In Progress,Needs contractor approval,Saturday,6,Infrastructure,41
+CMP1112,Madhapur,Water Leakage,Medium,2026-01-29 12:33:11,,0,No,,Roads,31469.72,6,Victoria Morris,Pending,Needs contractor approval,Thursday,12,Infrastructure,15
+CMP1113,Kukatpally,Street Lights,Medium,2026-01-02 08:56:31,,67,No,,Environment,12289.33,5,Andrew Cervantes,In Progress,No additional remarks,Friday,8,Infrastructure,42
+CMP1114,Begumpet,Sewage,Medium,2026-02-06 22:51:57,2026-02-26 22:51:57,100,Yes,4.0,Electricity,30120.87,3,James Chapman,Completed,Needs contractor approval,Friday,22,Sanitation,20
+CMP1115,LB Nagar,Traffic Jam,Low,2026-01-14 09:59:49,,0,No,,Electricity,38540.69,5,Cynthia Williams,Pending,Needs contractor approval,Wednesday,9,Traffic,30
+CMP1116,Secunderabad,Illegal Parking,High,2026-02-08 02:26:02,2026-02-11 02:26:02,100,Yes,4.0,Municipal,2266.66,10,Kenneth Crawford,Completed,Needs contractor approval,Sunday,2,Traffic,3
+CMP1117,Amberpet,Illegal Parking,High,2026-01-05 13:47:19,2026-02-04 13:47:19,100,Yes,5.0,Water,44753.04,1,Chad Rodriguez,Completed,No additional remarks,Monday,13,Traffic,30
+CMP1118,Himayatnagar,Water Leakage,Low,2026-02-07 09:54:06,2026-02-25 09:54:06,100,Yes,5.0,Environment,18168.42,6,William Harris,Completed,Needs contractor approval,Saturday,9,Infrastructure,18
+CMP1119,Jubilee Hills,Street Lights,High,2026-01-07 14:16:17,,56,No,,Municipal,18460.42,7,Lindsey Crawford,In Progress,No additional remarks,Wednesday,14,Infrastructure,37
+CMP1120,Mehdipatnam,Street Lights,Medium,2026-01-06 17:36:49,,33,No,,Water,24509.36,7,Belinda Green,In Progress,Follow-up needed,Tuesday,17,Infrastructure,38
+CMP1121,Tolichowki,Sewage,Low,2026-01-24 02:41:46,,0,No,,Roads,22374.83,6,Mr. Lee Torres DDS,Pending,Requires urgent inspection,Saturday,2,Sanitation,20
+CMP1122,LB Nagar,Noise,High,2026-01-16 02:03:15,,32,No,,Roads,12785.44,1,Tiffany Henson,In Progress,Needs contractor approval,Friday,2,Environment,28
+CMP1123,Begumpet,Noise,Medium,2026-02-10 17:35:24,,0,No,,Environment,44170.74,4,Andrew Clark,Pending,Needs contractor approval,Tuesday,17,Environment,3
+CMP1124,Charminar,Traffic Jam,Medium,2026-01-28 07:34:38,,0,No,,Sanitation,44289.92,2,William Matthews,Pending,Requires urgent inspection,Wednesday,7,Traffic,16
+CMP1125,Kukatpally,Traffic Jam,High,2026-01-29 03:40:21,2026-02-14 03:40:21,100,Yes,5.0,Traffic,21288.53,4,Miguel Adams,Completed,Needs contractor approval,Thursday,3,Traffic,16
+CMP1126,Jubilee Hills,Pollution,Medium,2026-01-15 04:14:42,,0,No,,Municipal,26931.65,1,Mr. Lee Torres DDS,Pending,Follow-up needed,Thursday,4,Environment,29
+CMP1127,Charminar,Water Leakage,Medium,2026-01-19 07:06:57,2026-01-26 07:06:57,100,Yes,5.0,Electricity,29998.87,9,Andrew Cervantes,Completed,Follow-up needed,Monday,7,Infrastructure,7
+CMP1128,Gachibowli,Garbage,Low,2026-02-02 21:53:27,,62,No,,Municipal,22576.59,5,James Chapman,In Progress,Follow-up needed,Monday,21,Sanitation,10
+CMP1129,Ameerpet,Illegal Parking,Low,2026-02-13 15:31:43,,0,No,,Electricity,9673.82,3,William Matthews,Pending,Follow-up needed,Friday,15,Traffic,0
+CMP1130,Madhapur,Illegal Parking,Low,2026-02-09 14:27:52,2026-02-21 14:27:52,100,Yes,4.0,Environment,29637.39,10,Juan Garza,Completed,Follow-up needed,Monday,14,Traffic,12
+CMP1131,SR Nagar,Pollution,Low,2026-02-05 09:52:45,2026-02-11 09:52:45,100,Yes,5.0,Sanitation,12234.4,7,James Chapman,Completed,Follow-up needed,Thursday,9,Environment,6
+CMP1132,Charminar,Garbage,Low,2026-02-06 05:28:36,2026-02-21 05:28:36,100,Yes,5.0,Municipal,20765.49,6,Mr. Lee Torres DDS,Completed,No additional remarks,Friday,5,Sanitation,15
+CMP1133,Begumpet,Illegal Parking,Medium,2026-02-10 05:46:28,,62,No,,Environment,48337.17,7,Michael Brown,In Progress,Requires urgent inspection,Tuesday,5,Traffic,3
+CMP1134,LB Nagar,Traffic Jam,Medium,2026-02-04 07:44:46,2026-03-06 07:44:46,100,Yes,3.0,Traffic,12387.14,8,Gina Rivera,Completed,Follow-up needed,Wednesday,7,Traffic,30
+CMP1135,Mehdipatnam,Traffic Jam,High,2026-01-16 04:02:56,2026-01-20 04:02:56,100,Yes,5.0,Municipal,2864.97,7,Cynthia Williams,Completed,Follow-up needed,Friday,4,Traffic,4
+CMP1136,Jubilee Hills,Garbage,Low,2026-01-13 08:50:48,,51,No,,Water,8995.18,7,Jesus Gomez,In Progress,No additional remarks,Tuesday,8,Sanitation,31
+CMP1137,Madhapur,Traffic Jam,Medium,2026-02-05 19:54:03,,56,No,,Traffic,16051.66,7,Derek Underwood,In Progress,Requires urgent inspection,Thursday,19,Traffic,7
+CMP1138,Malakpet,Street Lights,High,2026-01-03 06:39:02,,53,No,,Roads,32050.4,8,Tiffany Henson,In Progress,Follow-up needed,Saturday,6,Infrastructure,41
+CMP1139,Jubilee Hills,Street Lights,Low,2026-01-20 09:29:57,,54,No,,Traffic,9255.72,5,Derrick Carroll,In Progress,Follow-up needed,Tuesday,9,Infrastructure,24
+CMP1140,Kukatpally,Illegal Parking,Low,2026-02-07 05:20:40,,59,No,,Water,40690.26,4,Melissa Reed,In Progress,Follow-up needed,Saturday,5,Traffic,6
+CMP1141,Gachibowli,Sewage,Low,2026-02-03 01:59:07,2026-02-06 01:59:07,100,Yes,3.0,Traffic,34562.91,1,Lance Mcconnell,Completed,Follow-up needed,Tuesday,1,Sanitation,3
+CMP1142,Madhapur,Noise,High,2026-01-29 12:47:49,,52,No,,Sanitation,14740.58,5,Lisa Rose,In Progress,Follow-up needed,Thursday,12,Environment,15
+CMP1143,Charminar,Sewage,Medium,2026-01-19 00:01:47,,51,No,,Environment,6790.06,5,Lance Mcconnell,In Progress,Needs contractor approval,Monday,0,Sanitation,25
+CMP1144,Begumpet,Illegal Parking,Low,2026-01-10 11:19:04,,42,No,,Traffic,12364.37,6,Jennifer Holloway,In Progress,Follow-up needed,Saturday,11,Traffic,34
+CMP1145,Secunderabad,Pollution,High,2026-01-06 19:47:58,,30,No,,Roads,26224.57,2,Ashley Daniels,In Progress,No additional remarks,Tuesday,19,Environment,37
+CMP1146,LB Nagar,Sewage,High,2026-02-01 09:15:33,,29,No,,Roads,30182.96,8,William Harris,In Progress,Requires urgent inspection,Sunday,9,Sanitation,12
+CMP1147,Ameerpet,Noise,High,2026-01-04 06:14:10,,21,No,,Water,19865.27,2,Melissa Howell,In Progress,Follow-up needed,Sunday,6,Environment,40
+CMP1148,Madhapur,Water Leakage,Medium,2026-01-17 00:47:44,,0,No,,Electricity,26978.41,5,Helen Miller,Pending,No additional remarks,Saturday,0,Infrastructure,27
+CMP1149,Gachibowli,Pollution,High,2026-01-12 23:15:33,,43,No,,Sanitation,40140.24,7,William Matthews,In Progress,Requires urgent inspection,Monday,23,Environment,31
+CMP1150,LB Nagar,Water Leakage,Low,2026-01-29 02:27:54,,79,No,,Environment,37337.33,10,Gina Rivera,In Progress,Follow-up needed,Thursday,2,Infrastructure,15
+CMP1151,Gachibowli,Sewage,Low,2026-01-30 08:32:34,2026-02-17 08:32:34,100,Yes,3.0,Environment,12461.18,3,Patricia Anderson DDS,Completed,Needs contractor approval,Friday,8,Sanitation,18
+CMP1152,LB Nagar,Pollution,Low,2026-01-16 22:59:59,,79,No,,Environment,2693.88,4,Gina Rivera,In Progress,No additional remarks,Friday,22,Environment,27
+CMP1153,Begumpet,Noise,Low,2026-01-20 14:05:31,2026-02-09 14:05:31,100,Yes,3.0,Municipal,9409.29,9,Melissa Reed,Completed,Requires urgent inspection,Tuesday,14,Environment,20
+CMP1154,Begumpet,Noise,Low,2026-01-26 05:05:15,,0,No,,Sanitation,8986.55,8,Andrew Cervantes,Pending,Requires urgent inspection,Monday,5,Environment,18
+CMP1155,SR Nagar,Garbage,Medium,2026-01-19 08:25:30,,73,No,,Environment,16553.88,9,Melissa Howell,In Progress,Requires urgent inspection,Monday,8,Sanitation,25
+CMP1156,LB Nagar,Illegal Parking,Low,2026-01-31 10:52:56,,25,No,,Water,29048.22,7,Melissa Howell,In Progress,No additional remarks,Saturday,10,Traffic,13
+CMP1157,Begumpet,Road Damage,Medium,2026-01-12 18:49:07,,72,No,,Roads,4467.77,2,William Harris,In Progress,No additional remarks,Monday,18,Infrastructure,31
+CMP1158,Himayatnagar,Garbage,High,2026-01-16 18:49:54,,41,No,,Environment,45908.62,8,William Matthews,In Progress,Needs contractor approval,Friday,18,Sanitation,27
+CMP1159,Madhapur,Sewage,Medium,2026-02-13 01:27:39,,0,No,,Electricity,12954.27,3,Jesus Gomez,Pending,Follow-up needed,Friday,1,Sanitation,0
+CMP1160,Jubilee Hills,Garbage,Medium,2026-01-08 22:46:48,,68,No,,Municipal,8390.45,6,Eric Smith,In Progress,Follow-up needed,Thursday,22,Sanitation,35
+CMP1161,LB Nagar,Garbage,High,2026-01-20 08:45:56,,71,No,,Environment,33475.62,4,Helen Miller,In Progress,No additional remarks,Tuesday,8,Sanitation,24
+CMP1162,SR Nagar,Sewage,Low,2026-02-02 19:45:08,2026-02-06 19:45:08,100,Yes,4.0,Water,16148.37,3,Alan Casey,Completed,Follow-up needed,Monday,19,Sanitation,4
+CMP1163,Jubilee Hills,Sewage,Low,2026-01-18 18:27:31,2026-01-19 18:27:31,100,Yes,3.0,Electricity,31848.83,1,Joseph Yang,Completed,Follow-up needed,Sunday,18,Sanitation,1
+CMP1164,Jubilee Hills,Street Lights,Low,2026-02-04 18:34:22,,0,No,,Municipal,44676.5,10,Tiffany Henson,Pending,Needs contractor approval,Wednesday,18,Infrastructure,8
+CMP1165,Tolichowki,Water Leakage,High,2026-01-14 13:01:54,,0,No,,Sanitation,1793.83,7,Leslie Taylor,Pending,Needs contractor approval,Wednesday,13,Infrastructure,30
+CMP1166,Secunderabad,Water Leakage,Medium,2026-01-03 04:42:08,2026-02-01 04:42:08,100,Yes,4.0,Sanitation,36741.6,2,Elizabeth Lynch,Completed,Follow-up needed,Saturday,4,Infrastructure,29
+CMP1167,Mehdipatnam,Noise,High,2026-01-15 20:00:25,,0,No,,Traffic,40380.14,10,Michael Brown,Pending,No additional remarks,Thursday,20,Environment,28
+CMP1168,Secunderabad,Traffic Jam,Medium,2026-01-19 02:35:27,,0,No,,Electricity,46604.96,1,Helen Miller,Pending,Follow-up needed,Monday,2,Traffic,25
+CMP1169,Charminar,Illegal Parking,Medium,2026-01-28 08:02:01,,68,No,,Water,7193.58,2,Leslie Taylor,In Progress,Requires urgent inspection,Wednesday,8,Traffic,16
+CMP1170,Gachibowli,Water Leakage,High,2026-01-31 04:03:24,2026-02-02 04:03:24,100,Yes,4.0,Traffic,21269.23,1,James Chapman,Completed,Follow-up needed,Saturday,4,Infrastructure,2
+CMP1171,SR Nagar,Noise,Low,2026-01-22 17:16:27,,42,No,,Environment,20128.79,1,Grant Olson,In Progress,Needs contractor approval,Thursday,17,Environment,22
+CMP1172,Madhapur,Garbage,High,2026-01-06 15:20:37,,0,No,,Municipal,37870.77,9,Sherry Turner,Pending,Requires urgent inspection,Tuesday,15,Sanitation,38
+CMP1173,Kukatpally,Sewage,Medium,2026-02-07 19:14:47,,0,No,,Electricity,9131.71,1,Robert Paul,Pending,Needs contractor approval,Saturday,19,Sanitation,5
+CMP1174,Malakpet,Road Damage,Low,2026-01-01 20:23:33,2026-01-11 20:23:33,100,Yes,3.0,Traffic,28997.08,1,Jennifer Holloway,Completed,Follow-up needed,Thursday,20,Infrastructure,10
+CMP1175,Jubilee Hills,Illegal Parking,Medium,2026-01-20 21:34:45,2026-02-08 21:34:45,100,Yes,4.0,Sanitation,4783.77,2,Lindsey Crawford,Completed,Follow-up needed,Tuesday,21,Traffic,19
+CMP1176,Begumpet,Noise,High,2026-01-03 19:26:04,,0,No,,Environment,12707.59,10,Tiffany Henson,Pending,Needs contractor approval,Saturday,19,Environment,40
+CMP1177,Gachibowli,Illegal Parking,Low,2026-02-08 13:07:42,2026-02-19 13:07:42,100,Yes,4.0,Municipal,26920.9,2,Jesus Gomez,Completed,No additional remarks,Sunday,13,Traffic,11
+CMP1178,Amberpet,Water Leakage,High,2026-01-24 03:00:39,,69,No,,Environment,30305.68,7,Melissa Reed,In Progress,Needs contractor approval,Saturday,3,Infrastructure,20
+CMP1179,Jubilee Hills,Sewage,High,2026-01-15 20:12:09,2026-01-18 20:12:09,100,Yes,4.0,Municipal,49306.82,2,Helen Miller,Completed,Follow-up needed,Thursday,20,Sanitation,3
+CMP1180,Secunderabad,Road Damage,Medium,2026-01-24 05:54:06,,0,No,,Sanitation,38185.86,2,Ashley Daniels,Pending,Follow-up needed,Saturday,5,Infrastructure,20
+CMP1181,LB Nagar,Street Lights,High,2026-02-01 14:16:41,,57,No,,Water,1198.46,2,Martha Powell,In Progress,No additional remarks,Sunday,14,Infrastructure,12
+CMP1182,Gachibowli,Street Lights,High,2026-01-27 21:59:51,,78,No,,Roads,14539.35,6,Patricia Anderson DDS,In Progress,Follow-up needed,Tuesday,21,Infrastructure,16
+CMP1183,SR Nagar,Traffic Jam,Medium,2026-01-06 01:19:42,2026-01-16 01:19:42,100,Yes,3.0,Electricity,19592.77,4,Joseph Yang,Completed,No additional remarks,Tuesday,1,Traffic,10
+CMP1184,Kukatpally,Water Leakage,High,2026-01-02 23:04:38,2026-01-26 23:04:38,100,Yes,5.0,Municipal,13054.19,3,Isaac Conner,Completed,Needs contractor approval,Friday,23,Infrastructure,24
+CMP1185,Charminar,Garbage,Low,2026-01-17 00:27:34,2026-02-08 00:27:34,100,Yes,5.0,Traffic,11326.54,4,Isaac Conner,Completed,Follow-up needed,Saturday,0,Sanitation,22
+CMP1186,Secunderabad,Illegal Parking,High,2026-01-20 22:51:18,,67,No,,Sanitation,25659.41,1,Lance Mcconnell,In Progress,Needs contractor approval,Tuesday,22,Traffic,23
+CMP1187,Ameerpet,Sewage,Low,2026-02-08 19:34:26,2026-03-02 19:34:26,100,Yes,5.0,Electricity,26944.11,9,Mr. Lee Torres DDS,Completed,Requires urgent inspection,Sunday,19,Sanitation,22
+CMP1188,Madhapur,Pollution,High,2026-02-12 09:46:20,2026-02-21 09:46:20,100,Yes,5.0,Sanitation,48122.93,4,Sherry Turner,Completed,Follow-up needed,Thursday,9,Environment,9
+CMP1189,Mehdipatnam,Road Damage,High,2026-01-28 20:59:46,2026-02-20 20:59:46,100,Yes,4.0,Municipal,3502.97,8,Donna Martinez,Completed,No additional remarks,Wednesday,20,Infrastructure,23
+CMP1190,Gachibowli,Garbage,Medium,2026-01-17 03:03:09,2026-02-09 03:03:09,100,Yes,4.0,Water,17993.54,7,Victoria Morris,Completed,Follow-up needed,Saturday,3,Sanitation,23
+CMP1191,Begumpet,Sewage,Low,2026-02-07 14:03:56,,0,No,,Roads,20760.64,9,Brandy Short,Pending,Follow-up needed,Saturday,14,Sanitation,6
+CMP1192,Gachibowli,Water Leakage,High,2026-01-13 08:17:10,2026-02-01 08:17:10,100,Yes,3.0,Municipal,670.53,4,Cynthia Williams,Completed,Follow-up needed,Tuesday,8,Infrastructure,19
+CMP1193,Tolichowki,Traffic Jam,Medium,2026-02-02 20:42:04,,56,No,,Environment,44457.33,5,Derrick Carroll,In Progress,No additional remarks,Monday,20,Traffic,10
+CMP1194,Begumpet,Street Lights,Medium,2026-01-19 16:08:30,,0,No,,Environment,13324.9,3,Ashley Daniels,Pending,Needs contractor approval,Monday,16,Infrastructure,25
+CMP1195,Gachibowli,Noise,High,2026-01-25 21:01:56,,67,No,,Sanitation,43769.45,5,William Matthews,In Progress,Needs contractor approval,Sunday,21,Environment,18
+CMP1196,Tolichowki,Pollution,Medium,2026-01-20 09:02:29,2026-02-04 09:02:29,100,Yes,4.0,Traffic,16320.1,1,Cynthia Williams,Completed,Follow-up needed,Tuesday,9,Environment,15
+CMP1197,Charminar,Illegal Parking,High,2026-01-02 17:00:48,,0,No,,Traffic,22485.1,4,Donna Martinez,Pending,No additional remarks,Friday,17,Traffic,42
+CMP1198,Gachibowli,Water Leakage,Medium,2026-01-06 18:31:19,,68,No,,Electricity,47862.72,8,Joseph Yang,In Progress,Requires urgent inspection,Tuesday,18,Infrastructure,37
+CMP1199,Tolichowki,Garbage,Low,2026-02-11 00:41:26,,0,No,,Traffic,26785.79,5,Andrew Cervantes,Pending,Requires urgent inspection,Wednesday,0,Sanitation,2
+CMP1200,Secunderabad,Garbage,Medium,2026-01-22 23:55:59,,55,No,,Sanitation,12487.45,1,Jennifer Holloway,In Progress,Needs contractor approval,Thursday,23,Sanitation,21
+CMP1201,Madhapur,Sewage,Medium,2026-01-15 03:11:08,,0,No,,Traffic,1497.74,9,Ashley Daniels,Pending,No additional remarks,Thursday,3,Sanitation,29
+CMP1202,SR Nagar,Pollution,High,2026-02-11 15:26:13,2026-03-06 15:26:13,100,Yes,3.0,Electricity,33520.91,8,Grant Olson,Completed,Requires urgent inspection,Wednesday,15,Environment,23
+CMP1203,Gachibowli,Sewage,High,2026-01-19 18:18:42,,25,No,,Traffic,5080.01,3,Eric Smith,In Progress,Follow-up needed,Monday,18,Sanitation,24
+CMP1204,Mehdipatnam,Garbage,Medium,2026-02-03 22:32:00,2026-02-15 22:32:00,100,Yes,4.0,Sanitation,40749.37,1,William Matthews,Completed,Needs contractor approval,Tuesday,22,Sanitation,12
+CMP1205,Amberpet,Pollution,Low,2026-01-18 16:51:34,,0,No,,Sanitation,40681.71,4,Ryan Estrada,Pending,Requires urgent inspection,Sunday,16,Environment,26
+CMP1206,Banjara Hills,Traffic Jam,High,2026-02-02 08:34:51,,0,No,,Roads,3885.53,10,Donna Martinez,Pending,Requires urgent inspection,Monday,8,Traffic,11
+CMP1207,Begumpet,Sewage,Medium,2026-01-28 08:51:37,2026-02-14 08:51:37,100,Yes,3.0,Sanitation,9904.97,6,Martha Powell,Completed,Needs contractor approval,Wednesday,8,Sanitation,17
+CMP1208,Begumpet,Illegal Parking,High,2026-01-01 03:40:45,2026-01-30 03:40:45,100,Yes,4.0,Electricity,2612.94,9,Lance Mcconnell,Completed,Needs contractor approval,Thursday,3,Traffic,29
+CMP1209,Tolichowki,Illegal Parking,High,2026-02-09 05:21:17,2026-03-03 05:21:17,100,Yes,5.0,Sanitation,8963.7,9,Grant Olson,Completed,Requires urgent inspection,Monday,5,Traffic,22
+CMP1210,Charminar,Street Lights,High,2026-01-16 17:40:56,,0,No,,Municipal,43737.6,1,Ryan Estrada,Pending,No additional remarks,Friday,17,Infrastructure,28
+CMP1211,Banjara Hills,Water Leakage,Low,2026-01-22 19:13:02,,0,No,,Sanitation,40492.31,4,Melissa Reed,Pending,Requires urgent inspection,Thursday,19,Infrastructure,21
+CMP1212,Gachibowli,Water Leakage,Low,2026-02-09 13:50:31,,51,No,,Traffic,1442.88,5,Kenneth Crawford,In Progress,Follow-up needed,Monday,13,Infrastructure,4
+CMP1213,Himayatnagar,Pollution,Medium,2026-01-24 07:32:12,2026-02-09 07:32:12,100,Yes,4.0,Electricity,44168.15,8,Melissa Howell,Completed,Needs contractor approval,Saturday,7,Environment,16
+CMP1214,Ameerpet,Street Lights,High,2026-01-14 06:39:42,2026-01-23 06:39:42,100,Yes,4.0,Water,28433.18,5,Isaac Conner,Completed,No additional remarks,Wednesday,6,Infrastructure,9
+CMP1215,Begumpet,Sewage,High,2026-01-22 12:49:43,,0,No,,Water,48948.32,2,Kenneth Crawford,Pending,No additional remarks,Thursday,12,Sanitation,22
+CMP1216,Tolichowki,Noise,Medium,2026-01-11 06:07:52,,46,No,,Municipal,19326.33,4,Jennifer Holloway,In Progress,No additional remarks,Sunday,6,Environment,33
+CMP1217,Tolichowki,Garbage,Low,2026-02-02 06:29:19,2026-02-22 06:29:19,100,Yes,4.0,Water,10047.23,6,Ashley Daniels,Completed,Requires urgent inspection,Monday,6,Sanitation,20
+CMP1218,Gachibowli,Street Lights,High,2026-01-23 23:39:14,,61,No,,Roads,42385.81,5,Lisa Rose,In Progress,Follow-up needed,Friday,23,Infrastructure,20
+CMP1219,Begumpet,Illegal Parking,High,2026-01-16 17:20:56,2026-02-14 17:20:56,100,Yes,5.0,Roads,35780.28,7,Sherry Turner,Completed,Needs contractor approval,Friday,17,Traffic,29
+CMP1220,Himayatnagar,Water Leakage,Medium,2026-01-17 12:54:25,,73,No,,Electricity,7149.65,9,Ashley Daniels,In Progress,No additional remarks,Saturday,12,Infrastructure,27
+CMP1221,Amberpet,Road Damage,Low,2026-01-18 16:12:58,,50,No,,Traffic,17446.19,2,Martha Powell,In Progress,Requires urgent inspection,Sunday,16,Infrastructure,26
+CMP1222,Begumpet,Road Damage,Medium,2026-02-10 13:45:30,2026-02-17 13:45:30,100,Yes,5.0,Environment,33671.35,9,Elizabeth Lynch,Completed,No additional remarks,Tuesday,13,Infrastructure,7
+CMP1223,Amberpet,Garbage,High,2026-01-18 21:21:14,2026-02-02 21:21:14,100,Yes,4.0,Sanitation,38842.05,4,James Chapman,Completed,No additional remarks,Sunday,21,Sanitation,15
+CMP1224,Gachibowli,Street Lights,Low,2026-02-05 23:11:17,,56,No,,Roads,29155.84,9,Ashley Daniels,In Progress,No additional remarks,Thursday,23,Infrastructure,7
+CMP1225,SR Nagar,Water Leakage,High,2026-01-03 04:23:44,,21,No,,Traffic,48881.99,1,Melissa Howell,In Progress,No additional remarks,Saturday,4,Infrastructure,41
+CMP1226,Charminar,Road Damage,High,2026-01-17 18:01:17,,0,No,,Roads,39988.97,2,Miguel Adams,Pending,Requires urgent inspection,Saturday,18,Infrastructure,26
+CMP1227,Charminar,Illegal Parking,Low,2026-02-12 00:59:31,,0,No,,Municipal,22894.33,8,Miguel Adams,Pending,Needs contractor approval,Thursday,0,Traffic,1
+CMP1228,Madhapur,Illegal Parking,Medium,2026-01-17 16:02:58,2026-01-21 16:02:58,100,Yes,4.0,Municipal,12592.28,10,Alan Casey,Completed,Needs contractor approval,Saturday,16,Traffic,4
+CMP1229,Begumpet,Water Leakage,Medium,2026-01-01 13:14:16,,38,No,,Traffic,37880.95,3,Ashley Daniels,In Progress,No additional remarks,Thursday,13,Infrastructure,43
+CMP1230,Secunderabad,Street Lights,Low,2026-01-08 14:24:33,2026-01-19 14:24:33,100,Yes,3.0,Roads,30012.15,2,Jesus Gomez,Completed,Follow-up needed,Thursday,14,Infrastructure,11
+CMP1231,Begumpet,Garbage,Low,2026-01-13 15:15:00,2026-02-11 15:15:00,100,Yes,3.0,Electricity,5663.44,9,Patricia Anderson DDS,Completed,No additional remarks,Tuesday,15,Sanitation,29
+CMP1232,Malakpet,Sewage,Low,2026-01-12 09:02:10,,0,No,,Electricity,23285.71,4,Emily Fields DVM,Pending,Needs contractor approval,Monday,9,Sanitation,32
+CMP1233,Banjara Hills,Traffic Jam,High,2026-01-27 13:49:07,,0,No,,Water,37559.39,7,Mr. Lee Torres DDS,Pending,Follow-up needed,Tuesday,13,Traffic,17
+CMP1234,Charminar,Road Damage,Medium,2026-01-19 17:31:06,2026-02-15 17:31:06,100,Yes,3.0,Roads,928.5,10,Patricia Anderson DDS,Completed,Needs contractor approval,Monday,17,Infrastructure,27
+CMP1235,Amberpet,Pollution,Low,2026-01-19 14:50:49,,0,No,,Electricity,35144.66,8,William Matthews,Pending,No additional remarks,Monday,14,Environment,25
+CMP1236,LB Nagar,Traffic Jam,Low,2026-01-21 03:52:12,,0,No,,Electricity,30603.44,10,Eric Smith,Pending,Requires urgent inspection,Wednesday,3,Traffic,23
+CMP1237,Gachibowli,Road Damage,High,2026-01-07 09:49:51,,63,No,,Electricity,19472.79,4,Leslie Taylor,In Progress,No additional remarks,Wednesday,9,Infrastructure,37
+CMP1238,Banjara Hills,Sewage,Low,2026-01-21 07:55:26,2026-01-27 07:55:26,100,Yes,3.0,Traffic,15776.73,9,Andrew Clark,Completed,No additional remarks,Wednesday,7,Sanitation,6
+CMP1239,Himayatnagar,Street Lights,Medium,2026-01-10 03:05:41,2026-01-30 03:05:41,100,Yes,3.0,Municipal,17626.17,9,Randall Reed,Completed,Follow-up needed,Saturday,3,Infrastructure,20
+CMP1240,Malakpet,Illegal Parking,Medium,2026-02-02 11:02:22,2026-02-13 11:02:22,100,Yes,4.0,Traffic,34694.5,8,Isaac Conner,Completed,No additional remarks,Monday,11,Traffic,11
+CMP1241,Malakpet,Garbage,Medium,2026-01-31 04:39:29,2026-02-02 04:39:29,100,Yes,3.0,Sanitation,35233.65,4,Victoria Ramirez,Completed,Follow-up needed,Saturday,4,Sanitation,2
+CMP1242,Madhapur,Road Damage,Low,2026-01-15 10:23:04,,0,No,,Municipal,13614.27,10,Thomas Lamb,Pending,Follow-up needed,Thursday,10,Infrastructure,29
+CMP1243,Ameerpet,Garbage,Low,2026-01-18 08:35:11,,0,No,,Traffic,1044.17,1,Lindsey Crawford,Pending,Requires urgent inspection,Sunday,8,Sanitation,26
+CMP1244,Madhapur,Noise,High,2026-02-07 10:42:04,,0,No,,Traffic,22834.39,2,Gina Rivera,Pending,Requires urgent inspection,Saturday,10,Environment,6
+CMP1245,Madhapur,Pollution,High,2026-02-07 19:30:53,,0,No,,Electricity,15654.31,6,Leslie Taylor,Pending,Follow-up needed,Saturday,19,Environment,5
+CMP1246,Ameerpet,Street Lights,Medium,2026-01-08 15:25:21,2026-01-30 15:25:21,100,Yes,4.0,Electricity,48657.83,5,Mr. Lee Torres DDS,Completed,Requires urgent inspection,Thursday,15,Infrastructure,22
+CMP1247,Mehdipatnam,Road Damage,High,2026-01-25 09:13:45,2026-02-23 09:13:45,100,Yes,4.0,Roads,22000.37,1,Derek Underwood,Completed,No additional remarks,Sunday,9,Infrastructure,29
+CMP1248,Banjara Hills,Road Damage,Low,2026-02-06 00:03:45,,76,No,,Roads,3852.14,10,Elizabeth Lynch,In Progress,Follow-up needed,Friday,0,Infrastructure,7
+CMP1249,Malakpet,Water Leakage,Low,2026-01-16 21:55:09,2026-02-01 21:55:09,100,Yes,3.0,Sanitation,46475.06,2,Alan Casey,Completed,No additional remarks,Friday,21,Infrastructure,16
+CMP1250,Ameerpet,Noise,Medium,2026-01-23 20:51:57,,0,No,,Municipal,23940.0,3,Belinda Green,Pending,Requires urgent inspection,Friday,20,Environment,20
+CMP1251,Kukatpally,Illegal Parking,Medium,2026-01-15 19:39:55,2026-01-30 19:39:55,100,Yes,4.0,Municipal,15738.69,4,Grant Olson,Completed,Needs contractor approval,Thursday,19,Traffic,15
+CMP1252,Charminar,Noise,Low,2026-01-18 18:46:21,,0,No,,Municipal,47020.66,7,Olivia Decker,Pending,No additional remarks,Sunday,18,Environment,25
+CMP1253,Jubilee Hills,Street Lights,High,2026-01-23 02:27:04,,64,No,,Municipal,41328.31,8,Miguel Adams,In Progress,Follow-up needed,Friday,2,Infrastructure,21
+CMP1254,Charminar,Road Damage,High,2026-01-02 04:41:21,,68,No,,Sanitation,8340.94,5,Michael Brown,In Progress,No additional remarks,Friday,4,Infrastructure,42
+CMP1255,Gachibowli,Water Leakage,Low,2026-01-09 09:48:54,2026-01-28 09:48:54,100,Yes,4.0,Municipal,6898.93,2,Victoria Morris,Completed,Needs contractor approval,Friday,9,Infrastructure,19
+CMP1256,Amberpet,Illegal Parking,Low,2026-02-09 21:33:01,,74,No,,Roads,44404.08,2,Kenneth Crawford,In Progress,No additional remarks,Monday,21,Traffic,3
+CMP1257,Madhapur,Noise,High,2026-02-09 10:35:48,,0,No,,Sanitation,40872.12,7,Brandy Short,Pending,Requires urgent inspection,Monday,10,Environment,4
+CMP1258,Ameerpet,Traffic Jam,Medium,2026-02-11 21:18:54,,49,No,,Traffic,40470.38,6,Erin Serrano,In Progress,Needs contractor approval,Wednesday,21,Traffic,1
+CMP1259,Jubilee Hills,Water Leakage,Low,2026-02-06 02:47:04,,0,No,,Municipal,29377.46,6,Chad Rodriguez,Pending,Needs contractor approval,Friday,2,Infrastructure,7
+CMP1260,SR Nagar,Street Lights,Low,2026-01-24 14:52:17,,0,No,,Water,45513.47,7,Derek Underwood,Pending,Follow-up needed,Saturday,14,Infrastructure,20
+CMP1261,Ameerpet,Garbage,High,2026-01-05 03:44:14,,0,No,,Water,37673.92,9,Victoria Morris,Pending,Needs contractor approval,Monday,3,Sanitation,39
+CMP1262,Charminar,Water Leakage,High,2026-02-12 04:11:51,2026-03-08 04:11:51,100,Yes,5.0,Environment,16368.37,1,Martha Powell,Completed,Follow-up needed,Thursday,4,Infrastructure,24
+CMP1263,Gachibowli,Water Leakage,Low,2026-01-24 12:08:59,,26,No,,Sanitation,33777.53,10,Karen Sanchez,In Progress,Needs contractor approval,Saturday,12,Infrastructure,20
+CMP1264,Mehdipatnam,Illegal Parking,Medium,2026-01-13 09:10:12,,20,No,,Water,2385.97,2,Victoria Ramirez,In Progress,Follow-up needed,Tuesday,9,Traffic,31
+CMP1265,Tolichowki,Traffic Jam,Medium,2026-02-13 06:39:45,2026-03-08 06:39:45,100,Yes,4.0,Sanitation,27310.76,5,Derek Underwood,Completed,Needs contractor approval,Friday,6,Traffic,23
+CMP1266,Gachibowli,Street Lights,Medium,2026-02-01 09:24:53,2026-02-24 09:24:53,100,Yes,5.0,Traffic,35238.08,9,Lindsey Crawford,Completed,No additional remarks,Sunday,9,Infrastructure,23
+CMP1267,Banjara Hills,Garbage,Medium,2026-01-19 18:36:15,,21,No,,Roads,10995.11,3,Derek Underwood,In Progress,Follow-up needed,Monday,18,Sanitation,24
+CMP1268,Kukatpally,Illegal Parking,High,2026-01-02 13:54:44,,55,No,,Traffic,32477.0,1,Michael Brown,In Progress,Needs contractor approval,Friday,13,Traffic,42
+CMP1269,Secunderabad,Illegal Parking,High,2026-01-14 17:07:06,,0,No,,Electricity,28955.14,6,Donna Martinez,Pending,No additional remarks,Wednesday,17,Traffic,30
+CMP1270,Begumpet,Water Leakage,High,2026-01-08 23:17:31,,76,No,,Traffic,48007.44,2,Miguel Adams,In Progress,Needs contractor approval,Thursday,23,Infrastructure,35
+CMP1271,Amberpet,Street Lights,Low,2026-02-01 17:16:00,,0,No,,Environment,47716.58,9,Victoria Ramirez,Pending,Needs contractor approval,Sunday,17,Infrastructure,12
+CMP1272,Malakpet,Road Damage,Medium,2026-01-14 12:28:14,,0,No,,Roads,8094.74,2,Jennifer Holloway,Pending,Follow-up needed,Wednesday,12,Infrastructure,30
+CMP1273,Tolichowki,Traffic Jam,Low,2026-01-12 17:37:03,,0,No,,Traffic,10267.97,3,Cynthia Williams,Pending,Follow-up needed,Monday,17,Traffic,32
+CMP1274,Begumpet,Illegal Parking,High,2026-01-16 18:59:56,,0,No,,Electricity,15405.35,3,Karen Sanchez,Pending,Follow-up needed,Friday,18,Traffic,27
+CMP1275,LB Nagar,Sewage,Low,2026-01-26 15:55:27,,0,No,,Water,41586.9,7,Eric Smith,Pending,Needs contractor approval,Monday,15,Sanitation,18
+CMP1276,Ameerpet,Road Damage,Medium,2026-01-06 16:28:09,,69,No,,Roads,28323.38,5,Thomas Lamb,In Progress,Requires urgent inspection,Tuesday,16,Infrastructure,38
+CMP1277,Banjara Hills,Noise,Medium,2026-01-10 15:39:12,,78,No,,Sanitation,7427.24,1,Miguel Adams,In Progress,Needs contractor approval,Saturday,15,Environment,34
+CMP1278,Charminar,Water Leakage,High,2026-01-27 18:18:58,,0,No,,Electricity,9059.9,6,Thomas Lamb,Pending,No additional remarks,Tuesday,18,Infrastructure,16
+CMP1279,Jubilee Hills,Sewage,High,2026-01-25 08:52:52,,64,No,,Sanitation,4971.42,5,Elizabeth Lynch,In Progress,Follow-up needed,Sunday,8,Sanitation,19
+CMP1280,Tolichowki,Road Damage,Medium,2026-02-06 05:03:04,,47,No,,Roads,44419.71,9,Jennifer Holloway,In Progress,No additional remarks,Friday,5,Infrastructure,7
+CMP1281,Himayatnagar,Traffic Jam,Medium,2026-01-16 09:57:45,,0,No,,Electricity,5608.68,5,Lisa Rose,Pending,Requires urgent inspection,Friday,9,Traffic,28
+CMP1282,Ameerpet,Illegal Parking,Low,2026-02-04 10:50:41,,28,No,,Electricity,22226.47,3,Lance Mcconnell,In Progress,Needs contractor approval,Wednesday,10,Traffic,9
+CMP1283,LB Nagar,Sewage,Low,2026-01-13 23:34:26,,36,No,,Roads,5755.23,8,Karen Sanchez,In Progress,Follow-up needed,Tuesday,23,Sanitation,30
+CMP1284,Tolichowki,Noise,Low,2026-01-12 10:12:17,,0,No,,Sanitation,6252.14,10,Cynthia Williams,Pending,Needs contractor approval,Monday,10,Environment,32
+CMP1285,Begumpet,Noise,High,2026-02-11 16:34:23,2026-02-25 16:34:23,100,Yes,5.0,Electricity,32498.1,10,James Chapman,Completed,No additional remarks,Wednesday,16,Environment,14
+CMP1286,LB Nagar,Sewage,Medium,2026-01-13 16:16:37,,41,No,,Sanitation,5670.41,7,Kenneth Crawford,In Progress,No additional remarks,Tuesday,16,Sanitation,31
+CMP1287,Malakpet,Illegal Parking,High,2026-01-15 10:21:06,2026-02-08 10:21:06,100,Yes,5.0,Traffic,13801.92,1,Helen Miller,Completed,Follow-up needed,Thursday,10,Traffic,24
+CMP1288,LB Nagar,Road Damage,Low,2026-01-19 07:40:33,2026-02-01 07:40:33,100,Yes,5.0,Traffic,13498.38,9,Chad Rodriguez,Completed,Requires urgent inspection,Monday,7,Infrastructure,13
+CMP1289,Banjara Hills,Illegal Parking,High,2026-01-18 14:42:46,,0,No,,Municipal,18419.22,9,Derrick Carroll,Pending,No additional remarks,Sunday,14,Traffic,26
+CMP1290,Amberpet,Traffic Jam,Low,2026-01-16 00:01:25,,0,No,,Roads,30506.83,9,Alan Casey,Pending,Follow-up needed,Friday,0,Traffic,28
+CMP1291,SR Nagar,Water Leakage,Low,2026-01-17 11:45:27,,0,No,,Municipal,38001.14,10,Mrs. Dorothy Martin,Pending,Requires urgent inspection,Saturday,11,Infrastructure,27
+CMP1292,Madhapur,Noise,Medium,2026-01-04 10:48:21,2026-01-11 10:48:21,100,Yes,4.0,Municipal,9144.5,8,Grant Olson,Completed,No additional remarks,Sunday,10,Environment,7
+CMP1293,Mehdipatnam,Garbage,High,2026-01-03 16:09:41,2026-01-09 16:09:41,100,Yes,5.0,Electricity,40668.99,1,Melissa Howell,Completed,Requires urgent inspection,Saturday,16,Sanitation,6
+CMP1294,SR Nagar,Pollution,High,2026-02-10 10:25:05,2026-02-14 10:25:05,100,Yes,4.0,Municipal,13328.44,9,Isaac Conner,Completed,Follow-up needed,Tuesday,10,Environment,4
+CMP1295,Begumpet,Garbage,Low,2026-01-12 01:57:35,,67,No,,Sanitation,17701.76,4,Corey Kelly,In Progress,Requires urgent inspection,Monday,1,Sanitation,32
+CMP1296,Begumpet,Traffic Jam,Medium,2026-01-02 23:53:57,,0,No,,Roads,1720.34,10,Jennifer Holloway,Pending,Needs contractor approval,Friday,23,Traffic,41
+CMP1297,LB Nagar,Noise,Low,2026-01-06 04:45:57,,54,No,,Traffic,7102.14,3,Lindsey Crawford,In Progress,No additional remarks,Tuesday,4,Environment,38
+CMP1298,Jubilee Hills,Street Lights,Medium,2026-02-06 13:01:35,,66,No,,Traffic,32462.13,5,Chad Rodriguez,In Progress,Follow-up needed,Friday,13,Infrastructure,7
+CMP1299,Malakpet,Garbage,High,2026-01-06 23:16:18,,22,No,,Municipal,10116.0,4,Joseph Yang,In Progress,Needs contractor approval,Tuesday,23,Sanitation,37
+CMP1300,Tolichowki,Street Lights,Medium,2026-01-24 12:54:05,,29,No,,Municipal,36477.26,7,Jennifer Holloway,In Progress,Follow-up needed,Saturday,12,Infrastructure,20
+CMP1301,LB Nagar,Road Damage,High,2026-02-13 12:48:32,,35,No,,Traffic,19901.18,10,Gina Rivera,In Progress,No additional remarks,Friday,12,Infrastructure,0
+CMP1302,Mehdipatnam,Noise,Medium,2026-02-09 09:38:19,,34,No,,Traffic,11645.31,3,Leslie Taylor,In Progress,No additional remarks,Monday,9,Environment,4
+CMP1303,SR Nagar,Traffic Jam,High,2026-01-25 22:01:11,,21,No,,Electricity,49696.88,6,Victoria Ramirez,In Progress,Needs contractor approval,Sunday,22,Traffic,18
+CMP1304,Kukatpally,Traffic Jam,High,2026-01-04 14:02:47,2026-01-21 14:02:47,100,Yes,3.0,Municipal,29993.46,8,Alan Casey,Completed,Follow-up needed,Sunday,14,Traffic,17
+CMP1305,Ameerpet,Road Damage,Medium,2026-01-16 14:22:18,2026-01-20 14:22:18,100,Yes,4.0,Municipal,18297.63,1,William Matthews,Completed,Follow-up needed,Friday,14,Infrastructure,4
+CMP1306,Jubilee Hills,Road Damage,Low,2026-01-20 03:40:07,,35,No,,Traffic,24662.29,7,Lindsey Crawford,In Progress,Requires urgent inspection,Tuesday,3,Infrastructure,24
+CMP1307,Malakpet,Noise,Medium,2026-01-08 00:44:00,,0,No,,Sanitation,41002.1,2,Leslie Taylor,Pending,Needs contractor approval,Thursday,0,Environment,36
+CMP1308,Tolichowki,Garbage,Low,2026-01-11 16:50:53,,77,No,,Roads,25455.89,6,Leslie Taylor,In Progress,Follow-up needed,Sunday,16,Sanitation,33
+CMP1309,Begumpet,Sewage,Medium,2026-01-26 01:22:06,2026-02-10 01:22:06,100,Yes,5.0,Traffic,8739.02,3,Victoria Morris,Completed,Needs contractor approval,Monday,1,Sanitation,15
+CMP1310,Madhapur,Road Damage,High,2026-01-08 22:38:11,,0,No,,Roads,15397.86,10,Leslie Taylor,Pending,Requires urgent inspection,Thursday,22,Infrastructure,35
+CMP1311,Banjara Hills,Sewage,High,2026-01-25 16:49:08,2026-02-08 16:49:08,100,Yes,4.0,Sanitation,6284.2,10,Elizabeth Lynch,Completed,Follow-up needed,Sunday,16,Sanitation,14
+CMP1312,Banjara Hills,Garbage,Medium,2026-02-02 11:04:10,,0,No,,Water,17343.01,3,Lance Mcconnell,Pending,Follow-up needed,Monday,11,Sanitation,11
+CMP1313,Ameerpet,Sewage,Medium,2026-02-13 07:07:37,,0,No,,Environment,40488.4,3,Jesus Gomez,Pending,Requires urgent inspection,Friday,7,Sanitation,0
+CMP1314,Jubilee Hills,Garbage,Low,2026-01-16 23:04:00,,0,No,,Municipal,47325.85,6,Melissa Reed,Pending,Follow-up needed,Friday,23,Sanitation,27
+CMP1315,Madhapur,Noise,High,2026-01-07 00:47:19,2026-01-12 00:47:19,100,Yes,3.0,Water,5204.21,6,Elizabeth Lynch,Completed,Follow-up needed,Wednesday,0,Environment,5
+CMP1316,Madhapur,Noise,High,2026-01-17 00:30:33,,0,No,,Electricity,21778.57,10,Ryan Estrada,Pending,Follow-up needed,Saturday,0,Environment,27
+CMP1317,Madhapur,Road Damage,Low,2026-02-03 15:06:52,,76,No,,Sanitation,15199.6,10,Olivia Decker,In Progress,Needs contractor approval,Tuesday,15,Infrastructure,10
+CMP1318,Mehdipatnam,Road Damage,Low,2026-02-08 09:32:37,2026-02-21 09:32:37,100,Yes,5.0,Roads,30710.13,2,Eric Smith,Completed,Needs contractor approval,Sunday,9,Infrastructure,13
+CMP1319,Begumpet,Street Lights,Medium,2026-01-22 23:27:09,2026-01-27 23:27:09,100,Yes,3.0,Electricity,16933.15,7,Mrs. Dorothy Martin,Completed,Requires urgent inspection,Thursday,23,Infrastructure,5
+CMP1320,Gachibowli,Street Lights,High,2026-01-19 11:08:08,,0,No,,Municipal,3771.29,8,Michael Brown,Pending,Follow-up needed,Monday,11,Infrastructure,25
+CMP1321,Charminar,Illegal Parking,Medium,2026-02-04 01:03:29,,0,No,,Traffic,5905.37,3,Belinda Green,Pending,Needs contractor approval,Wednesday,1,Traffic,9
+CMP1322,Kukatpally,Noise,High,2026-01-30 02:29:04,2026-02-25 02:29:04,100,Yes,4.0,Roads,24786.02,4,Martha Powell,Completed,Requires urgent inspection,Friday,2,Environment,26
+CMP1323,Charminar,Illegal Parking,Medium,2026-01-02 20:16:40,,0,No,,Sanitation,40894.33,9,Derek Underwood,Pending,Needs contractor approval,Friday,20,Traffic,41
+CMP1324,LB Nagar,Sewage,Low,2026-02-13 08:10:22,,76,No,,Environment,15901.18,6,Erin Serrano,In Progress,No additional remarks,Friday,8,Sanitation,0
+CMP1325,Begumpet,Pollution,Low,2026-01-14 21:52:53,2026-02-04 21:52:53,100,Yes,3.0,Environment,48730.19,5,Isaac Conner,Completed,Needs contractor approval,Wednesday,21,Environment,21
+CMP1326,Charminar,Garbage,Low,2026-02-01 07:13:55,2026-02-03 07:13:55,100,Yes,4.0,Roads,36280.47,4,Jennifer Holloway,Completed,Needs contractor approval,Sunday,7,Sanitation,2
+CMP1327,Secunderabad,Road Damage,Low,2026-01-29 17:30:22,2026-02-05 17:30:22,100,Yes,4.0,Electricity,25783.73,5,Karen Sanchez,Completed,Follow-up needed,Thursday,17,Infrastructure,7
+CMP1328,Ameerpet,Traffic Jam,Low,2026-01-03 13:13:35,,0,No,,Roads,24048.54,6,William Harris,Pending,Follow-up needed,Saturday,13,Traffic,41
+CMP1329,Secunderabad,Road Damage,Low,2026-02-02 15:39:05,,69,No,,Municipal,7671.67,6,Melissa Reed,In Progress,Follow-up needed,Monday,15,Infrastructure,11
+CMP1330,SR Nagar,Garbage,High,2026-01-17 20:19:26,2026-02-13 20:19:26,100,Yes,3.0,Municipal,27599.93,10,Erin Serrano,Completed,Follow-up needed,Saturday,20,Sanitation,27
+CMP1331,Banjara Hills,Water Leakage,Low,2026-01-19 18:36:47,,0,No,,Traffic,38750.45,5,Victoria Morris,Pending,No additional remarks,Monday,18,Infrastructure,24
+CMP1332,Begumpet,Traffic Jam,Medium,2026-02-08 20:46:22,,0,No,,Water,16879.89,10,Olivia Decker,Pending,Requires urgent inspection,Sunday,20,Traffic,4
+CMP1333,Jubilee Hills,Water Leakage,Low,2026-01-11 02:07:20,2026-01-31 02:07:20,100,Yes,3.0,Water,18304.79,2,Lisa Rose,Completed,Needs contractor approval,Sunday,2,Infrastructure,20
+CMP1334,Begumpet,Traffic Jam,High,2026-01-31 23:37:15,,0,No,,Roads,38645.09,6,Martha Powell,Pending,Follow-up needed,Saturday,23,Traffic,12
+CMP1335,Secunderabad,Sewage,Low,2026-02-04 16:10:33,,0,No,,Roads,14929.36,2,Derrick Carroll,Pending,Requires urgent inspection,Wednesday,16,Sanitation,9
+CMP1336,Begumpet,Street Lights,Medium,2026-01-06 15:23:48,,36,No,,Roads,35365.42,2,Karen Sanchez,In Progress,Follow-up needed,Tuesday,15,Infrastructure,38
+CMP1337,Jubilee Hills,Street Lights,Medium,2026-01-10 16:55:28,,0,No,,Electricity,25474.21,4,James Chapman,Pending,No additional remarks,Saturday,16,Infrastructure,34
+CMP1338,Ameerpet,Traffic Jam,Low,2026-01-17 15:19:24,2026-02-01 15:19:24,100,Yes,4.0,Environment,21945.43,7,Belinda Green,Completed,Needs contractor approval,Saturday,15,Traffic,15
+CMP1339,LB Nagar,Traffic Jam,Low,2026-02-11 17:29:52,2026-02-27 17:29:52,100,Yes,3.0,Traffic,29299.25,4,Jesus Gomez,Completed,Requires urgent inspection,Wednesday,17,Traffic,16
+CMP1340,Charminar,Traffic Jam,High,2026-02-12 07:12:35,,76,No,,Water,3884.64,8,William Harris,In Progress,Requires urgent inspection,Thursday,7,Traffic,1
+CMP1341,Charminar,Garbage,Low,2026-01-25 08:58:19,,45,No,,Water,30594.29,5,Gina Rivera,In Progress,Needs contractor approval,Sunday,8,Sanitation,19
+CMP1342,Kukatpally,Noise,Medium,2026-01-31 09:18:07,,0,No,,Electricity,31676.06,5,Alan Casey,Pending,Needs contractor approval,Saturday,9,Environment,13
+CMP1343,Gachibowli,Noise,Low,2026-01-08 17:14:05,2026-01-24 17:14:05,100,Yes,3.0,Traffic,4181.9,7,Alan Casey,Completed,No additional remarks,Thursday,17,Environment,16
+CMP1344,Gachibowli,Street Lights,Medium,2026-02-05 18:40:13,,0,No,,Municipal,13051.46,3,Robert Paul,Pending,Follow-up needed,Thursday,18,Infrastructure,7
+CMP1345,Begumpet,Noise,Low,2026-01-19 02:21:04,,0,No,,Electricity,14687.54,6,Belinda Green,Pending,Requires urgent inspection,Monday,2,Environment,25
+CMP1346,Ameerpet,Illegal Parking,High,2026-01-23 00:23:31,,25,No,,Electricity,27828.0,8,Victoria Ramirez,In Progress,Requires urgent inspection,Friday,0,Traffic,21
+CMP1347,SR Nagar,Traffic Jam,Medium,2026-01-01 20:12:15,,0,No,,Traffic,28466.11,1,Mr. Lee Torres DDS,Pending,Needs contractor approval,Thursday,20,Traffic,42
+CMP1348,Jubilee Hills,Illegal Parking,Medium,2026-02-07 00:52:00,2026-02-22 00:52:00,100,Yes,4.0,Traffic,36589.62,10,Robert Paul,Completed,Requires urgent inspection,Saturday,0,Traffic,15
+CMP1349,Himayatnagar,Traffic Jam,Low,2026-01-04 00:23:23,,0,No,,Sanitation,26061.36,5,Karen Sanchez,Pending,Needs contractor approval,Sunday,0,Traffic,40
+CMP1350,LB Nagar,Sewage,Low,2026-02-06 19:09:38,,50,No,,Electricity,26535.89,5,Derek Underwood,In Progress,Requires urgent inspection,Friday,19,Sanitation,6
+CMP1351,Malakpet,Pollution,Low,2026-02-01 03:37:18,2026-02-21 03:37:18,100,Yes,4.0,Water,42189.09,8,Elizabeth Lynch,Completed,Follow-up needed,Sunday,3,Environment,20
+CMP1352,SR Nagar,Road Damage,High,2026-02-04 11:14:44,,0,No,,Roads,6415.82,3,Karen Sanchez,Pending,Requires urgent inspection,Wednesday,11,Infrastructure,9
+CMP1353,Madhapur,Sewage,Low,2026-01-08 12:38:40,,27,No,,Sanitation,34755.39,8,Corey Kelly,In Progress,Needs contractor approval,Thursday,12,Sanitation,36
+CMP1354,SR Nagar,Traffic Jam,High,2026-01-28 07:07:36,,29,No,,Environment,44633.94,4,Randall Reed,In Progress,Follow-up needed,Wednesday,7,Traffic,16
+CMP1355,Kukatpally,Sewage,Medium,2026-01-03 18:30:24,,0,No,,Municipal,31095.19,10,Victoria Ramirez,Pending,Requires urgent inspection,Saturday,18,Sanitation,40
+CMP1356,Himayatnagar,Pollution,High,2026-01-09 11:52:45,,0,No,,Traffic,27600.22,2,Jesus Gomez,Pending,Needs contractor approval,Friday,11,Environment,35
+CMP1357,Gachibowli,Garbage,High,2026-01-11 05:17:46,,0,No,,Municipal,11998.97,1,Grant Olson,Pending,Requires urgent inspection,Sunday,5,Sanitation,33
+CMP1358,Madhapur,Illegal Parking,Low,2026-02-01 14:10:06,,0,No,,Municipal,3534.54,3,Alan Casey,Pending,Follow-up needed,Sunday,14,Traffic,12
+CMP1359,Tolichowki,Garbage,Medium,2026-02-13 15:07:24,2026-02-28 15:07:24,100,Yes,5.0,Electricity,2563.1,1,Donna Martinez,Completed,Requires urgent inspection,Friday,15,Sanitation,15
+CMP1360,Jubilee Hills,Garbage,Low,2026-01-27 22:09:02,,0,No,,Roads,12978.4,4,Joseph Yang,Pending,Needs contractor approval,Tuesday,22,Sanitation,16
+CMP1361,Charminar,Traffic Jam,Low,2026-01-16 08:45:48,2026-02-06 08:45:48,100,Yes,3.0,Electricity,7209.61,4,Melissa Reed,Completed,Requires urgent inspection,Friday,8,Traffic,21
+CMP1362,LB Nagar,Pollution,Medium,2026-01-18 01:42:09,2026-02-06 01:42:09,100,Yes,3.0,Environment,39573.56,6,Mr. Lee Torres DDS,Completed,Follow-up needed,Sunday,1,Environment,19
+CMP1363,Banjara Hills,Illegal Parking,Medium,2026-01-06 05:15:38,,0,No,,Environment,19379.68,6,Andrew Clark,Pending,No additional remarks,Tuesday,5,Traffic,38
+CMP1364,Gachibowli,Sewage,Medium,2026-01-09 02:26:24,,74,No,,Traffic,29135.55,3,Donna Martinez,In Progress,Requires urgent inspection,Friday,2,Sanitation,35
+CMP1365,Amberpet,Pollution,Medium,2026-01-07 06:24:15,2026-01-23 06:24:15,100,Yes,5.0,Municipal,22208.8,2,Ryan Estrada,Completed,No additional remarks,Wednesday,6,Environment,16
+CMP1366,Jubilee Hills,Road Damage,High,2026-01-15 06:29:23,2026-02-09 06:29:23,100,Yes,3.0,Municipal,16145.34,1,James Chapman,Completed,Follow-up needed,Thursday,6,Infrastructure,25
+CMP1367,Tolichowki,Garbage,Low,2026-02-02 11:25:15,,23,No,,Electricity,43609.85,1,Randall Reed,In Progress,Follow-up needed,Monday,11,Sanitation,11
+CMP1368,Amberpet,Pollution,High,2026-01-24 09:29:14,,24,No,,Roads,31419.12,10,Robert Paul,In Progress,Needs contractor approval,Saturday,9,Environment,20
+CMP1369,Himayatnagar,Noise,Low,2026-02-05 17:03:58,,75,No,,Water,8637.3,6,Grant Olson,In Progress,Follow-up needed,Thursday,17,Environment,8
+CMP1370,Amberpet,Road Damage,High,2026-01-17 17:25:45,2026-01-21 17:25:45,100,Yes,3.0,Water,47200.31,5,Belinda Green,Completed,Requires urgent inspection,Saturday,17,Infrastructure,4
+CMP1371,Charminar,Sewage,High,2026-01-29 21:54:37,2026-02-10 21:54:37,100,Yes,3.0,Traffic,4937.7,5,Randall Reed,Completed,Needs contractor approval,Thursday,21,Sanitation,12
+CMP1372,Ameerpet,Water Leakage,High,2026-01-29 12:17:25,,54,No,,Traffic,23098.2,4,Kenneth Crawford,In Progress,Needs contractor approval,Thursday,12,Infrastructure,15
+CMP1373,Jubilee Hills,Sewage,High,2026-01-20 21:28:59,,0,No,,Municipal,2432.15,8,Derek Underwood,Pending,Requires urgent inspection,Tuesday,21,Sanitation,23
+CMP1374,Kukatpally,Noise,Low,2026-01-22 08:17:40,,0,No,,Electricity,23174.96,8,Patricia Anderson DDS,Pending,Follow-up needed,Thursday,8,Environment,22
+CMP1375,Ameerpet,Water Leakage,Medium,2026-02-02 08:58:34,2026-02-11 08:58:34,100,Yes,4.0,Water,46468.72,4,Brandy Short,Completed,Needs contractor approval,Monday,8,Infrastructure,9
+CMP1376,Jubilee Hills,Traffic Jam,Low,2026-02-09 18:59:49,,0,No,,Sanitation,9569.15,7,Thomas Lamb,Pending,Follow-up needed,Monday,18,Traffic,3
+CMP1377,Amberpet,Illegal Parking,Low,2026-02-08 14:11:18,,69,No,,Electricity,26060.97,7,Ryan Estrada,In Progress,Requires urgent inspection,Sunday,14,Traffic,5
+CMP1378,Gachibowli,Illegal Parking,Medium,2026-02-02 10:57:29,2026-02-13 10:57:29,100,Yes,5.0,Environment,12136.98,5,Chad Rodriguez,Completed,Needs contractor approval,Monday,10,Traffic,11
+CMP1379,Himayatnagar,Street Lights,Low,2026-01-06 18:27:43,,0,No,,Sanitation,9226.22,9,Martha Powell,Pending,Follow-up needed,Tuesday,18,Infrastructure,37
+CMP1380,Jubilee Hills,Road Damage,Low,2026-01-29 16:32:16,,40,No,,Electricity,41099.11,3,Juan Garza,In Progress,Needs contractor approval,Thursday,16,Infrastructure,15
+CMP1381,Malakpet,Sewage,High,2026-01-19 19:16:52,,48,No,,Water,37975.24,2,Michael Brown,In Progress,No additional remarks,Monday,19,Sanitation,24
+CMP1382,Kukatpally,Sewage,Medium,2026-01-30 01:11:04,,72,No,,Environment,28693.45,4,Erin Serrano,In Progress,Follow-up needed,Friday,1,Sanitation,14
+CMP1383,Ameerpet,Road Damage,High,2026-01-30 23:58:03,,0,No,,Environment,26072.51,4,Victoria Ramirez,Pending,Follow-up needed,Friday,23,Infrastructure,13
+CMP1384,Jubilee Hills,Traffic Jam,Low,2026-01-06 04:56:52,,70,No,,Electricity,17140.15,2,Derrick Carroll,In Progress,No additional remarks,Tuesday,4,Traffic,38
+CMP1385,Gachibowli,Traffic Jam,High,2026-01-15 14:28:36,,55,No,,Environment,32403.82,6,Melissa Howell,In Progress,Requires urgent inspection,Thursday,14,Traffic,29
+CMP1386,Mehdipatnam,Traffic Jam,Low,2026-01-23 04:38:37,,0,No,,Electricity,30118.84,10,Olivia Decker,Pending,Needs contractor approval,Friday,4,Traffic,21
+CMP1387,Jubilee Hills,Sewage,Low,2026-01-06 03:52:54,,0,No,,Traffic,14282.31,5,Andrew Clark,Pending,Follow-up needed,Tuesday,3,Sanitation,38
+CMP1388,Begumpet,Sewage,Low,2026-01-20 09:51:31,2026-02-06 09:51:31,100,Yes,3.0,Roads,21664.24,6,Grant Olson,Completed,Needs contractor approval,Tuesday,9,Sanitation,17
+CMP1389,Tolichowki,Illegal Parking,High,2026-02-09 04:33:59,2026-03-02 04:33:59,100,Yes,5.0,Environment,1286.76,6,Cynthia Williams,Completed,Requires urgent inspection,Monday,4,Traffic,21
+CMP1390,LB Nagar,Water Leakage,Low,2026-01-14 04:47:18,,53,No,,Electricity,28299.64,9,Victoria Morris,In Progress,No additional remarks,Wednesday,4,Infrastructure,30
+CMP1391,Banjara Hills,Noise,Low,2026-02-11 13:47:00,,0,No,,Water,27924.34,8,Belinda Green,Pending,Needs contractor approval,Wednesday,13,Environment,2
+CMP1392,Banjara Hills,Road Damage,High,2026-01-08 14:13:18,,67,No,,Sanitation,33545.59,4,Mr. Lee Torres DDS,In Progress,Requires urgent inspection,Thursday,14,Infrastructure,36
+CMP1393,Tolichowki,Pollution,Low,2026-02-09 11:28:25,2026-02-26 11:28:25,100,Yes,3.0,Sanitation,41501.45,9,Michael Brown,Completed,Requires urgent inspection,Monday,11,Environment,17
+CMP1394,Mehdipatnam,Pollution,Low,2026-01-06 06:37:36,,27,No,,Municipal,27036.63,8,William Harris,In Progress,Requires urgent inspection,Tuesday,6,Environment,38
+CMP1395,Charminar,Garbage,High,2026-01-27 02:52:42,,49,No,,Electricity,7576.41,7,William Harris,In Progress,No additional remarks,Tuesday,2,Sanitation,17
+CMP1396,Amberpet,Street Lights,High,2026-02-12 14:13:44,,27,No,,Electricity,9994.95,3,Emily Fields DVM,In Progress,Needs contractor approval,Thursday,14,Infrastructure,1
+CMP1397,Kukatpally,Traffic Jam,High,2026-01-13 23:12:45,,0,No,,Environment,29623.82,9,Gina Rivera,Pending,No additional remarks,Tuesday,23,Traffic,30
+CMP1398,Charminar,Garbage,High,2026-01-14 04:24:30,,73,No,,Traffic,1711.58,9,William Harris,In Progress,Follow-up needed,Wednesday,4,Sanitation,30
+CMP1399,Banjara Hills,Traffic Jam,Medium,2026-01-05 16:00:04,,0,No,,Municipal,13983.7,3,Melissa Howell,Pending,Needs contractor approval,Monday,16,Traffic,39
+CMP1400,Jubilee Hills,Garbage,Low,2026-01-22 14:54:37,,21,No,,Sanitation,41414.46,1,Derrick Carroll,In Progress,Follow-up needed,Thursday,14,Sanitation,22
+CMP1401,Malakpet,Traffic Jam,High,2026-02-08 21:12:08,,0,No,,Municipal,5732.42,10,Lindsey Crawford,Pending,Needs contractor approval,Sunday,21,Traffic,4
+CMP1402,Gachibowli,Garbage,Medium,2026-01-21 06:47:42,,0,No,,Environment,45579.32,7,Jesus Gomez,Pending,Requires urgent inspection,Wednesday,6,Sanitation,23
+CMP1403,Kukatpally,Garbage,Low,2026-01-12 04:12:15,,0,No,,Municipal,14092.94,2,Derek Underwood,Pending,Requires urgent inspection,Monday,4,Sanitation,32
+CMP1404,Jubilee Hills,Garbage,Medium,2026-01-20 03:42:06,,38,No,,Environment,37195.35,3,Thomas Lamb,In Progress,Requires urgent inspection,Tuesday,3,Sanitation,24
+CMP1405,Himayatnagar,Sewage,Medium,2026-02-08 08:44:40,,0,No,,Water,35220.05,7,Alan Casey,Pending,Requires urgent inspection,Sunday,8,Sanitation,5
+CMP1406,Malakpet,Noise,Medium,2026-01-22 13:21:05,2026-02-21 13:21:05,100,Yes,5.0,Sanitation,32158.53,1,Mrs. Dorothy Martin,Completed,Follow-up needed,Thursday,13,Environment,30
+CMP1407,Amberpet,Water Leakage,Low,2026-01-31 07:20:36,2026-02-27 07:20:36,100,Yes,3.0,Environment,43226.62,5,Derek Underwood,Completed,No additional remarks,Saturday,7,Infrastructure,27
+CMP1408,Banjara Hills,Water Leakage,Medium,2026-01-02 03:24:00,2026-01-25 03:24:00,100,Yes,3.0,Roads,21065.06,1,Michael Brown,Completed,Needs contractor approval,Friday,3,Infrastructure,23
+CMP1409,Jubilee Hills,Traffic Jam,High,2026-02-02 02:02:33,,0,No,,Sanitation,13470.87,1,Miguel Adams,Pending,No additional remarks,Monday,2,Traffic,11
+CMP1410,Secunderabad,Traffic Jam,High,2026-02-09 22:17:56,2026-02-19 22:17:56,100,Yes,4.0,Roads,30272.75,2,Eric Smith,Completed,Requires urgent inspection,Monday,22,Traffic,10
+CMP1411,Amberpet,Street Lights,High,2026-01-28 07:14:00,2026-02-09 07:14:00,100,Yes,4.0,Water,25993.5,1,Kenneth Crawford,Completed,Follow-up needed,Wednesday,7,Infrastructure,12
+CMP1412,Himayatnagar,Road Damage,High,2026-01-18 08:44:47,,38,No,,Sanitation,38773.86,8,Corey Kelly,In Progress,Follow-up needed,Sunday,8,Infrastructure,26
+CMP1413,Mehdipatnam,Noise,Low,2026-01-04 14:23:19,,39,No,,Municipal,37955.29,1,Mrs. Dorothy Martin,In Progress,Needs contractor approval,Sunday,14,Environment,40
+CMP1414,Banjara Hills,Pollution,Low,2026-01-08 00:27:55,2026-02-04 00:27:55,100,Yes,3.0,Environment,34582.87,2,Derrick Carroll,Completed,No additional remarks,Thursday,0,Environment,27
+CMP1415,Jubilee Hills,Pollution,High,2026-02-06 06:00:08,,26,No,,Traffic,33483.71,1,Patricia Anderson DDS,In Progress,Needs contractor approval,Friday,6,Environment,7
+CMP1416,Ameerpet,Street Lights,Medium,2026-01-06 04:14:48,2026-02-02 04:14:48,100,Yes,3.0,Environment,42661.3,5,Eric Smith,Completed,Needs contractor approval,Tuesday,4,Infrastructure,27
+CMP1417,Malakpet,Illegal Parking,High,2026-01-18 19:37:39,2026-02-14 19:37:39,100,Yes,3.0,Municipal,33302.5,4,Mrs. Dorothy Martin,Completed,Needs contractor approval,Sunday,19,Traffic,27
+CMP1418,Malakpet,Traffic Jam,High,2026-01-29 10:44:16,,0,No,,Municipal,32383.33,5,William Matthews,Pending,Follow-up needed,Thursday,10,Traffic,15
+CMP1419,Gachibowli,Street Lights,High,2026-01-14 02:05:40,,22,No,,Roads,11192.33,9,Lindsey Crawford,In Progress,Follow-up needed,Wednesday,2,Infrastructure,30
+CMP1420,Begumpet,Illegal Parking,Low,2026-01-29 11:43:10,,53,No,,Water,38809.7,2,Derek Underwood,In Progress,No additional remarks,Thursday,11,Traffic,15
+CMP1421,Charminar,Street Lights,High,2026-01-16 16:56:24,2026-01-26 16:56:24,100,Yes,3.0,Traffic,44734.23,1,Erin Serrano,Completed,Requires urgent inspection,Friday,16,Infrastructure,10
+CMP1422,Madhapur,Illegal Parking,High,2026-01-26 09:00:30,,0,No,,Roads,25934.76,7,Chad Rodriguez,Pending,Needs contractor approval,Monday,9,Traffic,18
+CMP1423,Gachibowli,Road Damage,Medium,2026-02-02 21:02:54,,0,No,,Municipal,46872.28,5,Juan Garza,Pending,No additional remarks,Monday,21,Infrastructure,10
+CMP1424,LB Nagar,Traffic Jam,Low,2026-02-08 07:19:10,2026-03-07 07:19:10,100,Yes,4.0,Sanitation,48561.43,6,Victoria Morris,Completed,Needs contractor approval,Sunday,7,Traffic,27
+CMP1425,Secunderabad,Garbage,High,2026-01-03 23:50:50,,0,No,,Sanitation,44880.07,3,Derrick Carroll,Pending,Requires urgent inspection,Saturday,23,Sanitation,40
+CMP1426,Tolichowki,Sewage,Low,2026-01-13 11:14:12,2026-01-16 11:14:12,100,Yes,3.0,Environment,15577.06,10,Alan Casey,Completed,Needs contractor approval,Tuesday,11,Sanitation,3
+CMP1427,Charminar,Traffic Jam,Low,2026-01-17 22:49:05,,35,No,,Traffic,18143.68,5,Joseph Yang,In Progress,Follow-up needed,Saturday,22,Traffic,26
+CMP1428,SR Nagar,Noise,Medium,2026-01-14 01:21:18,2026-02-11 01:21:18,100,Yes,4.0,Roads,22584.2,6,Cynthia Williams,Completed,No additional remarks,Wednesday,1,Environment,28
+CMP1429,Banjara Hills,Sewage,Medium,2026-01-24 21:50:52,,0,No,,Roads,35785.23,5,Corey Kelly,Pending,Requires urgent inspection,Saturday,21,Sanitation,19
+CMP1430,LB Nagar,Garbage,Low,2026-02-02 17:16:05,,38,No,,Roads,7460.2,6,Randall Reed,In Progress,No additional remarks,Monday,17,Sanitation,11
+CMP1431,Malakpet,Illegal Parking,High,2026-01-15 00:55:17,,0,No,,Environment,37757.1,1,Victoria Ramirez,Pending,Needs contractor approval,Thursday,0,Traffic,29
+CMP1432,Gachibowli,Sewage,High,2026-02-12 12:58:53,2026-03-12 12:58:53,100,Yes,3.0,Water,12502.18,4,Michael Brown,Completed,Needs contractor approval,Thursday,12,Sanitation,28
+CMP1433,Begumpet,Street Lights,Medium,2026-01-30 22:26:59,,58,No,,Electricity,47450.55,9,Victoria Morris,In Progress,No additional remarks,Friday,22,Infrastructure,13
+CMP1434,Begumpet,Pollution,Medium,2026-01-14 22:11:04,,0,No,,Electricity,43972.79,10,Karen Sanchez,Pending,Requires urgent inspection,Wednesday,22,Environment,29
+CMP1435,Tolichowki,Road Damage,High,2026-02-09 02:49:44,2026-02-11 02:49:44,100,Yes,3.0,Sanitation,49687.75,4,Eric Smith,Completed,Needs contractor approval,Monday,2,Infrastructure,2
+CMP1436,Jubilee Hills,Water Leakage,Low,2026-01-20 21:56:56,,0,No,,Environment,6910.57,10,Chad Rodriguez,Pending,Needs contractor approval,Tuesday,21,Infrastructure,23
+CMP1437,Malakpet,Traffic Jam,High,2026-01-06 05:19:01,,0,No,,Traffic,29995.68,4,Tiffany Henson,Pending,Needs contractor approval,Tuesday,5,Traffic,38
+CMP1438,SR Nagar,Illegal Parking,High,2026-02-04 00:34:11,,30,No,,Water,24475.64,6,Ashley Daniels,In Progress,Requires urgent inspection,Wednesday,0,Traffic,9
+CMP1439,Ameerpet,Water Leakage,Low,2026-01-26 12:51:51,2026-02-08 12:51:51,100,Yes,4.0,Roads,10461.18,6,Victoria Morris,Completed,Needs contractor approval,Monday,12,Infrastructure,13
+CMP1440,Jubilee Hills,Noise,Medium,2026-02-04 08:52:21,,0,No,,Electricity,21814.47,1,Leslie Taylor,Pending,Follow-up needed,Wednesday,8,Environment,9
+CMP1441,Secunderabad,Traffic Jam,Low,2026-01-24 20:27:49,,59,No,,Water,45155.66,8,Jesus Gomez,In Progress,Follow-up needed,Saturday,20,Traffic,19
+CMP1442,Malakpet,Sewage,High,2026-02-07 03:50:02,,0,No,,Roads,590.57,9,Mrs. Dorothy Martin,Pending,Needs contractor approval,Saturday,3,Sanitation,6
+CMP1443,Amberpet,Road Damage,Medium,2026-01-10 22:30:31,,60,No,,Roads,48361.93,9,Ashley Daniels,In Progress,Follow-up needed,Saturday,22,Infrastructure,33
+CMP1444,Kukatpally,Garbage,Low,2026-01-24 05:28:01,,73,No,,Municipal,8523.81,9,Corey Kelly,In Progress,Needs contractor approval,Saturday,5,Sanitation,20
+CMP1445,Gachibowli,Noise,Medium,2026-01-23 06:58:11,,20,No,,Roads,1147.98,3,Victoria Ramirez,In Progress,Needs contractor approval,Friday,6,Environment,21
+CMP1446,Gachibowli,Sewage,Medium,2026-01-08 18:17:42,,37,No,,Municipal,33915.42,9,Isaac Conner,In Progress,Follow-up needed,Thursday,18,Sanitation,35
+CMP1447,Amberpet,Water Leakage,Low,2026-01-04 00:48:32,,0,No,,Environment,12142.34,6,Miguel Adams,Pending,Requires urgent inspection,Sunday,0,Infrastructure,40
+CMP1448,Tolichowki,Pollution,High,2026-01-17 01:56:23,,0,No,,Electricity,38295.73,3,Tiffany Henson,Pending,Follow-up needed,Saturday,1,Environment,27
+CMP1449,Gachibowli,Street Lights,Medium,2026-01-26 22:26:24,,40,No,,Sanitation,47491.33,6,Mrs. Dorothy Martin,In Progress,Follow-up needed,Monday,22,Infrastructure,17
+CMP1450,LB Nagar,Water Leakage,High,2026-01-29 08:39:38,2026-02-10 08:39:38,100,Yes,3.0,Sanitation,10694.28,7,Lindsey Crawford,Completed,Needs contractor approval,Thursday,8,Infrastructure,12
+CMP1451,Amberpet,Noise,Low,2026-02-05 22:53:03,,43,No,,Traffic,41231.57,4,Olivia Decker,In Progress,Needs contractor approval,Thursday,22,Environment,7
+CMP1452,Gachibowli,Garbage,Medium,2026-02-07 06:24:42,,31,No,,Municipal,39194.93,5,Juan Garza,In Progress,Follow-up needed,Saturday,6,Sanitation,6
+CMP1453,Amberpet,Pollution,Medium,2026-01-05 05:02:06,,54,No,,Electricity,4427.32,10,Isaac Conner,In Progress,Follow-up needed,Monday,5,Environment,39
+CMP1454,Kukatpally,Street Lights,High,2026-01-16 23:10:00,,0,No,,Sanitation,38355.04,4,Joseph Yang,Pending,No additional remarks,Friday,23,Infrastructure,27
+CMP1455,Charminar,Noise,High,2026-01-04 19:32:11,2026-01-07 19:32:11,100,Yes,4.0,Traffic,24637.46,6,Robert Paul,Completed,Follow-up needed,Sunday,19,Environment,3
+CMP1456,Jubilee Hills,Sewage,Low,2026-02-13 14:40:32,,0,No,,Municipal,17732.72,10,Jesus Gomez,Pending,No additional remarks,Friday,14,Sanitation,0
+CMP1457,LB Nagar,Road Damage,High,2026-01-29 18:19:31,,43,No,,Traffic,11477.25,8,Randall Reed,In Progress,Requires urgent inspection,Thursday,18,Infrastructure,14
+CMP1458,Banjara Hills,Pollution,High,2026-02-11 22:11:44,,0,No,,Water,45193.25,2,Donna Martinez,Pending,Needs contractor approval,Wednesday,22,Environment,1
+CMP1459,Gachibowli,Pollution,High,2026-02-01 18:18:07,,0,No,,Electricity,8325.65,2,Melissa Reed,Pending,No additional remarks,Sunday,18,Environment,11
+CMP1460,Tolichowki,Garbage,Medium,2026-02-05 21:38:12,,26,No,,Roads,18277.81,7,Kenneth Crawford,In Progress,No additional remarks,Thursday,21,Sanitation,7
+CMP1461,Secunderabad,Water Leakage,Medium,2026-01-22 13:46:08,,0,No,,Environment,16566.35,10,Jennifer Holloway,Pending,Follow-up needed,Thursday,13,Infrastructure,22
+CMP1462,Madhapur,Street Lights,High,2026-01-21 04:51:52,,0,No,,Environment,47587.21,2,Chad Rodriguez,Pending,Requires urgent inspection,Wednesday,4,Infrastructure,23
+CMP1463,Banjara Hills,Pollution,Low,2026-01-12 16:34:41,2026-02-11 16:34:41,100,Yes,3.0,Traffic,29094.35,1,Tiffany Henson,Completed,Requires urgent inspection,Monday,16,Environment,30
+CMP1464,Secunderabad,Street Lights,Low,2026-01-16 08:55:32,2026-02-08 08:55:32,100,Yes,5.0,Municipal,14349.82,3,Corey Kelly,Completed,Requires urgent inspection,Friday,8,Infrastructure,23
+CMP1465,LB Nagar,Traffic Jam,High,2026-02-06 00:02:00,2026-02-16 00:02:00,100,Yes,5.0,Roads,19276.94,3,Emily Fields DVM,Completed,Requires urgent inspection,Friday,0,Traffic,10
+CMP1466,LB Nagar,Traffic Jam,Medium,2026-01-22 22:52:29,,0,No,,Roads,23362.13,10,Lisa Rose,Pending,Requires urgent inspection,Thursday,22,Traffic,21
+CMP1467,Ameerpet,Street Lights,Low,2026-02-13 12:45:05,,42,No,,Environment,40392.31,2,Gina Rivera,In Progress,No additional remarks,Friday,12,Infrastructure,0
+CMP1468,Secunderabad,Traffic Jam,Medium,2026-01-18 09:57:02,,0,No,,Environment,19698.66,7,Olivia Decker,Pending,Needs contractor approval,Sunday,9,Traffic,26
+CMP1469,Jubilee Hills,Traffic Jam,Medium,2026-01-27 13:42:50,,26,No,,Sanitation,30496.51,10,Jennifer Holloway,In Progress,Follow-up needed,Tuesday,13,Traffic,17
+CMP1470,Amberpet,Illegal Parking,Low,2026-01-30 15:39:19,2026-02-02 15:39:19,100,Yes,4.0,Traffic,20121.89,10,Melissa Howell,Completed,No additional remarks,Friday,15,Traffic,3
+CMP1471,Jubilee Hills,Noise,Low,2026-01-26 20:39:22,,0,No,,Environment,16907.3,7,Randall Reed,Pending,Needs contractor approval,Monday,20,Environment,17
+CMP1472,Kukatpally,Garbage,High,2026-01-19 08:46:20,,22,No,,Roads,14786.05,6,Cynthia Williams,In Progress,Needs contractor approval,Monday,8,Sanitation,25
+CMP1473,Himayatnagar,Illegal Parking,High,2026-01-12 06:19:39,2026-02-11 06:19:39,100,Yes,5.0,Municipal,7133.91,2,Donna Martinez,Completed,No additional remarks,Monday,6,Traffic,30
+CMP1474,Begumpet,Noise,Low,2026-01-06 12:14:53,2026-01-08 12:14:53,100,Yes,4.0,Electricity,40631.77,10,Robert Paul,Completed,No additional remarks,Tuesday,12,Environment,2
+CMP1475,Charminar,Illegal Parking,Low,2026-01-28 03:48:23,2026-02-12 03:48:23,100,Yes,4.0,Electricity,25843.64,6,Martha Powell,Completed,Follow-up needed,Wednesday,3,Traffic,15
+CMP1476,Charminar,Traffic Jam,Low,2026-01-13 21:48:28,,0,No,,Roads,31898.98,3,Erin Serrano,Pending,Follow-up needed,Tuesday,21,Traffic,30
+CMP1477,Ameerpet,Noise,High,2026-01-19 22:00:08,,0,No,,Roads,46107.83,10,Tiffany Henson,Pending,Follow-up needed,Monday,22,Environment,24
+CMP1478,Mehdipatnam,Road Damage,Medium,2026-02-05 09:52:33,,0,No,,Traffic,22620.1,6,Lisa Rose,Pending,Needs contractor approval,Thursday,9,Infrastructure,8
+CMP1479,Madhapur,Sewage,High,2026-01-03 01:46:39,,0,No,,Electricity,7916.08,9,Mrs. Dorothy Martin,Pending,Requires urgent inspection,Saturday,1,Sanitation,41
+CMP1480,Himayatnagar,Street Lights,Medium,2026-01-31 00:47:17,,0,No,,Sanitation,3296.37,6,Brandy Short,Pending,Requires urgent inspection,Saturday,0,Infrastructure,13
+CMP1481,Charminar,Illegal Parking,High,2026-01-06 19:11:55,,0,No,,Water,47468.08,10,Melissa Howell,Pending,Requires urgent inspection,Tuesday,19,Traffic,37
+CMP1482,Madhapur,Road Damage,High,2026-01-27 04:33:43,,0,No,,Traffic,15365.27,4,Joseph Yang,Pending,Needs contractor approval,Tuesday,4,Infrastructure,17
+CMP1483,Begumpet,Traffic Jam,Low,2026-01-03 04:22:41,,0,No,,Roads,17139.63,1,Martha Powell,Pending,Follow-up needed,Saturday,4,Traffic,41
+CMP1484,Tolichowki,Traffic Jam,Low,2026-01-25 19:42:04,,0,No,,Municipal,30872.23,3,Emily Fields DVM,Pending,Needs contractor approval,Sunday,19,Traffic,18
+CMP1485,Ameerpet,Water Leakage,Medium,2026-02-01 14:09:37,,0,No,,Traffic,42287.33,3,Corey Kelly,Pending,No additional remarks,Sunday,14,Infrastructure,12
+CMP1486,Charminar,Street Lights,Low,2026-01-07 03:14:00,,78,No,,Municipal,43701.7,10,Robert Paul,In Progress,Follow-up needed,Wednesday,3,Infrastructure,37
+CMP1487,Begumpet,Sewage,High,2026-02-12 02:52:07,,36,No,,Roads,22455.55,6,Martha Powell,In Progress,No additional remarks,Thursday,2,Sanitation,1
+CMP1488,Jubilee Hills,Street Lights,High,2026-01-27 16:27:56,,0,No,,Roads,1033.08,7,Elizabeth Lynch,Pending,Needs contractor approval,Tuesday,16,Infrastructure,17
+CMP1489,Tolichowki,Garbage,Medium,2026-01-19 23:54:01,,70,No,,Water,21291.5,5,Sherry Turner,In Progress,Requires urgent inspection,Monday,23,Sanitation,24
+CMP1490,Himayatnagar,Garbage,Medium,2026-02-09 14:02:45,2026-02-26 14:02:45,100,Yes,5.0,Traffic,19359.26,4,Gina Rivera,Completed,Requires urgent inspection,Monday,14,Sanitation,17
+CMP1491,Ameerpet,Traffic Jam,Low,2026-02-07 09:40:28,2026-03-02 09:40:28,100,Yes,3.0,Environment,46303.77,5,Mr. Lee Torres DDS,Completed,Follow-up needed,Saturday,9,Traffic,23
+CMP1492,Mehdipatnam,Traffic Jam,Low,2026-01-01 13:29:06,,0,No,,Water,8073.31,2,Erin Serrano,Pending,Requires urgent inspection,Thursday,13,Traffic,43
+CMP1493,Begumpet,Noise,High,2026-01-09 10:44:03,2026-01-31 10:44:03,100,Yes,3.0,Sanitation,49064.23,8,William Matthews,Completed,No additional remarks,Friday,10,Environment,22
+CMP1494,LB Nagar,Illegal Parking,Low,2026-01-07 02:45:09,,0,No,,Traffic,7140.01,9,Victoria Ramirez,Pending,No additional remarks,Wednesday,2,Traffic,37
+CMP1495,Amberpet,Street Lights,Low,2026-01-16 19:12:04,,0,No,,Water,3037.31,10,Ryan Estrada,Pending,Follow-up needed,Friday,19,Infrastructure,27
+CMP1496,Jubilee Hills,Water Leakage,High,2026-01-17 18:33:04,2026-01-19 18:33:04,100,Yes,3.0,Water,2542.22,5,Grant Olson,Completed,No additional remarks,Saturday,18,Infrastructure,2
+CMP1497,Ameerpet,Traffic Jam,High,2026-01-25 20:22:36,,53,No,,Electricity,46408.05,4,Juan Garza,In Progress,Needs contractor approval,Sunday,20,Traffic,18
+CMP1498,Madhapur,Traffic Jam,Medium,2026-02-08 15:36:23,,0,No,,Roads,13183.32,2,Leslie Taylor,Pending,Follow-up needed,Sunday,15,Traffic,5
+CMP1499,Amberpet,Traffic Jam,Low,2026-01-13 10:26:54,2026-01-15 10:26:54,100,Yes,4.0,Environment,9656.47,7,Michael Brown,Completed,Follow-up needed,Tuesday,10,Traffic,2
+CMP1500,Mehdipatnam,Illegal Parking,Low,2026-01-12 15:27:17,2026-02-03 15:27:17,100,Yes,5.0,Roads,19249.83,3,Ryan Estrada,Completed,Requires urgent inspection,Monday,15,Traffic,22
+CMP1501,Amberpet,Sewage,Medium,2026-01-25 14:59:50,2026-01-27 14:59:50,100,Yes,5.0,Roads,40854.37,7,Patricia Anderson DDS,Completed,No additional remarks,Sunday,14,Sanitation,2
+CMP1502,Gachibowli,Noise,Medium,2026-01-26 02:52:15,,80,No,,Water,30079.5,7,Corey Kelly,In Progress,Follow-up needed,Monday,2,Environment,18
+CMP1503,Jubilee Hills,Water Leakage,High,2026-01-02 04:54:23,,0,No,,Water,39681.96,5,Alan Casey,Pending,No additional remarks,Friday,4,Infrastructure,42
+CMP1504,LB Nagar,Noise,High,2026-01-18 07:12:58,,69,No,,Water,11017.49,5,Lance Mcconnell,In Progress,Needs contractor approval,Sunday,7,Environment,26
+CMP1505,Secunderabad,Street Lights,Medium,2026-01-02 18:44:06,2026-01-11 18:44:06,100,Yes,3.0,Municipal,32260.98,6,Olivia Decker,Completed,Follow-up needed,Friday,18,Infrastructure,9
+CMP1506,Malakpet,Pollution,High,2026-01-08 09:16:44,,0,No,,Roads,24607.53,4,Tiffany Henson,Pending,No additional remarks,Thursday,9,Environment,36
+CMP1507,Malakpet,Road Damage,High,2026-02-10 06:46:55,,72,No,,Municipal,9704.4,6,Eric Smith,In Progress,No additional remarks,Tuesday,6,Infrastructure,3
+CMP1508,Himayatnagar,Water Leakage,High,2026-01-28 02:13:34,,77,No,,Municipal,26664.03,10,Gina Rivera,In Progress,Needs contractor approval,Wednesday,2,Infrastructure,16
+CMP1509,Begumpet,Pollution,High,2026-01-11 16:29:09,2026-01-19 16:29:09,100,Yes,3.0,Water,10233.8,10,Belinda Green,Completed,Follow-up needed,Sunday,16,Environment,8
+CMP1510,Malakpet,Road Damage,Low,2026-01-19 05:46:11,,47,No,,Municipal,42332.97,8,Juan Garza,In Progress,Needs contractor approval,Monday,5,Infrastructure,25
+CMP1511,Jubilee Hills,Road Damage,High,2026-02-07 00:56:58,,0,No,,Sanitation,16263.59,1,Jesus Gomez,Pending,Follow-up needed,Saturday,0,Infrastructure,6
+CMP1512,SR Nagar,Pollution,High,2026-01-29 12:33:25,,71,No,,Electricity,14906.9,1,Melissa Howell,In Progress,No additional remarks,Thursday,12,Environment,15
+CMP1513,Secunderabad,Water Leakage,Low,2026-01-01 04:38:07,2026-01-22 04:38:07,100,Yes,4.0,Sanitation,36758.36,8,Corey Kelly,Completed,Requires urgent inspection,Thursday,4,Infrastructure,21
+CMP1514,Jubilee Hills,Road Damage,High,2026-01-01 23:17:06,,31,No,,Water,8380.1,8,Alan Casey,In Progress,No additional remarks,Thursday,23,Infrastructure,42
+CMP1515,Banjara Hills,Sewage,High,2026-02-09 14:02:04,2026-02-14 14:02:04,100,Yes,4.0,Water,6755.88,10,Helen Miller,Completed,Requires urgent inspection,Monday,14,Sanitation,5
+CMP1516,Kukatpally,Sewage,Medium,2026-01-20 02:30:51,2026-01-22 02:30:51,100,Yes,3.0,Sanitation,25302.18,9,Belinda Green,Completed,Needs contractor approval,Tuesday,2,Sanitation,2
+CMP1517,Himayatnagar,Sewage,Medium,2026-02-02 14:12:13,2026-03-04 14:12:13,100,Yes,4.0,Water,5687.51,8,Melissa Howell,Completed,Needs contractor approval,Monday,14,Sanitation,30
+CMP1518,LB Nagar,Garbage,Medium,2026-02-10 13:59:24,,32,No,,Environment,25132.44,9,William Matthews,In Progress,Needs contractor approval,Tuesday,13,Sanitation,3
+CMP1519,Himayatnagar,Garbage,Low,2026-01-19 05:43:12,,0,No,,Traffic,13203.28,2,Olivia Decker,Pending,No additional remarks,Monday,5,Sanitation,25
+CMP1520,SR Nagar,Traffic Jam,Medium,2026-01-20 16:41:14,2026-01-24 16:41:14,100,Yes,5.0,Roads,23309.03,4,Belinda Green,Completed,No additional remarks,Tuesday,16,Traffic,4
+CMP1521,Secunderabad,Sewage,Medium,2026-01-29 01:21:55,2026-02-07 01:21:55,100,Yes,5.0,Municipal,24159.43,1,Tiffany Henson,Completed,No additional remarks,Thursday,1,Sanitation,9
+CMP1522,Himayatnagar,Road Damage,High,2026-01-23 06:08:13,2026-02-08 06:08:13,100,Yes,3.0,Sanitation,15883.96,1,Leslie Taylor,Completed,Requires urgent inspection,Friday,6,Infrastructure,16
+CMP1523,Begumpet,Illegal Parking,High,2026-01-04 22:50:28,,0,No,,Municipal,1438.76,4,Helen Miller,Pending,Requires urgent inspection,Sunday,22,Traffic,39
+CMP1524,Begumpet,Sewage,Low,2026-02-09 17:04:33,2026-03-06 17:04:33,100,Yes,5.0,Water,28078.84,8,Robert Paul,Completed,Needs contractor approval,Monday,17,Sanitation,25
+CMP1525,Begumpet,Illegal Parking,High,2026-02-08 17:41:02,,48,No,,Roads,11168.18,3,Lindsey Crawford,In Progress,Follow-up needed,Sunday,17,Traffic,5
+CMP1526,Ameerpet,Road Damage,Low,2026-01-23 13:54:23,,56,No,,Municipal,23060.39,7,Kenneth Crawford,In Progress,Needs contractor approval,Friday,13,Infrastructure,21
+CMP1527,Charminar,Traffic Jam,Medium,2026-02-01 19:05:22,,0,No,,Water,31972.41,3,Lance Mcconnell,Pending,No additional remarks,Sunday,19,Traffic,11
+CMP1528,Tolichowki,Water Leakage,Medium,2026-01-28 12:37:12,,59,No,,Electricity,7490.44,6,Mr. Lee Torres DDS,In Progress,Requires urgent inspection,Wednesday,12,Infrastructure,16
+CMP1529,Banjara Hills,Noise,Low,2026-02-07 00:39:09,,0,No,,Water,12905.65,9,Donna Martinez,Pending,No additional remarks,Saturday,0,Environment,6
+CMP1530,Kukatpally,Traffic Jam,Low,2026-02-12 12:28:26,,22,No,,Roads,4405.84,3,Andrew Clark,In Progress,Requires urgent inspection,Thursday,12,Traffic,1
+CMP1531,Banjara Hills,Street Lights,Low,2026-02-09 08:13:39,2026-02-10 08:13:39,100,Yes,4.0,Sanitation,36078.94,6,William Matthews,Completed,Follow-up needed,Monday,8,Infrastructure,1
+CMP1532,Himayatnagar,Pollution,Low,2026-01-27 13:09:02,,0,No,,Environment,20085.87,2,Joseph Yang,Pending,Follow-up needed,Tuesday,13,Environment,17
+CMP1533,Tolichowki,Pollution,Medium,2026-01-14 01:24:40,2026-01-31 01:24:40,100,Yes,4.0,Roads,45152.27,4,Mrs. Dorothy Martin,Completed,Needs contractor approval,Wednesday,1,Environment,17
+CMP1534,Mehdipatnam,Garbage,High,2026-01-19 02:39:04,2026-01-29 02:39:04,100,Yes,4.0,Water,20294.96,9,Olivia Decker,Completed,Follow-up needed,Monday,2,Sanitation,10
+CMP1535,Gachibowli,Noise,Medium,2026-02-01 00:27:37,2026-02-22 00:27:37,100,Yes,4.0,Electricity,18704.8,1,Melissa Howell,Completed,Requires urgent inspection,Sunday,0,Environment,21
+CMP1536,SR Nagar,Traffic Jam,Low,2026-02-08 22:54:16,2026-03-07 22:54:16,100,Yes,5.0,Municipal,12827.67,10,Isaac Conner,Completed,Follow-up needed,Sunday,22,Traffic,27
+CMP1537,Secunderabad,Sewage,Medium,2026-01-18 05:40:41,,0,No,,Environment,31878.88,5,Robert Paul,Pending,Follow-up needed,Sunday,5,Sanitation,26
+CMP1538,Himayatnagar,Sewage,High,2026-01-29 17:46:32,,27,No,,Traffic,687.66,7,Victoria Morris,In Progress,Needs contractor approval,Thursday,17,Sanitation,15
+CMP1539,Begumpet,Water Leakage,Medium,2026-02-09 23:15:53,,65,No,,Water,27716.01,8,Chad Rodriguez,In Progress,Follow-up needed,Monday,23,Infrastructure,3
+CMP1540,LB Nagar,Sewage,Low,2026-01-09 19:38:59,,40,No,,Sanitation,1812.17,3,Brandy Short,In Progress,Needs contractor approval,Friday,19,Sanitation,34
+CMP1541,Himayatnagar,Traffic Jam,Medium,2026-02-09 12:06:28,2026-02-12 12:06:28,100,Yes,4.0,Environment,39490.62,7,Chad Rodriguez,Completed,Follow-up needed,Monday,12,Traffic,3
+CMP1542,Gachibowli,Illegal Parking,Medium,2026-01-10 03:54:20,,0,No,,Water,35920.66,2,Jennifer Holloway,Pending,Needs contractor approval,Saturday,3,Traffic,34
+CMP1543,Ameerpet,Water Leakage,Low,2026-02-11 04:58:47,,0,No,,Water,10641.93,6,Grant Olson,Pending,Requires urgent inspection,Wednesday,4,Infrastructure,2
+CMP1544,Malakpet,Sewage,Low,2026-01-29 01:26:54,,0,No,,Municipal,16173.01,1,Gina Rivera,Pending,No additional remarks,Thursday,1,Sanitation,15
+CMP1545,Himayatnagar,Illegal Parking,High,2026-01-13 19:24:09,,39,No,,Water,3124.9,1,Corey Kelly,In Progress,No additional remarks,Tuesday,19,Traffic,30
+CMP1546,Tolichowki,Pollution,Low,2026-01-25 17:04:42,,0,No,,Municipal,6425.6,9,Cynthia Williams,Pending,No additional remarks,Sunday,17,Environment,19
+CMP1547,Malakpet,Sewage,Low,2026-02-07 02:08:49,,0,No,,Traffic,4003.52,9,Corey Kelly,Pending,Needs contractor approval,Saturday,2,Sanitation,6
+CMP1548,Madhapur,Traffic Jam,Medium,2026-01-15 04:42:01,,0,No,,Municipal,2219.04,9,Cynthia Williams,Pending,Requires urgent inspection,Thursday,4,Traffic,29
+CMP1549,Begumpet,Pollution,Medium,2026-01-03 21:52:51,,35,No,,Electricity,2635.45,2,Kenneth Crawford,In Progress,Follow-up needed,Saturday,21,Environment,40
+CMP1550,Malakpet,Illegal Parking,High,2026-01-26 18:52:52,,0,No,,Sanitation,35614.08,9,Robert Paul,Pending,Requires urgent inspection,Monday,18,Traffic,17
+CMP1551,Mehdipatnam,Water Leakage,Low,2026-01-18 00:53:25,,0,No,,Municipal,17711.51,5,William Harris,Pending,Needs contractor approval,Sunday,0,Infrastructure,26
+CMP1552,Ameerpet,Illegal Parking,Medium,2026-02-03 18:58:57,2026-02-28 18:58:57,100,Yes,4.0,Traffic,14915.78,3,Joseph Yang,Completed,Follow-up needed,Tuesday,18,Traffic,25
+CMP1553,Malakpet,Water Leakage,High,2026-01-11 18:00:13,,0,No,,Traffic,19356.73,9,Emily Fields DVM,Pending,Requires urgent inspection,Sunday,18,Infrastructure,32
+CMP1554,Ameerpet,Noise,Medium,2026-01-28 08:37:39,,0,No,,Roads,49091.9,7,Robert Paul,Pending,Follow-up needed,Wednesday,8,Environment,16
+CMP1555,Charminar,Pollution,Medium,2026-02-03 23:44:20,,0,No,,Municipal,39425.09,5,Joseph Yang,Pending,Needs contractor approval,Tuesday,23,Environment,9
+CMP1556,Kukatpally,Road Damage,Medium,2026-01-02 11:06:25,,0,No,,Electricity,38043.62,3,Grant Olson,Pending,No additional remarks,Friday,11,Infrastructure,42
+CMP1557,Madhapur,Street Lights,Low,2026-01-21 18:39:04,,0,No,,Municipal,48070.59,9,Alan Casey,Pending,Requires urgent inspection,Wednesday,18,Infrastructure,22
+CMP1558,Gachibowli,Illegal Parking,High,2026-01-16 20:40:05,,0,No,,Roads,11887.46,4,Emily Fields DVM,Pending,Follow-up needed,Friday,20,Traffic,27
+CMP1559,Madhapur,Water Leakage,Medium,2026-02-02 15:55:59,,26,No,,Water,32824.61,7,Kenneth Crawford,In Progress,Follow-up needed,Monday,15,Infrastructure,11
+CMP1560,Charminar,Sewage,Medium,2026-01-22 11:49:56,2026-02-06 11:49:56,100,Yes,5.0,Roads,1163.35,1,Martha Powell,Completed,No additional remarks,Thursday,11,Sanitation,15
+CMP1561,Kukatpally,Traffic Jam,High,2026-01-19 17:42:50,,79,No,,Environment,15177.21,5,Jennifer Holloway,In Progress,Needs contractor approval,Monday,17,Traffic,25
+CMP1562,Mehdipatnam,Road Damage,High,2026-01-27 11:01:10,,28,No,,Traffic,30256.83,4,Mrs. Dorothy Martin,In Progress,Needs contractor approval,Tuesday,11,Infrastructure,17
+CMP1563,SR Nagar,Traffic Jam,Low,2026-01-04 08:45:54,,0,No,,Sanitation,30264.08,1,Derrick Carroll,Pending,Needs contractor approval,Sunday,8,Traffic,40
+CMP1564,Jubilee Hills,Illegal Parking,Low,2026-01-23 16:19:27,,0,No,,Roads,44711.8,9,Thomas Lamb,Pending,Needs contractor approval,Friday,16,Traffic,21
+CMP1565,LB Nagar,Road Damage,Medium,2026-01-03 09:35:27,,0,No,,Environment,18551.51,10,Jesus Gomez,Pending,Follow-up needed,Saturday,9,Infrastructure,41
+CMP1566,Banjara Hills,Illegal Parking,Medium,2026-02-03 09:59:46,2026-02-13 09:59:46,100,Yes,3.0,Water,26841.44,9,Mrs. Dorothy Martin,Completed,Follow-up needed,Tuesday,9,Traffic,10
+CMP1567,Mehdipatnam,Illegal Parking,Medium,2026-01-13 13:00:15,,75,No,,Environment,12660.33,2,Erin Serrano,In Progress,Needs contractor approval,Tuesday,13,Traffic,31
+CMP1568,Himayatnagar,Garbage,Medium,2026-01-19 16:58:30,,51,No,,Electricity,1568.16,9,Erin Serrano,In Progress,Needs contractor approval,Monday,16,Sanitation,25
+CMP1569,LB Nagar,Illegal Parking,Low,2026-01-25 15:30:54,2026-02-05 15:30:54,100,Yes,5.0,Sanitation,12117.03,9,Erin Serrano,Completed,Requires urgent inspection,Sunday,15,Traffic,11
+CMP1570,Mehdipatnam,Street Lights,Low,2026-02-09 07:51:14,,38,No,,Roads,34687.03,4,Melissa Reed,In Progress,Needs contractor approval,Monday,7,Infrastructure,4
+CMP1571,Charminar,Illegal Parking,Medium,2026-01-14 00:52:45,2026-01-29 00:52:45,100,Yes,4.0,Electricity,44136.13,1,James Chapman,Completed,Requires urgent inspection,Wednesday,0,Traffic,15
+CMP1572,Secunderabad,Road Damage,Medium,2026-01-20 15:35:03,2026-02-09 15:35:03,100,Yes,5.0,Environment,47741.97,9,Karen Sanchez,Completed,No additional remarks,Tuesday,15,Infrastructure,20
+CMP1573,LB Nagar,Illegal Parking,Low,2026-01-25 04:09:36,2026-02-11 04:09:36,100,Yes,5.0,Municipal,39207.46,7,Tiffany Henson,Completed,Requires urgent inspection,Sunday,4,Traffic,17
+CMP1574,Charminar,Road Damage,Medium,2026-01-20 22:17:44,,0,No,,Municipal,45430.5,8,Lindsey Crawford,Pending,No additional remarks,Tuesday,22,Infrastructure,23
+CMP1575,Ameerpet,Street Lights,Low,2026-02-10 10:55:43,,0,No,,Water,23016.61,3,William Matthews,Pending,Needs contractor approval,Tuesday,10,Infrastructure,3
+CMP1576,Gachibowli,Road Damage,High,2026-01-31 02:02:17,,0,No,,Electricity,12489.55,8,Cynthia Williams,Pending,Follow-up needed,Saturday,2,Infrastructure,13
+CMP1577,Malakpet,Pollution,Medium,2026-02-12 13:19:45,,59,No,,Water,21830.72,7,Lisa Rose,In Progress,Needs contractor approval,Thursday,13,Environment,1
+CMP1578,Begumpet,Garbage,High,2026-01-02 12:12:56,,20,No,,Sanitation,33084.88,4,Sherry Turner,In Progress,Needs contractor approval,Friday,12,Sanitation,42
+CMP1579,Ameerpet,Road Damage,High,2026-01-01 15:02:05,,58,No,,Roads,40341.13,1,Helen Miller,In Progress,Needs contractor approval,Thursday,15,Infrastructure,43
+CMP1580,Malakpet,Pollution,High,2026-01-26 10:41:20,,0,No,,Municipal,22449.52,6,Lisa Rose,Pending,Needs contractor approval,Monday,10,Environment,18
+CMP1581,Amberpet,Road Damage,High,2026-01-11 01:47:04,,0,No,,Environment,39753.67,2,Mr. Lee Torres DDS,Pending,Follow-up needed,Sunday,1,Infrastructure,33
+CMP1582,Kukatpally,Road Damage,Low,2026-01-15 00:43:47,2026-01-17 00:43:47,100,Yes,3.0,Sanitation,42064.21,7,Grant Olson,Completed,Needs contractor approval,Thursday,0,Infrastructure,2
+CMP1583,Tolichowki,Pollution,High,2026-01-28 02:28:48,,0,No,,Traffic,18395.08,8,William Harris,Pending,Requires urgent inspection,Wednesday,2,Environment,16
+CMP1584,Mehdipatnam,Road Damage,High,2026-02-13 12:06:15,,0,No,,Municipal,49497.84,1,Sherry Turner,Pending,Needs contractor approval,Friday,12,Infrastructure,0
+CMP1585,Ameerpet,Noise,Medium,2026-01-20 21:39:51,,66,No,,Environment,32560.99,5,Victoria Ramirez,In Progress,Needs contractor approval,Tuesday,21,Environment,23
+CMP1586,Secunderabad,Street Lights,Medium,2026-01-17 22:16:04,,80,No,,Sanitation,24235.91,10,Lisa Rose,In Progress,Requires urgent inspection,Saturday,22,Infrastructure,26
+CMP1587,Madhapur,Street Lights,Low,2026-01-24 04:13:31,2026-02-20 04:13:31,100,Yes,3.0,Electricity,13368.94,10,Melissa Reed,Completed,No additional remarks,Saturday,4,Infrastructure,27
+CMP1588,Banjara Hills,Garbage,High,2026-02-09 02:57:39,,0,No,,Environment,44982.71,9,Alan Casey,Pending,No additional remarks,Monday,2,Sanitation,4
+CMP1589,LB Nagar,Street Lights,Medium,2026-01-26 05:05:21,,0,No,,Traffic,11634.29,10,Michael Brown,Pending,Needs contractor approval,Monday,5,Infrastructure,18
+CMP1590,Mehdipatnam,Pollution,Medium,2026-01-15 09:50:02,2026-01-25 09:50:02,100,Yes,3.0,Roads,31817.92,2,Chad Rodriguez,Completed,Follow-up needed,Thursday,9,Environment,10
+CMP1591,Kukatpally,Sewage,Medium,2026-01-16 06:35:47,2026-01-19 06:35:47,100,Yes,5.0,Municipal,4658.79,3,Brandy Short,Completed,No additional remarks,Friday,6,Sanitation,3
+CMP1592,Malakpet,Sewage,Low,2026-01-12 21:08:05,,33,No,,Municipal,37744.55,7,Michael Brown,In Progress,Follow-up needed,Monday,21,Sanitation,31
+CMP1593,Begumpet,Sewage,Low,2026-02-11 15:04:15,,68,No,,Roads,44357.94,6,Joseph Yang,In Progress,No additional remarks,Wednesday,15,Sanitation,2
+CMP1594,Tolichowki,Garbage,Low,2026-02-09 15:18:58,,0,No,,Environment,28652.02,2,Ryan Estrada,Pending,Requires urgent inspection,Monday,15,Sanitation,4
+CMP1595,Kukatpally,Illegal Parking,Low,2026-01-16 10:45:50,,0,No,,Roads,38632.3,6,Karen Sanchez,Pending,Needs contractor approval,Friday,10,Traffic,28
+CMP1596,Himayatnagar,Illegal Parking,Medium,2026-02-07 20:45:40,2026-02-26 20:45:40,100,Yes,4.0,Municipal,35600.29,3,Jennifer Holloway,Completed,Needs contractor approval,Saturday,20,Traffic,19
+CMP1597,Kukatpally,Pollution,Low,2026-01-11 10:06:14,2026-02-01 10:06:14,100,Yes,3.0,Traffic,15682.26,9,Randall Reed,Completed,Needs contractor approval,Sunday,10,Environment,21
+CMP1598,Ameerpet,Water Leakage,Low,2026-02-05 04:38:25,,0,No,,Traffic,14521.19,4,James Chapman,Pending,Requires urgent inspection,Thursday,4,Infrastructure,8
+CMP1599,Madhapur,Street Lights,Medium,2026-02-12 10:39:17,,0,No,,Sanitation,6279.04,4,Eric Smith,Pending,Requires urgent inspection,Thursday,10,Infrastructure,1
+CMP1600,LB Nagar,Garbage,High,2026-01-14 05:06:01,2026-02-03 05:06:01,100,Yes,3.0,Sanitation,31052.87,4,Corey Kelly,Completed,Needs contractor approval,Wednesday,5,Sanitation,20
+CMP1601,Tolichowki,Noise,Low,2026-01-26 17:11:50,,0,No,,Sanitation,34809.99,5,Joseph Yang,Pending,Requires urgent inspection,Monday,17,Environment,18
+CMP1602,Gachibowli,Road Damage,Low,2026-01-28 05:11:02,,0,No,,Traffic,27226.15,7,Brandy Short,Pending,Follow-up needed,Wednesday,5,Infrastructure,16
+CMP1603,Secunderabad,Noise,High,2026-01-20 08:20:14,,0,No,,Water,28538.14,4,Derek Underwood,Pending,Follow-up needed,Tuesday,8,Environment,24
+CMP1604,Banjara Hills,Traffic Jam,Medium,2026-01-12 15:37:21,,0,No,,Municipal,12329.1,7,Mr. Lee Torres DDS,Pending,Needs contractor approval,Monday,15,Traffic,32
+CMP1605,Kukatpally,Sewage,Medium,2026-01-17 13:18:26,,0,No,,Sanitation,47775.6,2,Grant Olson,Pending,No additional remarks,Saturday,13,Sanitation,27
+CMP1606,Begumpet,Illegal Parking,Medium,2026-01-15 14:00:25,,60,No,,Sanitation,29514.79,2,Emily Fields DVM,In Progress,Requires urgent inspection,Thursday,14,Traffic,29
+CMP1607,LB Nagar,Garbage,High,2026-01-31 12:27:04,2026-02-23 12:27:04,100,Yes,3.0,Traffic,16150.62,9,Cynthia Williams,Completed,Follow-up needed,Saturday,12,Sanitation,23
+CMP1608,Kukatpally,Noise,Medium,2026-01-23 11:19:05,,0,No,,Environment,5265.29,5,Lance Mcconnell,Pending,Follow-up needed,Friday,11,Environment,21
+CMP1609,Himayatnagar,Illegal Parking,Medium,2026-02-08 06:02:33,2026-02-22 06:02:33,100,Yes,3.0,Electricity,1143.65,1,Olivia Decker,Completed,Follow-up needed,Sunday,6,Traffic,14
+CMP1610,Mehdipatnam,Traffic Jam,High,2026-02-07 17:22:08,2026-02-17 17:22:08,100,Yes,4.0,Sanitation,17413.59,4,Lisa Rose,Completed,Needs contractor approval,Saturday,17,Traffic,10
+CMP1611,Madhapur,Road Damage,Low,2026-02-10 09:50:32,,63,No,,Traffic,7736.44,7,Thomas Lamb,In Progress,Follow-up needed,Tuesday,9,Infrastructure,3
+CMP1612,Jubilee Hills,Street Lights,Low,2026-02-13 06:12:38,2026-02-14 06:12:38,100,Yes,5.0,Traffic,8892.02,9,Victoria Morris,Completed,Requires urgent inspection,Friday,6,Infrastructure,1
+CMP1613,LB Nagar,Sewage,Low,2026-01-25 20:55:00,,0,No,,Roads,16993.4,9,Victoria Morris,Pending,Requires urgent inspection,Sunday,20,Sanitation,18
+CMP1614,Malakpet,Garbage,Medium,2026-01-29 06:11:47,2026-02-25 06:11:47,100,Yes,3.0,Sanitation,45120.57,1,Karen Sanchez,Completed,Needs contractor approval,Thursday,6,Sanitation,27
+CMP1615,Gachibowli,Water Leakage,High,2026-01-03 03:15:18,,0,No,,Traffic,33630.47,3,Kenneth Crawford,Pending,Needs contractor approval,Saturday,3,Infrastructure,41
+CMP1616,Malakpet,Water Leakage,Low,2026-02-07 08:34:25,,0,No,,Water,21040.4,8,Alan Casey,Pending,Requires urgent inspection,Saturday,8,Infrastructure,6
+CMP1617,Ameerpet,Street Lights,Low,2026-01-17 00:43:00,,28,No,,Water,7355.4,5,William Matthews,In Progress,Requires urgent inspection,Saturday,0,Infrastructure,27
+CMP1618,Madhapur,Illegal Parking,Low,2026-02-04 06:37:59,,76,No,,Water,35343.58,5,Lindsey Crawford,In Progress,Requires urgent inspection,Wednesday,6,Traffic,9
+CMP1619,Malakpet,Street Lights,High,2026-01-07 20:07:51,,0,No,,Environment,20585.87,5,Lisa Rose,Pending,No additional remarks,Wednesday,20,Infrastructure,36
+CMP1620,Kukatpally,Road Damage,High,2026-01-28 01:04:54,2026-02-06 01:04:54,100,Yes,4.0,Municipal,34738.35,5,Mr. Lee Torres DDS,Completed,No additional remarks,Wednesday,1,Infrastructure,9
+CMP1621,Banjara Hills,Noise,Medium,2026-01-27 16:23:10,,41,No,,Electricity,5604.4,1,Martha Powell,In Progress,No additional remarks,Tuesday,16,Environment,17
+CMP1622,Gachibowli,Garbage,Low,2026-01-10 20:44:22,,0,No,,Municipal,37880.42,8,Jesus Gomez,Pending,Follow-up needed,Saturday,20,Sanitation,33
+CMP1623,Malakpet,Traffic Jam,Low,2026-01-25 22:27:30,,40,No,,Traffic,22443.34,10,Joseph Yang,In Progress,No additional remarks,Sunday,22,Traffic,18
+CMP1624,Mehdipatnam,Sewage,Medium,2026-01-31 09:15:25,,0,No,,Environment,42032.59,8,Lisa Rose,Pending,Needs contractor approval,Saturday,9,Sanitation,13
+CMP1625,Secunderabad,Pollution,Low,2026-02-04 18:23:14,,73,No,,Sanitation,7105.83,5,Corey Kelly,In Progress,No additional remarks,Wednesday,18,Environment,8
+CMP1626,Mehdipatnam,Sewage,Medium,2026-01-08 08:51:37,2026-02-07 08:51:37,100,Yes,5.0,Roads,17708.96,6,Leslie Taylor,Completed,Requires urgent inspection,Thursday,8,Sanitation,30
+CMP1627,Kukatpally,Road Damage,Low,2026-01-25 10:41:50,,76,No,,Roads,41292.75,4,Karen Sanchez,In Progress,Needs contractor approval,Sunday,10,Infrastructure,19
+CMP1628,Jubilee Hills,Noise,High,2026-02-02 17:07:14,,0,No,,Electricity,1952.67,4,Victoria Morris,Pending,Needs contractor approval,Monday,17,Environment,11
+CMP1629,LB Nagar,Street Lights,Medium,2026-01-15 13:54:32,,73,No,,Municipal,11507.97,8,Lisa Rose,In Progress,No additional remarks,Thursday,13,Infrastructure,29
+CMP1630,Jubilee Hills,Street Lights,High,2026-02-11 05:15:07,,0,No,,Sanitation,46529.09,1,Martha Powell,Pending,No additional remarks,Wednesday,5,Infrastructure,2
+CMP1631,Begumpet,Garbage,Low,2026-01-18 03:25:44,,63,No,,Roads,21641.58,4,Andrew Clark,In Progress,Follow-up needed,Sunday,3,Sanitation,26
+CMP1632,Mehdipatnam,Noise,Low,2026-02-07 13:20:10,,67,No,,Roads,43797.69,3,Juan Garza,In Progress,Requires urgent inspection,Saturday,13,Environment,6
+CMP1633,Himayatnagar,Garbage,Medium,2026-01-04 16:19:59,2026-01-17 16:19:59,100,Yes,5.0,Environment,49544.44,3,Derek Underwood,Completed,Follow-up needed,Sunday,16,Sanitation,13
+CMP1634,Banjara Hills,Traffic Jam,Medium,2026-02-08 03:43:31,,57,No,,Sanitation,32543.64,3,Melissa Reed,In Progress,Needs contractor approval,Sunday,3,Traffic,5
+CMP1635,Amberpet,Sewage,High,2026-01-07 16:29:06,,30,No,,Sanitation,22883.16,7,Olivia Decker,In Progress,Follow-up needed,Wednesday,16,Sanitation,37
+CMP1636,Begumpet,Street Lights,High,2026-01-07 02:46:12,2026-01-24 02:46:12,100,Yes,4.0,Environment,10477.1,2,Cynthia Williams,Completed,Follow-up needed,Wednesday,2,Infrastructure,17
+CMP1637,Secunderabad,Sewage,High,2026-01-07 23:47:00,,0,No,,Environment,21417.15,6,Victoria Ramirez,Pending,Requires urgent inspection,Wednesday,23,Sanitation,36
+CMP1638,SR Nagar,Road Damage,Medium,2026-01-09 09:36:00,2026-01-20 09:36:00,100,Yes,5.0,Environment,15540.03,5,Eric Smith,Completed,No additional remarks,Friday,9,Infrastructure,11
+CMP1639,Amberpet,Sewage,Medium,2026-01-12 05:19:18,,0,No,,Environment,24070.66,6,Lisa Rose,Pending,Follow-up needed,Monday,5,Sanitation,32
+CMP1640,Amberpet,Garbage,High,2026-01-30 21:51:21,,0,No,,Water,24291.64,4,Isaac Conner,Pending,Follow-up needed,Friday,21,Sanitation,13
+CMP1641,SR Nagar,Road Damage,Medium,2026-02-12 03:30:14,2026-03-05 03:30:14,100,Yes,5.0,Roads,38617.15,6,Emily Fields DVM,Completed,No additional remarks,Thursday,3,Infrastructure,21
+CMP1642,Charminar,Sewage,High,2026-01-05 17:51:30,,30,No,,Environment,24327.38,7,Michael Brown,In Progress,No additional remarks,Monday,17,Sanitation,39
+CMP1643,SR Nagar,Traffic Jam,Medium,2026-01-11 11:16:00,2026-01-30 11:16:00,100,Yes,4.0,Electricity,33242.6,7,Cynthia Williams,Completed,Requires urgent inspection,Sunday,11,Traffic,19
+CMP1644,LB Nagar,Illegal Parking,Medium,2026-01-07 23:02:25,,0,No,,Water,31049.74,7,Victoria Morris,Pending,No additional remarks,Wednesday,23,Traffic,36
+CMP1645,Amberpet,Garbage,Low,2026-02-08 14:24:27,2026-02-19 14:24:27,100,Yes,4.0,Electricity,20521.33,1,Olivia Decker,Completed,No additional remarks,Sunday,14,Sanitation,11
+CMP1646,Amberpet,Water Leakage,Medium,2026-01-22 13:54:15,,38,No,,Municipal,20210.52,8,Lindsey Crawford,In Progress,Follow-up needed,Thursday,13,Infrastructure,22
+CMP1647,Amberpet,Street Lights,Low,2026-01-15 00:47:30,,26,No,,Roads,17246.49,8,Corey Kelly,In Progress,Follow-up needed,Thursday,0,Infrastructure,29
+CMP1648,Banjara Hills,Road Damage,High,2026-01-20 16:39:23,,60,No,,Water,32472.04,7,Lindsey Crawford,In Progress,Requires urgent inspection,Tuesday,16,Infrastructure,24
+CMP1649,Tolichowki,Pollution,Medium,2026-01-11 21:49:16,,51,No,,Water,8695.1,10,Robert Paul,In Progress,No additional remarks,Sunday,21,Environment,32
+CMP1650,Kukatpally,Noise,Medium,2026-01-01 15:06:15,2026-01-04 15:06:15,100,Yes,3.0,Traffic,19321.34,8,Donna Martinez,Completed,Follow-up needed,Thursday,15,Environment,3
+CMP1651,Jubilee Hills,Traffic Jam,High,2026-01-19 18:22:36,2026-02-17 18:22:36,100,Yes,5.0,Roads,772.55,6,Belinda Green,Completed,Follow-up needed,Monday,18,Traffic,29
+CMP1652,SR Nagar,Pollution,Low,2026-02-03 14:03:02,2026-02-26 14:03:02,100,Yes,3.0,Sanitation,11281.07,6,Gina Rivera,Completed,No additional remarks,Tuesday,14,Environment,23
+CMP1653,Kukatpally,Traffic Jam,High,2026-01-28 20:24:36,2026-02-04 20:24:36,100,Yes,4.0,Municipal,48421.66,5,Isaac Conner,Completed,Follow-up needed,Wednesday,20,Traffic,7
+CMP1654,LB Nagar,Water Leakage,Low,2026-02-02 14:51:46,,0,No,,Environment,46463.52,10,Leslie Taylor,Pending,No additional remarks,Monday,14,Infrastructure,11
+CMP1655,Mehdipatnam,Road Damage,Medium,2026-02-09 13:12:24,,0,No,,Electricity,25202.5,1,Juan Garza,Pending,No additional remarks,Monday,13,Infrastructure,4
+CMP1656,Tolichowki,Traffic Jam,Medium,2026-01-07 14:42:04,,0,No,,Electricity,33548.63,7,Mr. Lee Torres DDS,Pending,Follow-up needed,Wednesday,14,Traffic,37
+CMP1657,Himayatnagar,Water Leakage,Medium,2026-01-15 09:09:00,2026-01-19 09:09:00,100,Yes,3.0,Water,38215.43,8,Thomas Lamb,Completed,No additional remarks,Thursday,9,Infrastructure,4
+CMP1658,Jubilee Hills,Sewage,High,2026-01-16 22:20:36,,53,No,,Water,18675.84,10,Sherry Turner,In Progress,Requires urgent inspection,Friday,22,Sanitation,27
+CMP1659,Banjara Hills,Street Lights,Low,2026-01-12 05:13:56,,74,No,,Electricity,33392.35,7,James Chapman,In Progress,Requires urgent inspection,Monday,5,Infrastructure,32
+CMP1660,Malakpet,Sewage,Medium,2026-01-22 01:09:42,2026-02-08 01:09:42,100,Yes,3.0,Sanitation,33184.34,5,Thomas Lamb,Completed,Follow-up needed,Thursday,1,Sanitation,17
+CMP1661,Himayatnagar,Sewage,Medium,2026-01-25 17:58:34,,0,No,,Municipal,6127.05,2,Andrew Clark,Pending,Needs contractor approval,Sunday,17,Sanitation,18
+CMP1662,Kukatpally,Road Damage,Medium,2026-01-08 11:39:24,2026-01-14 11:39:24,100,Yes,3.0,Environment,41026.01,7,Leslie Taylor,Completed,Follow-up needed,Thursday,11,Infrastructure,6
+CMP1663,Madhapur,Pollution,Low,2026-02-05 02:58:42,,0,No,,Electricity,34058.89,1,Eric Smith,Pending,Requires urgent inspection,Thursday,2,Environment,8
+CMP1664,Secunderabad,Water Leakage,Medium,2026-02-13 13:40:17,,0,No,,Roads,33366.48,1,Mrs. Dorothy Martin,Pending,Requires urgent inspection,Friday,13,Infrastructure,0
+CMP1665,Himayatnagar,Road Damage,Low,2026-01-05 06:00:33,,0,No,,Sanitation,10145.38,9,Andrew Cervantes,Pending,Requires urgent inspection,Monday,6,Infrastructure,39
+CMP1666,Begumpet,Garbage,High,2026-01-27 08:56:35,,21,No,,Electricity,49572.62,4,Miguel Adams,In Progress,No additional remarks,Tuesday,8,Sanitation,17
+CMP1667,Himayatnagar,Traffic Jam,High,2026-01-22 08:18:56,,0,No,,Roads,42915.54,10,Melissa Howell,Pending,Follow-up needed,Thursday,8,Traffic,22
+CMP1668,Begumpet,Noise,Low,2026-01-23 03:50:43,,43,No,,Roads,48894.08,1,Thomas Lamb,In Progress,Requires urgent inspection,Friday,3,Environment,21
+CMP1669,Tolichowki,Noise,Medium,2026-01-24 01:57:10,,60,No,,Roads,7637.78,10,Kenneth Crawford,In Progress,Follow-up needed,Saturday,1,Environment,20
+CMP1670,Gachibowli,Road Damage,Low,2026-01-01 07:22:40,,0,No,,Electricity,10652.33,5,Eric Smith,Pending,Follow-up needed,Thursday,7,Infrastructure,43
+CMP1671,Secunderabad,Pollution,High,2026-01-29 17:05:48,2026-02-26 17:05:48,100,Yes,5.0,Municipal,38516.89,3,Belinda Green,Completed,No additional remarks,Thursday,17,Environment,28
+CMP1672,Gachibowli,Street Lights,High,2026-01-24 10:49:42,,38,No,,Environment,17603.06,6,Mrs. Dorothy Martin,In Progress,Needs contractor approval,Saturday,10,Infrastructure,20
+CMP1673,Himayatnagar,Sewage,Medium,2026-01-09 20:43:50,2026-01-16 20:43:50,100,Yes,5.0,Environment,20937.05,10,Melissa Reed,Completed,Requires urgent inspection,Friday,20,Sanitation,7
+CMP1674,Malakpet,Pollution,Low,2026-01-31 11:12:33,2026-02-05 11:12:33,100,Yes,5.0,Municipal,6825.88,8,William Matthews,Completed,No additional remarks,Saturday,11,Environment,5
+CMP1675,Secunderabad,Illegal Parking,Low,2026-01-25 03:10:13,2026-02-16 03:10:13,100,Yes,3.0,Municipal,42724.7,7,Derrick Carroll,Completed,Needs contractor approval,Sunday,3,Traffic,22
+CMP1676,Ameerpet,Sewage,Medium,2026-02-04 10:00:08,,69,No,,Roads,13089.71,8,Randall Reed,In Progress,Needs contractor approval,Wednesday,10,Sanitation,9
+CMP1677,Mehdipatnam,Garbage,Low,2026-02-01 16:03:09,,43,No,,Roads,49095.48,7,Ryan Estrada,In Progress,No additional remarks,Sunday,16,Sanitation,12
+CMP1678,Banjara Hills,Water Leakage,Medium,2026-01-21 05:09:43,,37,No,,Municipal,40684.6,6,Grant Olson,In Progress,Requires urgent inspection,Wednesday,5,Infrastructure,23
+CMP1679,Jubilee Hills,Noise,Low,2026-01-22 19:17:06,,0,No,,Electricity,28313.86,8,Tiffany Henson,Pending,Requires urgent inspection,Thursday,19,Environment,21
+CMP1680,Secunderabad,Traffic Jam,Medium,2026-02-07 04:46:44,,44,No,,Water,4400.92,2,Mrs. Dorothy Martin,In Progress,No additional remarks,Saturday,4,Traffic,6
+CMP1681,Jubilee Hills,Traffic Jam,Medium,2026-02-07 17:58:17,,0,No,,Traffic,1412.29,5,Kenneth Crawford,Pending,Requires urgent inspection,Saturday,17,Traffic,5
+CMP1682,Madhapur,Traffic Jam,Low,2026-01-03 09:30:36,,0,No,,Roads,34966.16,1,Lance Mcconnell,Pending,Follow-up needed,Saturday,9,Traffic,41
+CMP1683,SR Nagar,Water Leakage,Low,2026-01-02 16:11:14,,51,No,,Traffic,35336.46,7,Juan Garza,In Progress,Follow-up needed,Friday,16,Infrastructure,42
+CMP1684,Banjara Hills,Street Lights,Low,2026-01-21 10:07:36,,0,No,,Traffic,29627.75,6,Brandy Short,Pending,Needs contractor approval,Wednesday,10,Infrastructure,23
+CMP1685,Madhapur,Traffic Jam,Low,2026-01-28 05:21:20,2026-02-19 05:21:20,100,Yes,4.0,Traffic,9276.29,6,Mrs. Dorothy Martin,Completed,Requires urgent inspection,Wednesday,5,Traffic,22
+CMP1686,Madhapur,Traffic Jam,Medium,2026-02-13 03:32:01,2026-02-22 03:32:01,100,Yes,4.0,Municipal,10819.32,6,Jennifer Holloway,Completed,No additional remarks,Friday,3,Traffic,9
+CMP1687,Amberpet,Road Damage,Medium,2026-01-24 19:54:26,,45,No,,Electricity,46944.2,6,Martha Powell,In Progress,Follow-up needed,Saturday,19,Infrastructure,19
+CMP1688,Ameerpet,Water Leakage,High,2026-01-17 14:13:59,2026-01-26 14:13:59,100,Yes,4.0,Sanitation,38217.34,7,Karen Sanchez,Completed,No additional remarks,Saturday,14,Infrastructure,9
+CMP1689,Tolichowki,Garbage,Low,2026-01-04 00:40:47,2026-01-30 00:40:47,100,Yes,5.0,Water,36006.53,10,Ryan Estrada,Completed,No additional remarks,Sunday,0,Sanitation,26
+CMP1690,LB Nagar,Sewage,High,2026-01-15 02:48:06,,34,No,,Municipal,14908.65,6,Ryan Estrada,In Progress,Requires urgent inspection,Thursday,2,Sanitation,29
+CMP1691,Madhapur,Garbage,Medium,2026-01-09 16:46:50,2026-01-13 16:46:50,100,Yes,4.0,Roads,47435.63,7,Emily Fields DVM,Completed,Requires urgent inspection,Friday,16,Sanitation,4
+CMP1692,Banjara Hills,Illegal Parking,Low,2026-01-08 22:48:30,,47,No,,Environment,16772.38,3,Derrick Carroll,In Progress,Requires urgent inspection,Thursday,22,Traffic,35
+CMP1693,Himayatnagar,Illegal Parking,Low,2026-01-20 23:11:09,,0,No,,Environment,19894.53,9,Gina Rivera,Pending,Requires urgent inspection,Tuesday,23,Traffic,23
+CMP1694,Gachibowli,Pollution,Low,2026-01-27 05:40:58,,80,No,,Sanitation,35040.42,5,Corey Kelly,In Progress,Needs contractor approval,Tuesday,5,Environment,17
+CMP1695,LB Nagar,Illegal Parking,Medium,2026-01-14 00:02:27,,0,No,,Water,39799.16,9,Corey Kelly,Pending,Needs contractor approval,Wednesday,0,Traffic,30
+CMP1696,Kukatpally,Traffic Jam,Low,2026-01-19 07:49:36,2026-02-05 07:49:36,100,Yes,4.0,Traffic,22385.56,10,Joseph Yang,Completed,Needs contractor approval,Monday,7,Traffic,17
+CMP1697,Charminar,Road Damage,Low,2026-01-20 16:15:56,,0,No,,Municipal,4718.92,6,Lisa Rose,Pending,Follow-up needed,Tuesday,16,Infrastructure,24
+CMP1698,Kukatpally,Sewage,Medium,2026-02-06 01:49:33,2026-02-25 01:49:33,100,Yes,3.0,Electricity,22358.64,2,Derek Underwood,Completed,No additional remarks,Friday,1,Sanitation,19
+CMP1699,Himayatnagar,Street Lights,Medium,2026-01-08 01:37:31,,53,No,,Municipal,8255.67,10,Kenneth Crawford,In Progress,No additional remarks,Thursday,1,Infrastructure,36
+CMP1700,Banjara Hills,Street Lights,Low,2026-01-07 05:46:59,2026-01-15 05:46:59,100,Yes,4.0,Water,13251.64,4,Miguel Adams,Completed,No additional remarks,Wednesday,5,Infrastructure,8
+CMP1701,Charminar,Illegal Parking,High,2026-01-12 03:26:13,2026-01-18 03:26:13,100,Yes,4.0,Roads,37452.97,9,Erin Serrano,Completed,Follow-up needed,Monday,3,Traffic,6
+CMP1702,Kukatpally,Water Leakage,Medium,2026-01-05 16:01:18,2026-02-02 16:01:18,100,Yes,3.0,Water,47437.44,6,Thomas Lamb,Completed,Requires urgent inspection,Monday,16,Infrastructure,28
+CMP1703,Kukatpally,Illegal Parking,Low,2026-01-08 04:59:18,,0,No,,Traffic,16461.64,7,Kenneth Crawford,Pending,Requires urgent inspection,Thursday,4,Traffic,36
+CMP1704,SR Nagar,Garbage,Low,2026-02-11 18:29:38,,61,No,,Municipal,11836.87,5,Donna Martinez,In Progress,No additional remarks,Wednesday,18,Sanitation,1
+CMP1705,Gachibowli,Traffic Jam,High,2026-02-01 03:49:12,,33,No,,Water,38258.64,6,Kenneth Crawford,In Progress,Requires urgent inspection,Sunday,3,Traffic,12
+CMP1706,LB Nagar,Garbage,Medium,2026-01-12 17:57:20,,45,No,,Traffic,34250.93,4,Lance Mcconnell,In Progress,Requires urgent inspection,Monday,17,Sanitation,31
+CMP1707,Amberpet,Pollution,Low,2026-01-25 09:23:54,,0,No,,Environment,15888.93,10,Victoria Morris,Pending,Follow-up needed,Sunday,9,Environment,19
+CMP1708,SR Nagar,Road Damage,High,2026-02-10 23:57:36,2026-02-28 23:57:36,100,Yes,3.0,Sanitation,46558.39,6,Alan Casey,Completed,Needs contractor approval,Tuesday,23,Infrastructure,18
+CMP1709,Mehdipatnam,Water Leakage,Low,2026-01-22 18:19:02,2026-02-10 18:19:02,100,Yes,4.0,Environment,40602.02,1,James Chapman,Completed,No additional remarks,Thursday,18,Infrastructure,19
+CMP1710,Gachibowli,Illegal Parking,High,2026-01-16 06:46:24,,38,No,,Traffic,8045.59,5,Mr. Lee Torres DDS,In Progress,Follow-up needed,Friday,6,Traffic,28
+CMP1711,Charminar,Garbage,Low,2026-01-21 19:01:44,,63,No,,Water,19504.03,7,Sherry Turner,In Progress,No additional remarks,Wednesday,19,Sanitation,22
+CMP1712,Kukatpally,Water Leakage,Medium,2026-02-05 05:59:42,,63,No,,Sanitation,28903.26,2,Randall Reed,In Progress,No additional remarks,Thursday,5,Infrastructure,8
+CMP1713,Mehdipatnam,Traffic Jam,High,2026-01-19 19:06:49,,0,No,,Municipal,5470.86,7,Ashley Daniels,Pending,Requires urgent inspection,Monday,19,Traffic,24
+CMP1714,Tolichowki,Garbage,Low,2026-01-09 16:41:55,2026-02-02 16:41:55,100,Yes,3.0,Environment,10525.76,9,James Chapman,Completed,Requires urgent inspection,Friday,16,Sanitation,24
+CMP1715,SR Nagar,Noise,Low,2026-01-15 22:46:29,,0,No,,Roads,1155.46,4,Helen Miller,Pending,No additional remarks,Thursday,22,Environment,28
+CMP1716,Amberpet,Garbage,High,2026-01-15 10:58:09,,40,No,,Water,31875.88,3,Elizabeth Lynch,In Progress,Needs contractor approval,Thursday,10,Sanitation,29
+CMP1717,LB Nagar,Sewage,High,2026-01-09 07:04:55,2026-01-15 07:04:55,100,Yes,4.0,Sanitation,16299.02,4,Erin Serrano,Completed,Requires urgent inspection,Friday,7,Sanitation,6
+CMP1718,SR Nagar,Garbage,Low,2026-01-28 10:58:00,2026-02-16 10:58:00,100,Yes,3.0,Municipal,45968.78,5,Joseph Yang,Completed,Requires urgent inspection,Wednesday,10,Sanitation,19
+CMP1719,Begumpet,Road Damage,Low,2026-01-06 23:17:55,,0,No,,Environment,10208.23,5,Victoria Ramirez,Pending,Follow-up needed,Tuesday,23,Infrastructure,37
+CMP1720,Jubilee Hills,Sewage,High,2026-01-12 09:38:45,,36,No,,Water,9981.92,2,William Matthews,In Progress,Needs contractor approval,Monday,9,Sanitation,32
+CMP1721,Banjara Hills,Road Damage,Low,2026-01-18 01:58:30,2026-01-23 01:58:30,100,Yes,4.0,Water,39996.22,4,Jesus Gomez,Completed,Requires urgent inspection,Sunday,1,Infrastructure,5
+CMP1722,LB Nagar,Water Leakage,High,2026-01-20 16:02:35,,69,No,,Sanitation,39129.31,3,Andrew Cervantes,In Progress,Requires urgent inspection,Tuesday,16,Infrastructure,24
+CMP1723,Kukatpally,Traffic Jam,Medium,2026-01-11 00:48:21,,71,No,,Municipal,25272.21,1,Derrick Carroll,In Progress,Requires urgent inspection,Sunday,0,Traffic,33
+CMP1724,Banjara Hills,Pollution,Low,2026-02-02 04:39:05,2026-02-14 04:39:05,100,Yes,5.0,Traffic,22671.29,7,Victoria Ramirez,Completed,Needs contractor approval,Monday,4,Environment,12
+CMP1725,SR Nagar,Road Damage,Medium,2026-01-31 18:21:40,2026-02-21 18:21:40,100,Yes,4.0,Traffic,24797.28,5,Lance Mcconnell,Completed,Requires urgent inspection,Saturday,18,Infrastructure,21
+CMP1726,Madhapur,Street Lights,High,2026-01-17 08:37:45,,52,No,,Roads,14066.9,8,Chad Rodriguez,In Progress,Requires urgent inspection,Saturday,8,Infrastructure,27
+CMP1727,Banjara Hills,Pollution,Low,2026-01-04 19:01:11,2026-01-28 19:01:11,100,Yes,4.0,Electricity,42573.8,3,Miguel Adams,Completed,Follow-up needed,Sunday,19,Environment,24
+CMP1728,Gachibowli,Street Lights,High,2026-01-09 02:37:47,,0,No,,Environment,45385.65,6,Lisa Rose,Pending,No additional remarks,Friday,2,Infrastructure,35
+CMP1729,Madhapur,Sewage,High,2026-01-31 05:58:52,2026-02-12 05:58:52,100,Yes,4.0,Water,27294.61,10,Grant Olson,Completed,Needs contractor approval,Saturday,5,Sanitation,12
+CMP1730,Ameerpet,Water Leakage,Medium,2026-01-13 08:27:14,,48,No,,Environment,6940.48,9,Derek Underwood,In Progress,No additional remarks,Tuesday,8,Infrastructure,31
+CMP1731,Tolichowki,Pollution,Low,2026-01-18 08:37:38,,0,No,,Sanitation,15250.52,10,Donna Martinez,Pending,No additional remarks,Sunday,8,Environment,26
+CMP1732,Himayatnagar,Noise,Low,2026-02-08 13:08:45,,76,No,,Environment,13945.69,5,Cynthia Williams,In Progress,Needs contractor approval,Sunday,13,Environment,5
+CMP1733,Begumpet,Street Lights,High,2026-01-13 22:19:05,2026-01-21 22:19:05,100,Yes,4.0,Roads,46752.69,1,Andrew Clark,Completed,Needs contractor approval,Tuesday,22,Infrastructure,8
+CMP1734,Himayatnagar,Street Lights,Medium,2026-01-01 08:14:55,,32,No,,Electricity,31881.48,2,Leslie Taylor,In Progress,Requires urgent inspection,Thursday,8,Infrastructure,43
+CMP1735,Begumpet,Pollution,Low,2026-01-29 17:35:26,2026-02-05 17:35:26,100,Yes,5.0,Roads,40776.83,7,Andrew Cervantes,Completed,Requires urgent inspection,Thursday,17,Environment,7
+CMP1736,Gachibowli,Sewage,Medium,2026-01-10 04:12:42,,31,No,,Environment,47803.71,5,Grant Olson,In Progress,No additional remarks,Saturday,4,Sanitation,34
+CMP1737,Banjara Hills,Street Lights,High,2026-01-18 12:00:13,,0,No,,Traffic,16187.38,2,Miguel Adams,Pending,No additional remarks,Sunday,12,Infrastructure,26
+CMP1738,Charminar,Pollution,Low,2026-02-09 02:27:36,2026-03-09 02:27:36,100,Yes,5.0,Municipal,20872.23,7,Corey Kelly,Completed,Follow-up needed,Monday,2,Environment,28
+CMP1739,Ameerpet,Pollution,High,2026-01-02 22:45:07,,0,No,,Electricity,14425.47,10,Emily Fields DVM,Pending,No additional remarks,Friday,22,Environment,41
+CMP1740,Banjara Hills,Traffic Jam,Low,2026-01-05 06:26:33,2026-02-04 06:26:33,100,Yes,3.0,Traffic,39751.8,1,Randall Reed,Completed,No additional remarks,Monday,6,Traffic,30
+CMP1741,Begumpet,Traffic Jam,High,2026-02-12 17:40:12,,55,No,,Roads,48031.48,8,Grant Olson,In Progress,Requires urgent inspection,Thursday,17,Traffic,1
+CMP1742,LB Nagar,Water Leakage,High,2026-01-09 06:51:52,,0,No,,Water,28065.31,4,Derrick Carroll,Pending,No additional remarks,Friday,6,Infrastructure,35
+CMP1743,Charminar,Traffic Jam,Medium,2026-01-10 01:55:43,2026-02-06 01:55:43,100,Yes,5.0,Water,28083.04,2,Martha Powell,Completed,Needs contractor approval,Saturday,1,Traffic,27
+CMP1744,Amberpet,Pollution,High,2026-01-02 20:25:51,,0,No,,Sanitation,33816.85,2,Martha Powell,Pending,Needs contractor approval,Friday,20,Environment,41
+CMP1745,Ameerpet,Noise,High,2026-02-03 14:38:10,,57,No,,Environment,3494.85,8,Kenneth Crawford,In Progress,No additional remarks,Tuesday,14,Environment,10
+CMP1746,Madhapur,Garbage,Low,2026-01-10 07:25:09,2026-02-08 07:25:09,100,Yes,5.0,Roads,4499.25,5,Thomas Lamb,Completed,No additional remarks,Saturday,7,Sanitation,29
+CMP1747,Madhapur,Street Lights,Low,2026-01-16 20:31:22,2026-01-29 20:31:22,100,Yes,4.0,Water,7108.89,8,William Harris,Completed,Follow-up needed,Friday,20,Infrastructure,13
+CMP1748,SR Nagar,Street Lights,Medium,2026-01-16 09:58:01,2026-01-21 09:58:01,100,Yes,3.0,Sanitation,31763.87,3,Martha Powell,Completed,Needs contractor approval,Friday,9,Infrastructure,5
+CMP1749,Gachibowli,Illegal Parking,Low,2026-01-07 11:14:14,2026-01-31 11:14:14,100,Yes,5.0,Traffic,9380.1,10,Belinda Green,Completed,No additional remarks,Wednesday,11,Traffic,24
+CMP1750,Himayatnagar,Road Damage,High,2026-01-19 01:54:07,,0,No,,Roads,17955.72,4,Juan Garza,Pending,Follow-up needed,Monday,1,Infrastructure,25
+CMP1751,Secunderabad,Garbage,High,2026-01-14 10:06:06,,51,No,,Environment,4615.91,1,Mr. Lee Torres DDS,In Progress,Follow-up needed,Wednesday,10,Sanitation,30
+CMP1752,Banjara Hills,Water Leakage,High,2026-02-04 09:07:17,2026-02-06 09:07:17,100,Yes,4.0,Traffic,17590.1,6,Lindsey Crawford,Completed,Needs contractor approval,Wednesday,9,Infrastructure,2
+CMP1753,Madhapur,Pollution,Low,2026-01-28 06:51:55,2026-01-31 06:51:55,100,Yes,3.0,Municipal,30155.26,7,Leslie Taylor,Completed,Follow-up needed,Wednesday,6,Environment,3
+CMP1754,Amberpet,Noise,Low,2026-01-09 15:40:22,2026-01-13 15:40:22,100,Yes,5.0,Roads,36255.09,7,Joseph Yang,Completed,Follow-up needed,Friday,15,Environment,4
+CMP1755,SR Nagar,Road Damage,Medium,2026-01-20 17:11:07,,63,No,,Electricity,15053.05,8,Brandy Short,In Progress,Needs contractor approval,Tuesday,17,Infrastructure,24
+CMP1756,Tolichowki,Water Leakage,Medium,2026-01-19 02:13:24,2026-02-16 02:13:24,100,Yes,3.0,Municipal,10665.72,3,Donna Martinez,Completed,Needs contractor approval,Monday,2,Infrastructure,28
+CMP1757,Mehdipatnam,Traffic Jam,Low,2026-01-16 11:06:56,,0,No,,Electricity,26866.6,7,Melissa Reed,Pending,Needs contractor approval,Friday,11,Traffic,28
+CMP1758,Mehdipatnam,Garbage,Low,2026-02-03 16:36:13,,59,No,,Roads,32860.78,10,Miguel Adams,In Progress,Requires urgent inspection,Tuesday,16,Sanitation,10
+CMP1759,Himayatnagar,Street Lights,Low,2026-01-10 18:47:04,,21,No,,Sanitation,39904.55,6,Helen Miller,In Progress,Needs contractor approval,Saturday,18,Infrastructure,33
+CMP1760,Tolichowki,Noise,High,2026-01-16 08:24:53,,0,No,,Roads,36126.19,6,Chad Rodriguez,Pending,Needs contractor approval,Friday,8,Environment,28
+CMP1761,Malakpet,Noise,Low,2026-01-30 00:03:21,,73,No,,Sanitation,24810.78,1,Lance Mcconnell,In Progress,Follow-up needed,Friday,0,Environment,14
+CMP1762,Madhapur,Sewage,High,2026-01-05 03:27:13,2026-02-01 03:27:13,100,Yes,3.0,Electricity,11370.23,4,Helen Miller,Completed,Needs contractor approval,Monday,3,Sanitation,27
+CMP1763,Gachibowli,Road Damage,Low,2026-01-01 05:59:00,,36,No,,Municipal,14273.88,5,Patricia Anderson DDS,In Progress,Requires urgent inspection,Thursday,5,Infrastructure,43
+CMP1764,Gachibowli,Noise,High,2026-01-11 11:47:32,,46,No,,Traffic,34668.26,10,Cynthia Williams,In Progress,Follow-up needed,Sunday,11,Environment,33
+CMP1765,Amberpet,Traffic Jam,High,2026-01-29 07:28:13,,0,No,,Roads,1966.1,9,Andrew Cervantes,Pending,Requires urgent inspection,Thursday,7,Traffic,15
+CMP1766,Malakpet,Pollution,Low,2026-01-17 11:31:54,2026-02-11 11:31:54,100,Yes,5.0,Electricity,22431.88,8,Donna Martinez,Completed,Follow-up needed,Saturday,11,Environment,25
+CMP1767,Charminar,Sewage,Medium,2026-02-06 10:13:05,,0,No,,Traffic,7477.54,2,Donna Martinez,Pending,Needs contractor approval,Friday,10,Sanitation,7
+CMP1768,SR Nagar,Water Leakage,Medium,2026-02-01 06:42:04,,49,No,,Water,28510.72,8,Leslie Taylor,In Progress,No additional remarks,Sunday,6,Infrastructure,12
+CMP1769,Tolichowki,Street Lights,Medium,2026-01-04 02:46:28,,0,No,,Roads,43183.37,8,Robert Paul,Pending,No additional remarks,Sunday,2,Infrastructure,40
+CMP1770,Tolichowki,Pollution,Low,2026-02-04 21:41:45,,45,No,,Sanitation,19334.22,9,Jesus Gomez,In Progress,Needs contractor approval,Wednesday,21,Environment,8
+CMP1771,Tolichowki,Street Lights,Medium,2026-01-11 10:38:55,2026-01-19 10:38:55,100,Yes,5.0,Electricity,22886.22,10,Belinda Green,Completed,Requires urgent inspection,Sunday,10,Infrastructure,8
+CMP1772,Secunderabad,Garbage,Medium,2026-02-02 03:37:40,,0,No,,Traffic,49583.05,5,Grant Olson,Pending,Requires urgent inspection,Monday,3,Sanitation,11
+CMP1773,Banjara Hills,Noise,Medium,2026-01-17 08:52:25,2026-02-09 08:52:25,100,Yes,4.0,Environment,10395.02,1,Derek Underwood,Completed,No additional remarks,Saturday,8,Environment,23
+CMP1774,Tolichowki,Illegal Parking,High,2026-01-09 10:45:04,,24,No,,Roads,6004.01,4,Lance Mcconnell,In Progress,Requires urgent inspection,Friday,10,Traffic,35
+CMP1775,Charminar,Traffic Jam,Medium,2026-01-29 01:22:31,2026-02-11 01:22:31,100,Yes,3.0,Sanitation,36766.36,7,James Chapman,Completed,Follow-up needed,Thursday,1,Traffic,13
+CMP1776,LB Nagar,Pollution,Medium,2026-02-05 03:05:26,,67,No,,Water,42941.37,6,Donna Martinez,In Progress,Requires urgent inspection,Thursday,3,Environment,8
+CMP1777,Amberpet,Sewage,Medium,2026-01-10 10:09:08,,23,No,,Traffic,21164.51,1,Andrew Clark,In Progress,Requires urgent inspection,Saturday,10,Sanitation,34
+CMP1778,Begumpet,Pollution,Low,2026-01-19 19:16:48,,0,No,,Municipal,802.69,4,Lisa Rose,Pending,Follow-up needed,Monday,19,Environment,24
+CMP1779,Jubilee Hills,Pollution,High,2026-02-09 02:27:09,,0,No,,Roads,45580.43,3,Mrs. Dorothy Martin,Pending,Requires urgent inspection,Monday,2,Environment,4
+CMP1780,Charminar,Illegal Parking,Low,2026-01-24 23:11:55,,0,No,,Municipal,21929.33,10,Melissa Howell,Pending,Follow-up needed,Saturday,23,Traffic,19
+CMP1781,Charminar,Street Lights,Low,2026-01-12 22:19:01,,0,No,,Traffic,34497.06,4,Brandy Short,Pending,Needs contractor approval,Monday,22,Infrastructure,31
+CMP1782,Charminar,Illegal Parking,Medium,2026-01-30 20:52:16,,0,No,,Sanitation,4873.54,5,Brandy Short,Pending,Needs contractor approval,Friday,20,Traffic,13
+CMP1783,Jubilee Hills,Street Lights,Medium,2026-01-30 17:33:07,,0,No,,Electricity,9256.05,8,William Harris,Pending,Needs contractor approval,Friday,17,Infrastructure,14
+CMP1784,Ameerpet,Illegal Parking,Low,2026-01-23 03:51:58,,26,No,,Roads,33087.73,5,Isaac Conner,In Progress,Requires urgent inspection,Friday,3,Traffic,21
+CMP1785,Himayatnagar,Noise,Low,2026-01-08 21:28:59,,54,No,,Sanitation,3387.33,1,Sherry Turner,In Progress,Follow-up needed,Thursday,21,Environment,35
+CMP1786,SR Nagar,Traffic Jam,Low,2026-01-26 05:47:46,,37,No,,Environment,45918.02,4,Tiffany Henson,In Progress,Needs contractor approval,Monday,5,Traffic,18
+CMP1787,Amberpet,Noise,Medium,2026-02-08 23:43:43,,0,No,,Electricity,12782.15,7,Andrew Clark,Pending,Follow-up needed,Sunday,23,Environment,4
+CMP1788,Begumpet,Road Damage,Low,2026-01-24 09:35:02,,25,No,,Environment,31086.32,1,Tiffany Henson,In Progress,Requires urgent inspection,Saturday,9,Infrastructure,20
+CMP1789,SR Nagar,Sewage,High,2026-01-22 07:18:16,,48,No,,Sanitation,49142.37,5,Derek Underwood,In Progress,Follow-up needed,Thursday,7,Sanitation,22
+CMP1790,Tolichowki,Traffic Jam,Medium,2026-01-05 22:01:24,,0,No,,Sanitation,6619.69,10,Alan Casey,Pending,Needs contractor approval,Monday,22,Traffic,38
+CMP1791,Amberpet,Sewage,Medium,2026-01-21 22:51:40,2026-01-22 22:51:40,100,Yes,3.0,Traffic,6136.54,2,Sherry Turner,Completed,Follow-up needed,Wednesday,22,Sanitation,1
+CMP1792,LB Nagar,Sewage,High,2026-02-08 19:55:01,2026-03-04 19:55:01,100,Yes,4.0,Electricity,46579.39,4,Joseph Yang,Completed,Requires urgent inspection,Sunday,19,Sanitation,24
+CMP1793,Kukatpally,Garbage,Medium,2026-02-04 16:10:35,2026-02-08 16:10:35,100,Yes,5.0,Water,31279.56,7,Olivia Decker,Completed,Needs contractor approval,Wednesday,16,Sanitation,4
+CMP1794,Ameerpet,Pollution,High,2026-01-17 11:05:22,,20,No,,Traffic,17330.37,3,Melissa Reed,In Progress,No additional remarks,Saturday,11,Environment,27
+CMP1795,Ameerpet,Road Damage,Medium,2026-01-27 05:33:31,,30,No,,Roads,35211.87,4,Tiffany Henson,In Progress,No additional remarks,Tuesday,5,Infrastructure,17
+CMP1796,LB Nagar,Garbage,Low,2026-01-14 01:10:31,,0,No,,Electricity,23189.06,2,Belinda Green,Pending,Follow-up needed,Wednesday,1,Sanitation,30
+CMP1797,Gachibowli,Street Lights,Low,2026-02-03 07:18:02,,0,No,,Electricity,17753.88,4,Mrs. Dorothy Martin,Pending,No additional remarks,Tuesday,7,Infrastructure,10
+CMP1798,Secunderabad,Illegal Parking,High,2026-01-01 16:51:41,,0,No,,Environment,7365.58,2,Cynthia Williams,Pending,No additional remarks,Thursday,16,Traffic,43
+CMP1799,Begumpet,Street Lights,Medium,2026-01-01 09:04:33,,73,No,,Water,13730.97,10,Erin Serrano,In Progress,Follow-up needed,Thursday,9,Infrastructure,43
+CMP1800,Himayatnagar,Road Damage,Medium,2026-01-08 00:08:21,2026-01-14 00:08:21,100,Yes,4.0,Electricity,47332.27,5,Melissa Reed,Completed,Follow-up needed,Thursday,0,Infrastructure,6
+CMP1801,Malakpet,Water Leakage,Low,2026-01-18 04:20:19,,0,No,,Municipal,37621.47,5,Martha Powell,Pending,Requires urgent inspection,Sunday,4,Infrastructure,26
+CMP1802,LB Nagar,Water Leakage,Low,2026-02-01 17:24:42,,0,No,,Traffic,1396.83,4,Donna Martinez,Pending,Needs contractor approval,Sunday,17,Infrastructure,12
+CMP1803,Secunderabad,Pollution,High,2026-02-12 18:08:19,,0,No,,Water,38898.38,2,Melissa Reed,Pending,Needs contractor approval,Thursday,18,Environment,0
+CMP1804,Gachibowli,Illegal Parking,Medium,2026-01-19 21:53:52,2026-02-01 21:53:52,100,Yes,5.0,Water,36531.37,9,Tiffany Henson,Completed,No additional remarks,Monday,21,Traffic,13
+CMP1805,SR Nagar,Sewage,Low,2026-02-01 17:53:42,2026-02-16 17:53:42,100,Yes,3.0,Roads,7555.76,4,Joseph Yang,Completed,No additional remarks,Sunday,17,Sanitation,15
+CMP1806,Amberpet,Traffic Jam,High,2026-01-28 15:55:38,2026-02-11 15:55:38,100,Yes,4.0,Roads,43366.37,4,Eric Smith,Completed,Follow-up needed,Wednesday,15,Traffic,14
+CMP1807,Secunderabad,Illegal Parking,Low,2026-01-19 03:39:25,,66,No,,Municipal,16629.92,7,Mr. Lee Torres DDS,In Progress,No additional remarks,Monday,3,Traffic,25
+CMP1808,Tolichowki,Pollution,High,2026-01-13 14:14:29,,70,No,,Municipal,34213.01,4,Elizabeth Lynch,In Progress,Needs contractor approval,Tuesday,14,Environment,31
+CMP1809,Secunderabad,Street Lights,Low,2026-01-06 14:15:04,,0,No,,Water,3802.19,8,Kenneth Crawford,Pending,No additional remarks,Tuesday,14,Infrastructure,38
+CMP1810,Amberpet,Noise,Low,2026-01-22 20:54:48,2026-02-12 20:54:48,100,Yes,4.0,Electricity,46354.55,5,William Matthews,Completed,No additional remarks,Thursday,20,Environment,21
+CMP1811,Himayatnagar,Noise,Medium,2026-02-11 18:48:35,2026-02-13 18:48:35,100,Yes,5.0,Electricity,13004.08,8,James Chapman,Completed,Follow-up needed,Wednesday,18,Environment,2
+CMP1812,Banjara Hills,Garbage,High,2026-02-03 00:48:24,,0,No,,Traffic,27873.58,7,William Harris,Pending,Needs contractor approval,Tuesday,0,Sanitation,10
+CMP1813,Madhapur,Garbage,Medium,2026-02-01 06:58:26,2026-02-10 06:58:26,100,Yes,3.0,Sanitation,48179.64,1,Robert Paul,Completed,Needs contractor approval,Sunday,6,Sanitation,9
+CMP1814,Amberpet,Water Leakage,High,2026-02-08 05:26:59,,36,No,,Electricity,19925.95,4,Thomas Lamb,In Progress,No additional remarks,Sunday,5,Infrastructure,5
+CMP1815,Amberpet,Sewage,Low,2026-01-18 17:09:57,2026-01-31 17:09:57,100,Yes,4.0,Water,42915.13,9,Andrew Cervantes,Completed,Needs contractor approval,Sunday,17,Sanitation,13
+CMP1816,Mehdipatnam,Pollution,High,2026-01-14 04:11:02,2026-01-18 04:11:02,100,Yes,3.0,Municipal,29420.28,4,Brandy Short,Completed,Needs contractor approval,Wednesday,4,Environment,4
+CMP1817,Malakpet,Noise,High,2026-01-27 05:15:09,,0,No,,Traffic,2536.45,4,Olivia Decker,Pending,Requires urgent inspection,Tuesday,5,Environment,17
+CMP1818,Malakpet,Street Lights,Low,2026-01-04 05:04:10,,75,No,,Electricity,14772.8,7,Derrick Carroll,In Progress,Follow-up needed,Sunday,5,Infrastructure,40
+CMP1819,LB Nagar,Water Leakage,Low,2026-01-27 08:18:10,,34,No,,Traffic,26596.72,9,Olivia Decker,In Progress,Follow-up needed,Tuesday,8,Infrastructure,17
+CMP1820,Mehdipatnam,Illegal Parking,High,2026-02-04 00:26:37,,28,No,,Roads,13797.67,9,William Harris,In Progress,Follow-up needed,Wednesday,0,Traffic,9
+CMP1821,Gachibowli,Illegal Parking,High,2026-02-01 22:21:44,,0,No,,Municipal,4906.11,4,Kenneth Crawford,Pending,Needs contractor approval,Sunday,22,Traffic,11
+CMP1822,Secunderabad,Sewage,Medium,2026-01-04 19:47:59,,0,No,,Electricity,14268.0,10,Mr. Lee Torres DDS,Pending,Requires urgent inspection,Sunday,19,Sanitation,39
+CMP1823,Malakpet,Traffic Jam,High,2026-01-16 17:16:28,2026-02-05 17:16:28,100,Yes,5.0,Electricity,43526.36,1,James Chapman,Completed,Needs contractor approval,Friday,17,Traffic,20
+CMP1824,Malakpet,Illegal Parking,Low,2026-01-18 19:07:35,2026-02-07 19:07:35,100,Yes,4.0,Traffic,49093.54,8,Lindsey Crawford,Completed,Needs contractor approval,Sunday,19,Traffic,20
+CMP1825,Begumpet,Noise,Low,2026-02-04 22:59:15,,21,No,,Municipal,7182.4,1,Derrick Carroll,In Progress,Needs contractor approval,Wednesday,22,Environment,8
+CMP1826,LB Nagar,Street Lights,High,2026-01-21 15:30:44,2026-02-12 15:30:44,100,Yes,5.0,Environment,33522.33,5,Lisa Rose,Completed,Requires urgent inspection,Wednesday,15,Infrastructure,22
+CMP1827,Mehdipatnam,Noise,Medium,2026-01-31 02:56:55,2026-02-02 02:56:55,100,Yes,4.0,Roads,28914.91,5,Emily Fields DVM,Completed,Needs contractor approval,Saturday,2,Environment,2
+CMP1828,Charminar,Pollution,High,2026-02-02 23:00:56,,0,No,,Water,18904.64,8,Melissa Reed,Pending,Needs contractor approval,Monday,23,Environment,10
+CMP1829,Himayatnagar,Water Leakage,Low,2026-02-03 06:17:33,2026-03-04 06:17:33,100,Yes,3.0,Electricity,49854.83,3,Brandy Short,Completed,Follow-up needed,Tuesday,6,Infrastructure,29
+CMP1830,Madhapur,Illegal Parking,Medium,2026-02-08 15:53:26,,61,No,,Municipal,18539.54,5,Emily Fields DVM,In Progress,Requires urgent inspection,Sunday,15,Traffic,5
+CMP1831,Malakpet,Illegal Parking,Low,2026-01-24 20:44:32,,47,No,,Water,48088.37,1,Randall Reed,In Progress,Needs contractor approval,Saturday,20,Traffic,19
+CMP1832,Himayatnagar,Street Lights,High,2026-01-14 15:43:43,2026-02-01 15:43:43,100,Yes,5.0,Water,47252.02,7,Robert Paul,Completed,Needs contractor approval,Wednesday,15,Infrastructure,18
+CMP1833,LB Nagar,Illegal Parking,High,2026-01-31 20:24:38,2026-02-08 20:24:38,100,Yes,5.0,Sanitation,10171.54,1,Grant Olson,Completed,Follow-up needed,Saturday,20,Traffic,8
+CMP1834,Gachibowli,Sewage,High,2026-01-23 20:19:37,2026-02-17 20:19:37,100,Yes,4.0,Municipal,35372.43,10,Corey Kelly,Completed,Needs contractor approval,Friday,20,Sanitation,25
+CMP1835,SR Nagar,Garbage,Medium,2026-01-29 09:26:25,,35,No,,Electricity,3637.65,6,Martha Powell,In Progress,Requires urgent inspection,Thursday,9,Sanitation,15
+CMP1836,Charminar,Water Leakage,High,2026-01-21 11:56:15,,0,No,,Municipal,16002.76,9,Erin Serrano,Pending,Needs contractor approval,Wednesday,11,Infrastructure,23
+CMP1837,Banjara Hills,Water Leakage,Low,2026-01-05 06:47:39,,0,No,,Roads,42181.63,1,Erin Serrano,Pending,No additional remarks,Monday,6,Infrastructure,39
+CMP1838,Secunderabad,Traffic Jam,High,2026-02-12 19:42:17,,43,No,,Roads,46350.95,6,Victoria Morris,In Progress,No additional remarks,Thursday,19,Traffic,0
+CMP1839,Ameerpet,Traffic Jam,Low,2026-01-22 21:49:35,,30,No,,Roads,1333.26,8,Lance Mcconnell,In Progress,Requires urgent inspection,Thursday,21,Traffic,21
+CMP1840,Kukatpally,Traffic Jam,Medium,2026-01-20 23:19:10,2026-02-15 23:19:10,100,Yes,5.0,Roads,36183.03,9,Isaac Conner,Completed,Follow-up needed,Tuesday,23,Traffic,26
+CMP1841,SR Nagar,Pollution,Medium,2026-01-03 15:16:22,2026-01-12 15:16:22,100,Yes,4.0,Environment,6249.18,5,Grant Olson,Completed,No additional remarks,Saturday,15,Environment,9
+CMP1842,Jubilee Hills,Garbage,Medium,2026-01-07 17:22:13,2026-02-05 17:22:13,100,Yes,3.0,Environment,26786.76,6,Cynthia Williams,Completed,Needs contractor approval,Wednesday,17,Sanitation,29
+CMP1843,Kukatpally,Pollution,High,2026-01-21 15:38:29,,0,No,,Traffic,5197.7,4,Donna Martinez,Pending,No additional remarks,Wednesday,15,Environment,23
+CMP1844,Secunderabad,Traffic Jam,Medium,2026-01-22 19:05:57,,0,No,,Electricity,33639.23,10,Victoria Ramirez,Pending,Requires urgent inspection,Thursday,19,Traffic,21
+CMP1845,Charminar,Noise,Medium,2026-01-28 21:28:40,,32,No,,Traffic,36649.96,3,Victoria Morris,In Progress,Follow-up needed,Wednesday,21,Environment,15
+CMP1846,Kukatpally,Street Lights,High,2026-01-15 07:53:50,,0,No,,Traffic,5664.24,10,Isaac Conner,Pending,No additional remarks,Thursday,7,Infrastructure,29
+CMP1847,LB Nagar,Illegal Parking,Medium,2026-01-31 17:48:01,,80,No,,Traffic,42750.68,7,Robert Paul,In Progress,Requires urgent inspection,Saturday,17,Traffic,13
+CMP1848,Mehdipatnam,Sewage,High,2026-01-14 11:12:52,,40,No,,Sanitation,23011.98,3,Miguel Adams,In Progress,Needs contractor approval,Wednesday,11,Sanitation,30
+CMP1849,Jubilee Hills,Illegal Parking,Medium,2026-01-26 13:41:13,2026-02-01 13:41:13,100,Yes,3.0,Traffic,15853.73,5,Martha Powell,Completed,Requires urgent inspection,Monday,13,Traffic,6
+CMP1850,Gachibowli,Road Damage,Low,2026-01-29 19:25:45,2026-02-12 19:25:45,100,Yes,4.0,Traffic,37942.93,1,Victoria Ramirez,Completed,Needs contractor approval,Thursday,19,Infrastructure,14
+CMP1851,Secunderabad,Garbage,Low,2026-01-03 01:23:29,,32,No,,Roads,11078.47,8,Corey Kelly,In Progress,Follow-up needed,Saturday,1,Sanitation,41
+CMP1852,Mehdipatnam,Street Lights,Low,2026-01-31 10:38:45,,0,No,,Sanitation,7518.89,5,Tiffany Henson,Pending,Needs contractor approval,Saturday,10,Infrastructure,13
+CMP1853,LB Nagar,Traffic Jam,Low,2026-01-09 01:40:33,2026-01-20 01:40:33,100,Yes,3.0,Environment,768.94,8,Isaac Conner,Completed,Requires urgent inspection,Friday,1,Traffic,11
+CMP1854,Malakpet,Road Damage,High,2026-01-25 13:37:39,,58,No,,Traffic,19734.39,1,James Chapman,In Progress,Follow-up needed,Sunday,13,Infrastructure,19
+CMP1855,Kukatpally,Pollution,High,2026-02-03 03:56:52,2026-02-09 03:56:52,100,Yes,4.0,Municipal,28409.58,9,Grant Olson,Completed,Requires urgent inspection,Tuesday,3,Environment,6
+CMP1856,Madhapur,Water Leakage,High,2026-02-11 11:05:00,,22,No,,Traffic,24547.0,7,Mr. Lee Torres DDS,In Progress,Follow-up needed,Wednesday,11,Infrastructure,2
+CMP1857,Madhapur,Sewage,High,2026-01-17 11:54:19,2026-02-13 11:54:19,100,Yes,3.0,Sanitation,18077.42,1,Ryan Estrada,Completed,Requires urgent inspection,Saturday,11,Sanitation,27
+CMP1858,Mehdipatnam,Traffic Jam,Low,2026-01-25 20:26:29,,30,No,,Municipal,1068.43,4,Belinda Green,In Progress,Requires urgent inspection,Sunday,20,Traffic,18
+CMP1859,Banjara Hills,Road Damage,High,2026-01-07 15:55:56,,36,No,,Environment,7675.62,7,Thomas Lamb,In Progress,Requires urgent inspection,Wednesday,15,Infrastructure,37
+CMP1860,Banjara Hills,Noise,Medium,2026-02-09 05:51:55,,0,No,,Traffic,2813.86,2,Leslie Taylor,Pending,Requires urgent inspection,Monday,5,Environment,4
+CMP1861,Banjara Hills,Noise,Medium,2026-01-18 20:52:03,2026-02-10 20:52:03,100,Yes,3.0,Water,10498.54,5,Belinda Green,Completed,Needs contractor approval,Sunday,20,Environment,23
+CMP1862,SR Nagar,Sewage,Low,2026-01-09 14:42:31,2026-01-25 14:42:31,100,Yes,3.0,Traffic,16923.24,2,Donna Martinez,Completed,Follow-up needed,Friday,14,Sanitation,16
+CMP1863,LB Nagar,Noise,Low,2026-01-20 08:14:31,2026-02-04 08:14:31,100,Yes,5.0,Electricity,5229.64,10,Victoria Morris,Completed,Requires urgent inspection,Tuesday,8,Environment,15
+CMP1864,Mehdipatnam,Noise,High,2026-02-12 02:57:58,,0,No,,Water,32290.39,10,Melissa Reed,Pending,Follow-up needed,Thursday,2,Environment,1
+CMP1865,Gachibowli,Traffic Jam,High,2026-01-15 23:31:51,,0,No,,Sanitation,47717.99,4,Olivia Decker,Pending,No additional remarks,Thursday,23,Traffic,28
+CMP1866,Mehdipatnam,Street Lights,Medium,2026-01-25 09:40:15,,0,No,,Sanitation,15566.45,2,Corey Kelly,Pending,No additional remarks,Sunday,9,Infrastructure,19
+CMP1867,Himayatnagar,Noise,Low,2026-02-12 08:04:00,2026-03-08 08:04:00,100,Yes,3.0,Water,25404.58,6,Grant Olson,Completed,Follow-up needed,Thursday,8,Environment,24
+CMP1868,Jubilee Hills,Pollution,Medium,2026-02-03 08:30:59,2026-02-08 08:30:59,100,Yes,4.0,Sanitation,3437.68,4,Donna Martinez,Completed,Needs contractor approval,Tuesday,8,Environment,5
+CMP1869,Madhapur,Sewage,Medium,2026-02-08 07:14:33,,0,No,,Electricity,7308.53,8,Andrew Clark,Pending,Requires urgent inspection,Sunday,7,Sanitation,5
+CMP1870,Mehdipatnam,Road Damage,High,2026-01-16 13:18:52,,74,No,,Water,35954.85,7,Robert Paul,In Progress,Needs contractor approval,Friday,13,Infrastructure,28
+CMP1871,Banjara Hills,Noise,Low,2026-01-05 21:21:04,,21,No,,Electricity,28835.27,10,Olivia Decker,In Progress,Needs contractor approval,Monday,21,Environment,38
+CMP1872,Gachibowli,Noise,Medium,2026-01-28 16:42:47,,41,No,,Traffic,11933.41,5,Gina Rivera,In Progress,Follow-up needed,Wednesday,16,Environment,16
+CMP1873,Tolichowki,Street Lights,Medium,2026-01-12 13:43:28,,80,No,,Municipal,4266.63,10,Emily Fields DVM,In Progress,Requires urgent inspection,Monday,13,Infrastructure,32
+CMP1874,Himayatnagar,Traffic Jam,High,2026-01-20 07:28:35,2026-02-05 07:28:35,100,Yes,3.0,Environment,12324.9,5,Leslie Taylor,Completed,Requires urgent inspection,Tuesday,7,Traffic,16
+CMP1875,Kukatpally,Road Damage,Low,2026-01-14 03:55:30,2026-02-03 03:55:30,100,Yes,4.0,Environment,28983.44,8,Randall Reed,Completed,Requires urgent inspection,Wednesday,3,Infrastructure,20
+CMP1876,LB Nagar,Road Damage,Medium,2026-01-06 18:30:03,,46,No,,Water,32684.77,10,James Chapman,In Progress,Follow-up needed,Tuesday,18,Infrastructure,37
+CMP1877,Malakpet,Road Damage,High,2026-01-26 21:16:27,,0,No,,Sanitation,28218.81,10,Victoria Ramirez,Pending,Requires urgent inspection,Monday,21,Infrastructure,17
+CMP1878,SR Nagar,Street Lights,Low,2026-02-02 01:54:09,2026-03-03 01:54:09,100,Yes,3.0,Municipal,1170.29,7,Victoria Morris,Completed,Follow-up needed,Monday,1,Infrastructure,29
+CMP1879,SR Nagar,Noise,Low,2026-01-24 04:34:19,,27,No,,Environment,22852.56,5,Patricia Anderson DDS,In Progress,No additional remarks,Saturday,4,Environment,20
+CMP1880,Madhapur,Noise,High,2026-01-27 10:26:49,2026-02-07 10:26:49,100,Yes,5.0,Electricity,26742.32,9,Jennifer Holloway,Completed,Requires urgent inspection,Tuesday,10,Environment,11
+CMP1881,Gachibowli,Traffic Jam,Low,2026-01-11 18:42:04,,0,No,,Sanitation,16845.47,3,Michael Brown,Pending,No additional remarks,Sunday,18,Traffic,32
+CMP1882,SR Nagar,Traffic Jam,Medium,2026-02-09 23:13:24,2026-03-10 23:13:24,100,Yes,5.0,Water,39802.82,4,Erin Serrano,Completed,Needs contractor approval,Monday,23,Traffic,29
+CMP1883,Banjara Hills,Illegal Parking,Medium,2026-01-29 09:11:02,2026-02-26 09:11:02,100,Yes,4.0,Water,6681.37,2,Martha Powell,Completed,No additional remarks,Thursday,9,Traffic,28
+CMP1884,Secunderabad,Garbage,Low,2026-02-11 14:32:16,,0,No,,Environment,49097.67,5,Ryan Estrada,Pending,No additional remarks,Wednesday,14,Sanitation,2
+CMP1885,Ameerpet,Water Leakage,Medium,2026-01-22 05:31:33,,0,No,,Sanitation,8380.03,2,Grant Olson,Pending,Requires urgent inspection,Thursday,5,Infrastructure,22
+CMP1886,LB Nagar,Traffic Jam,Low,2026-02-06 15:06:20,,22,No,,Electricity,38879.5,1,Lisa Rose,In Progress,Requires urgent inspection,Friday,15,Traffic,7
+CMP1887,Tolichowki,Street Lights,Low,2026-01-16 10:46:53,2026-01-27 10:46:53,100,Yes,3.0,Water,24995.6,1,Victoria Ramirez,Completed,Requires urgent inspection,Friday,10,Infrastructure,11
+CMP1888,Ameerpet,Water Leakage,Low,2026-01-14 19:41:14,2026-02-01 19:41:14,100,Yes,5.0,Municipal,49461.49,1,William Matthews,Completed,No additional remarks,Wednesday,19,Infrastructure,18
+CMP1889,Secunderabad,Garbage,High,2026-02-08 18:08:19,,0,No,,Environment,23351.75,1,Juan Garza,Pending,Follow-up needed,Sunday,18,Sanitation,4
+CMP1890,Amberpet,Sewage,High,2026-02-07 01:04:44,,0,No,,Traffic,24369.1,10,Mr. Lee Torres DDS,Pending,Follow-up needed,Saturday,1,Sanitation,6
+CMP1891,Ameerpet,Pollution,Medium,2026-01-07 21:48:27,,0,No,,Electricity,43604.76,10,Jesus Gomez,Pending,Needs contractor approval,Wednesday,21,Environment,36
+CMP1892,Ameerpet,Street Lights,Medium,2026-01-14 06:24:04,,77,No,,Traffic,30684.0,8,Miguel Adams,In Progress,No additional remarks,Wednesday,6,Infrastructure,30
+CMP1893,Amberpet,Illegal Parking,High,2026-01-04 05:43:19,,23,No,,Roads,46780.58,9,Tiffany Henson,In Progress,No additional remarks,Sunday,5,Traffic,40
+CMP1894,Charminar,Noise,Medium,2026-02-01 09:54:49,,50,No,,Sanitation,33936.12,6,Derrick Carroll,In Progress,Follow-up needed,Sunday,9,Environment,12
+CMP1895,Gachibowli,Pollution,Low,2026-01-15 08:29:31,,0,No,,Sanitation,36093.24,7,Brandy Short,Pending,Follow-up needed,Thursday,8,Environment,29
+CMP1896,Secunderabad,Illegal Parking,Medium,2026-02-12 09:54:56,,69,No,,Sanitation,18797.72,9,Tiffany Henson,In Progress,Requires urgent inspection,Thursday,9,Traffic,1
+CMP1897,Banjara Hills,Illegal Parking,Medium,2026-01-03 03:25:55,2026-01-27 03:25:55,100,Yes,4.0,Environment,6288.92,4,Randall Reed,Completed,No additional remarks,Saturday,3,Traffic,24
+CMP1898,Himayatnagar,Street Lights,Medium,2026-02-13 05:37:39,2026-02-16 05:37:39,100,Yes,5.0,Municipal,38126.35,2,Victoria Morris,Completed,No additional remarks,Friday,5,Infrastructure,3
+CMP1899,SR Nagar,Garbage,Medium,2026-02-11 06:21:06,2026-03-02 06:21:06,100,Yes,3.0,Roads,21086.17,8,Kenneth Crawford,Completed,Requires urgent inspection,Wednesday,6,Sanitation,19
+CMP1900,Himayatnagar,Pollution,High,2026-01-16 11:03:48,,0,No,,Traffic,45348.58,4,Derrick Carroll,Pending,Needs contractor approval,Friday,11,Environment,28
+CMP1901,Malakpet,Sewage,Medium,2026-01-06 11:49:31,,0,No,,Electricity,42796.96,10,Cynthia Williams,Pending,No additional remarks,Tuesday,11,Sanitation,38
+CMP1902,Jubilee Hills,Pollution,Medium,2026-02-11 21:23:43,,21,No,,Traffic,26988.26,3,Corey Kelly,In Progress,Needs contractor approval,Wednesday,21,Environment,1
+CMP1903,Jubilee Hills,Noise,Medium,2026-01-30 14:23:34,,23,No,,Water,16412.86,1,Helen Miller,In Progress,Follow-up needed,Friday,14,Environment,14
+CMP1904,Madhapur,Pollution,High,2026-01-08 04:39:30,,0,No,,Municipal,796.65,2,Grant Olson,Pending,Follow-up needed,Thursday,4,Environment,36
+CMP1905,Gachibowli,Pollution,Low,2026-01-28 21:41:36,,24,No,,Municipal,30447.6,2,Ashley Daniels,In Progress,Follow-up needed,Wednesday,21,Environment,15
+CMP1906,Begumpet,Sewage,High,2026-01-30 04:48:18,2026-02-09 04:48:18,100,Yes,4.0,Traffic,6444.99,6,Juan Garza,Completed,No additional remarks,Friday,4,Sanitation,10
+CMP1907,Amberpet,Traffic Jam,Low,2026-02-06 06:06:34,2026-02-28 06:06:34,100,Yes,3.0,Environment,31486.31,8,Lisa Rose,Completed,Needs contractor approval,Friday,6,Traffic,22
+CMP1908,SR Nagar,Street Lights,High,2026-02-03 09:32:58,,0,No,,Electricity,5856.13,6,Mr. Lee Torres DDS,Pending,No additional remarks,Tuesday,9,Infrastructure,10
+CMP1909,Mehdipatnam,Noise,Low,2026-01-13 20:07:41,,30,No,,Roads,2536.03,6,Olivia Decker,In Progress,Follow-up needed,Tuesday,20,Environment,30
+CMP1910,Himayatnagar,Sewage,Medium,2026-01-17 16:22:25,2026-01-30 16:22:25,100,Yes,4.0,Environment,44084.82,10,Cynthia Williams,Completed,Follow-up needed,Saturday,16,Sanitation,13
+CMP1911,Malakpet,Street Lights,Low,2026-02-08 14:11:17,,0,No,,Municipal,29556.36,6,Jennifer Holloway,Pending,Needs contractor approval,Sunday,14,Infrastructure,5
+CMP1912,Kukatpally,Road Damage,Medium,2026-01-09 06:20:06,2026-01-19 06:20:06,100,Yes,5.0,Environment,28895.94,3,Ryan Estrada,Completed,Requires urgent inspection,Friday,6,Infrastructure,10
+CMP1913,Malakpet,Sewage,Medium,2026-01-03 02:56:59,2026-01-25 02:56:59,100,Yes,5.0,Electricity,49407.09,10,Helen Miller,Completed,Follow-up needed,Saturday,2,Sanitation,22
+CMP1914,Tolichowki,Sewage,Low,2026-01-29 21:44:31,2026-02-09 21:44:31,100,Yes,3.0,Environment,41466.71,9,Juan Garza,Completed,Follow-up needed,Thursday,21,Sanitation,11
+CMP1915,Begumpet,Road Damage,High,2026-01-03 07:06:05,,78,No,,Roads,2982.81,3,Victoria Morris,In Progress,Follow-up needed,Saturday,7,Infrastructure,41
+CMP1916,LB Nagar,Illegal Parking,Medium,2026-01-19 23:23:48,,0,No,,Municipal,23127.81,6,Corey Kelly,Pending,Needs contractor approval,Monday,23,Traffic,24
+CMP1917,Tolichowki,Traffic Jam,High,2026-01-11 10:06:35,2026-02-08 10:06:35,100,Yes,5.0,Municipal,17124.34,3,Emily Fields DVM,Completed,Requires urgent inspection,Sunday,10,Traffic,28
+CMP1918,LB Nagar,Sewage,High,2026-01-15 07:25:31,2026-01-31 07:25:31,100,Yes,3.0,Water,12789.42,7,Martha Powell,Completed,Needs contractor approval,Thursday,7,Sanitation,16
+CMP1919,Amberpet,Noise,High,2026-01-10 16:05:37,,0,No,,Water,19650.19,1,Michael Brown,Pending,No additional remarks,Saturday,16,Environment,34
+CMP1920,Himayatnagar,Illegal Parking,Medium,2026-01-12 06:39:36,,0,No,,Water,8030.02,3,Randall Reed,Pending,No additional remarks,Monday,6,Traffic,32
+CMP1921,Ameerpet,Noise,Medium,2026-01-04 16:28:28,,31,No,,Traffic,12472.06,5,Patricia Anderson DDS,In Progress,No additional remarks,Sunday,16,Environment,40
+CMP1922,LB Nagar,Illegal Parking,Low,2026-01-20 18:00:03,2026-01-23 18:00:03,100,Yes,4.0,Sanitation,41709.2,9,Victoria Ramirez,Completed,Needs contractor approval,Tuesday,18,Traffic,3
+CMP1923,Gachibowli,Road Damage,Medium,2026-01-13 20:02:22,,0,No,,Sanitation,6701.57,5,Lindsey Crawford,Pending,No additional remarks,Tuesday,20,Infrastructure,30
+CMP1924,Charminar,Garbage,Low,2026-01-27 17:30:36,2026-02-19 17:30:36,100,Yes,3.0,Water,23745.91,2,Lisa Rose,Completed,Needs contractor approval,Tuesday,17,Sanitation,23
+CMP1925,Gachibowli,Road Damage,High,2026-01-08 08:13:58,,55,No,,Sanitation,11203.21,10,Lance Mcconnell,In Progress,Requires urgent inspection,Thursday,8,Infrastructure,36
+CMP1926,LB Nagar,Street Lights,High,2026-02-03 06:53:18,2026-02-14 06:53:18,100,Yes,4.0,Municipal,32087.6,9,Victoria Morris,Completed,Needs contractor approval,Tuesday,6,Infrastructure,11
+CMP1927,Banjara Hills,Traffic Jam,Low,2026-01-07 11:48:57,2026-01-19 11:48:57,100,Yes,4.0,Roads,22194.01,4,William Matthews,Completed,Follow-up needed,Wednesday,11,Traffic,12
+CMP1928,Banjara Hills,Pollution,Medium,2026-01-20 09:57:32,2026-01-31 09:57:32,100,Yes,5.0,Municipal,28641.65,9,Robert Paul,Completed,Needs contractor approval,Tuesday,9,Environment,11
+CMP1929,Kukatpally,Water Leakage,Low,2026-02-08 00:53:51,2026-02-22 00:53:51,100,Yes,5.0,Environment,25056.45,2,James Chapman,Completed,No additional remarks,Sunday,0,Infrastructure,14
+CMP1930,SR Nagar,Street Lights,Low,2026-01-16 23:09:48,,51,No,,Water,38111.34,5,Patricia Anderson DDS,In Progress,Needs contractor approval,Friday,23,Infrastructure,27
+CMP1931,Begumpet,Noise,Medium,2026-02-04 18:30:58,,26,No,,Municipal,13976.54,8,Donna Martinez,In Progress,Requires urgent inspection,Wednesday,18,Environment,8
+CMP1932,Kukatpally,Sewage,High,2026-02-12 05:44:54,2026-02-28 05:44:54,100,Yes,4.0,Traffic,45037.36,8,Grant Olson,Completed,No additional remarks,Thursday,5,Sanitation,16
+CMP1933,Madhapur,Illegal Parking,Medium,2026-01-03 17:05:33,2026-01-07 17:05:33,100,Yes,3.0,Municipal,25320.82,7,Martha Powell,Completed,Requires urgent inspection,Saturday,17,Traffic,4
+CMP1934,Banjara Hills,Illegal Parking,High,2026-01-20 14:59:04,,0,No,,Roads,19433.55,8,Eric Smith,Pending,Follow-up needed,Tuesday,14,Traffic,24
+CMP1935,Malakpet,Sewage,Medium,2026-02-03 21:35:09,,0,No,,Environment,6243.04,6,William Matthews,Pending,Requires urgent inspection,Tuesday,21,Sanitation,9
+CMP1936,Jubilee Hills,Water Leakage,Low,2026-02-12 09:17:13,,0,No,,Roads,6822.33,10,Belinda Green,Pending,Needs contractor approval,Thursday,9,Infrastructure,1
+CMP1937,Ameerpet,Sewage,Medium,2026-02-09 03:01:28,,0,No,,Sanitation,38463.63,10,Victoria Ramirez,Pending,No additional remarks,Monday,3,Sanitation,4
+CMP1938,Ameerpet,Pollution,Medium,2026-01-13 01:39:40,,71,No,,Water,24353.27,10,Victoria Morris,In Progress,Requires urgent inspection,Tuesday,1,Environment,31
+CMP1939,Malakpet,Noise,Low,2026-01-22 01:16:01,,29,No,,Water,38724.86,10,Erin Serrano,In Progress,Requires urgent inspection,Thursday,1,Environment,22
+CMP1940,Malakpet,Pollution,High,2026-02-12 05:01:37,,0,No,,Roads,37087.9,3,Thomas Lamb,Pending,Needs contractor approval,Thursday,5,Environment,1
+CMP1941,Begumpet,Sewage,High,2026-01-11 02:01:05,2026-02-09 02:01:05,100,Yes,5.0,Roads,44368.37,10,Derek Underwood,Completed,Follow-up needed,Sunday,2,Sanitation,29
+CMP1942,Tolichowki,Pollution,Medium,2026-01-07 13:34:35,,21,No,,Electricity,13610.27,6,Randall Reed,In Progress,Requires urgent inspection,Wednesday,13,Environment,37
+CMP1943,LB Nagar,Garbage,Low,2026-01-03 01:21:51,,80,No,,Roads,27825.4,8,Jesus Gomez,In Progress,Requires urgent inspection,Saturday,1,Sanitation,41
+CMP1944,Jubilee Hills,Illegal Parking,High,2026-01-11 07:54:01,2026-02-10 07:54:01,100,Yes,3.0,Sanitation,38532.04,3,Patricia Anderson DDS,Completed,Requires urgent inspection,Sunday,7,Traffic,30
+CMP1945,Gachibowli,Sewage,High,2026-02-09 01:23:23,,0,No,,Environment,16723.17,8,Helen Miller,Pending,Requires urgent inspection,Monday,1,Sanitation,4
+CMP1946,LB Nagar,Street Lights,High,2026-02-03 21:00:40,2026-02-10 21:00:40,100,Yes,5.0,Municipal,42370.55,6,Andrew Clark,Completed,Follow-up needed,Tuesday,21,Infrastructure,7
+CMP1947,Gachibowli,Traffic Jam,High,2026-02-01 15:21:46,2026-02-28 15:21:46,100,Yes,4.0,Water,12095.19,6,Elizabeth Lynch,Completed,Requires urgent inspection,Sunday,15,Traffic,27
+CMP1948,LB Nagar,Road Damage,Low,2026-01-01 16:06:38,,0,No,,Sanitation,37033.06,7,Erin Serrano,Pending,Needs contractor approval,Thursday,16,Infrastructure,43
+CMP1949,Kukatpally,Garbage,Medium,2026-02-09 05:42:57,,50,No,,Water,40123.61,10,James Chapman,In Progress,Needs contractor approval,Monday,5,Sanitation,4
+CMP1950,Secunderabad,Water Leakage,High,2026-01-27 22:27:04,,0,No,,Electricity,41897.69,7,William Matthews,Pending,Follow-up needed,Tuesday,22,Infrastructure,16
+CMP1951,Kukatpally,Garbage,Low,2026-02-01 01:07:30,,22,No,,Environment,22879.83,6,Joseph Yang,In Progress,Requires urgent inspection,Sunday,1,Sanitation,12
+CMP1952,SR Nagar,Street Lights,Low,2026-01-28 07:51:11,,0,No,,Roads,43824.34,2,Olivia Decker,Pending,Needs contractor approval,Wednesday,7,Infrastructure,16
+CMP1953,Charminar,Garbage,Low,2026-02-02 08:32:15,,71,No,,Electricity,33481.91,6,Patricia Anderson DDS,In Progress,Follow-up needed,Monday,8,Sanitation,11
+CMP1954,Malakpet,Sewage,Low,2026-01-20 03:42:46,2026-02-06 03:42:46,100,Yes,5.0,Electricity,33458.74,3,Derrick Carroll,Completed,Needs contractor approval,Tuesday,3,Sanitation,17
+CMP1955,Secunderabad,Pollution,Low,2026-01-03 00:13:34,2026-01-22 00:13:34,100,Yes,3.0,Water,47267.7,9,Ashley Daniels,Completed,Needs contractor approval,Saturday,0,Environment,19
+CMP1956,Madhapur,Road Damage,High,2026-01-08 06:19:57,,0,No,,Municipal,3342.94,6,Alan Casey,Pending,Requires urgent inspection,Thursday,6,Infrastructure,36
+CMP1957,Himayatnagar,Traffic Jam,High,2026-01-13 13:33:07,,55,No,,Sanitation,18357.89,2,Olivia Decker,In Progress,Needs contractor approval,Tuesday,13,Traffic,31
+CMP1958,SR Nagar,Pollution,Low,2026-02-06 10:05:18,,0,No,,Environment,6831.72,1,Lindsey Crawford,Pending,Needs contractor approval,Friday,10,Environment,7
+CMP1959,Jubilee Hills,Noise,High,2026-01-21 05:57:07,2026-02-12 05:57:07,100,Yes,4.0,Water,19172.1,6,Donna Martinez,Completed,Needs contractor approval,Wednesday,5,Environment,22
+CMP1960,Himayatnagar,Noise,Medium,2026-02-03 04:50:50,,41,No,,Traffic,16873.37,9,Chad Rodriguez,In Progress,Needs contractor approval,Tuesday,4,Environment,10
+CMP1961,Jubilee Hills,Sewage,Low,2026-01-17 05:08:38,2026-02-08 05:08:38,100,Yes,5.0,Traffic,24995.34,3,Derrick Carroll,Completed,Follow-up needed,Saturday,5,Sanitation,22
+CMP1962,Kukatpally,Traffic Jam,High,2026-01-05 18:24:09,2026-01-09 18:24:09,100,Yes,3.0,Municipal,27131.42,10,Lindsey Crawford,Completed,Needs contractor approval,Monday,18,Traffic,4
+CMP1963,Madhapur,Noise,High,2026-01-27 20:44:35,2026-02-21 20:44:35,100,Yes,4.0,Roads,34725.29,4,Juan Garza,Completed,No additional remarks,Tuesday,20,Environment,25
+CMP1964,Mehdipatnam,Sewage,Medium,2026-01-02 22:13:37,2026-01-29 22:13:37,100,Yes,5.0,Environment,2214.21,8,Derek Underwood,Completed,Requires urgent inspection,Friday,22,Sanitation,27
+CMP1965,Banjara Hills,Water Leakage,High,2026-01-15 09:38:05,,0,No,,Roads,42531.77,8,Lance Mcconnell,Pending,Requires urgent inspection,Thursday,9,Infrastructure,29
+CMP1966,Kukatpally,Garbage,High,2026-01-30 18:24:50,,23,No,,Municipal,12829.87,5,Erin Serrano,In Progress,Requires urgent inspection,Friday,18,Sanitation,13
+CMP1967,Malakpet,Sewage,High,2026-01-21 09:44:11,,0,No,,Sanitation,37942.0,7,James Chapman,Pending,Needs contractor approval,Wednesday,9,Sanitation,23
+CMP1968,Banjara Hills,Illegal Parking,Low,2026-01-11 15:16:24,,0,No,,Sanitation,48575.23,9,Victoria Ramirez,Pending,Follow-up needed,Sunday,15,Traffic,33
+CMP1969,Himayatnagar,Street Lights,High,2026-02-02 15:21:47,,0,No,,Environment,48914.13,9,Lisa Rose,Pending,No additional remarks,Monday,15,Infrastructure,11
+CMP1970,Kukatpally,Street Lights,Low,2026-01-08 16:15:31,,63,No,,Roads,17591.74,4,Erin Serrano,In Progress,No additional remarks,Thursday,16,Infrastructure,36
+CMP1971,Ameerpet,Pollution,High,2026-01-13 07:32:48,,70,No,,Water,34084.21,5,Randall Reed,In Progress,Requires urgent inspection,Tuesday,7,Environment,31
+CMP1972,LB Nagar,Garbage,Medium,2026-01-28 21:03:20,,70,No,,Water,20351.26,6,Melissa Reed,In Progress,No additional remarks,Wednesday,21,Sanitation,15
+CMP1973,Ameerpet,Pollution,Medium,2026-01-06 10:15:09,2026-01-31 10:15:09,100,Yes,4.0,Sanitation,3150.06,1,William Harris,Completed,Requires urgent inspection,Tuesday,10,Environment,25
+CMP1974,SR Nagar,Water Leakage,Low,2026-02-07 10:26:32,,33,No,,Water,18689.24,10,Robert Paul,In Progress,Needs contractor approval,Saturday,10,Infrastructure,6
+CMP1975,Mehdipatnam,Garbage,Medium,2026-01-06 06:52:32,,0,No,,Roads,31158.44,8,Corey Kelly,Pending,Follow-up needed,Tuesday,6,Sanitation,38
+CMP1976,Tolichowki,Traffic Jam,High,2026-01-12 07:01:14,,0,No,,Roads,30296.6,1,William Harris,Pending,Needs contractor approval,Monday,7,Traffic,32
+CMP1977,SR Nagar,Water Leakage,Low,2026-01-22 10:06:57,,0,No,,Roads,18578.74,6,Elizabeth Lynch,Pending,Requires urgent inspection,Thursday,10,Infrastructure,22
+CMP1978,Begumpet,Pollution,Low,2026-01-06 20:25:08,2026-01-28 20:25:08,100,Yes,3.0,Traffic,3698.67,5,Brandy Short,Completed,Needs contractor approval,Tuesday,20,Environment,22
+CMP1979,Madhapur,Garbage,Medium,2026-01-23 13:19:19,,0,No,,Municipal,30668.27,5,Alan Casey,Pending,Needs contractor approval,Friday,13,Sanitation,21
+CMP1980,Amberpet,Water Leakage,Medium,2026-01-22 16:04:29,,0,No,,Electricity,4911.37,7,Donna Martinez,Pending,Requires urgent inspection,Thursday,16,Infrastructure,22
+CMP1981,Banjara Hills,Water Leakage,High,2026-01-21 15:57:22,2026-02-14 15:57:22,100,Yes,5.0,Roads,26406.18,10,Derrick Carroll,Completed,Requires urgent inspection,Wednesday,15,Infrastructure,24
+CMP1982,Begumpet,Sewage,High,2026-01-29 17:03:52,,23,No,,Water,18823.4,7,Olivia Decker,In Progress,Follow-up needed,Thursday,17,Sanitation,15
+CMP1983,Tolichowki,Noise,High,2026-01-28 00:45:57,,60,No,,Municipal,46091.36,9,Robert Paul,In Progress,No additional remarks,Wednesday,0,Environment,16
+CMP1984,Mehdipatnam,Street Lights,High,2026-02-10 08:48:10,,21,No,,Roads,45043.75,4,Derek Underwood,In Progress,Follow-up needed,Tuesday,8,Infrastructure,3
+CMP1985,Banjara Hills,Noise,High,2026-01-23 10:26:11,2026-01-30 10:26:11,100,Yes,4.0,Roads,17289.1,10,Mrs. Dorothy Martin,Completed,Follow-up needed,Friday,10,Environment,7
+CMP1986,Charminar,Illegal Parking,High,2026-01-24 22:22:26,,75,No,,Traffic,35120.52,8,Tiffany Henson,In Progress,Needs contractor approval,Saturday,22,Traffic,19
+CMP1987,Madhapur,Road Damage,High,2026-01-01 16:13:26,,0,No,,Environment,18500.61,5,Gina Rivera,Pending,Needs contractor approval,Thursday,16,Infrastructure,43
+CMP1988,Banjara Hills,Illegal Parking,Medium,2026-01-29 07:20:51,,0,No,,Electricity,24384.84,9,Emily Fields DVM,Pending,Requires urgent inspection,Thursday,7,Traffic,15
+CMP1989,Mehdipatnam,Traffic Jam,Low,2026-01-18 16:14:02,2026-01-29 16:14:02,100,Yes,5.0,Municipal,25520.52,1,Emily Fields DVM,Completed,Requires urgent inspection,Sunday,16,Traffic,11
+CMP1990,Tolichowki,Illegal Parking,Medium,2026-01-10 12:40:22,,0,No,,Environment,25141.15,10,Miguel Adams,Pending,Needs contractor approval,Saturday,12,Traffic,34
+CMP1991,Ameerpet,Sewage,Low,2026-01-14 02:05:08,,0,No,,Municipal,28390.01,6,Joseph Yang,Pending,Follow-up needed,Wednesday,2,Sanitation,30
+CMP1992,LB Nagar,Water Leakage,Medium,2026-01-06 14:58:04,2026-02-02 14:58:04,100,Yes,3.0,Roads,18498.88,10,Robert Paul,Completed,No additional remarks,Tuesday,14,Infrastructure,27
+CMP1993,Charminar,Sewage,Low,2026-02-02 03:41:48,,0,No,,Environment,11768.44,7,Alan Casey,Pending,No additional remarks,Monday,3,Sanitation,11
+CMP1994,SR Nagar,Garbage,High,2026-01-30 22:54:13,,80,No,,Electricity,15155.6,9,Belinda Green,In Progress,Requires urgent inspection,Friday,22,Sanitation,13
+CMP1995,Banjara Hills,Street Lights,High,2026-01-17 15:58:41,,38,No,,Municipal,40154.76,1,Cynthia Williams,In Progress,No additional remarks,Saturday,15,Infrastructure,27
+CMP1996,Himayatnagar,Illegal Parking,Medium,2026-02-10 02:01:04,,63,No,,Traffic,33891.36,8,Erin Serrano,In Progress,Requires urgent inspection,Tuesday,2,Traffic,3
+CMP1997,LB Nagar,Water Leakage,Low,2026-01-12 08:35:41,,0,No,,Environment,30361.17,9,Brandy Short,Pending,No additional remarks,Monday,8,Infrastructure,32
+CMP1998,Banjara Hills,Traffic Jam,High,2026-02-12 12:41:40,,41,No,,Traffic,3522.21,5,Lindsey Crawford,In Progress,No additional remarks,Thursday,12,Traffic,1
+CMP1999,Ameerpet,Street Lights,Low,2026-01-21 23:59:00,,0,No,,Water,38203.31,10,Andrew Cervantes,Pending,No additional remarks,Wednesday,23,Infrastructure,22
